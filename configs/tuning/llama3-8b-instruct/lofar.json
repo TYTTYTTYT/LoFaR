@@ -1,0 +1,40 @@
+{
+  "model": "llama3-8b-instruct",
+  "method": "lofar",
+  "rounds": [
+    {"name": "geometry, round 1", "stage": "geometry", "set": "small", "candidates": {
+      "lc1536f33fs0lognpx1": {"L_c": 1536, "cf": 33, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc1536f32fs0lognpx1": {"L_c": 1536, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc1536f34fs0lognpx1": {"L_c": 1536, "cf": 34, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc1024f33fs0lognpx1": {"L_c": 1024, "cf": 33, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc2048f33fs0lognpx1": {"L_c": 2048, "cf": 33, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "geometry, round 2", "stage": "geometry", "set": "small", "candidates": {
+      "lc512f33fs0lognpx1": {"L_c": 512, "cf": 33, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc1024f32fs0lognpx1": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc1024f34fs0lognpx1": {"L_c": 1024, "cf": 34, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "geometry, round 3", "stage": "geometry", "set": "small", "candidates": {
+      "lc512f32fs0lognpx1": {"L_c": 512, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "calibration, round 1", "stage": "calibration", "set": "small", "candidates": {
+      "lc1024f32fs0lognpx1": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc1024f32fs0lognpx0.5": {"L_c": 1024, "cf": 32, "logn_c": 0.5, "pivot_delta": 0.0},
+      "lc1024f32fs0lognpx2": {"L_c": 1024, "cf": 32, "logn_c": 2.0, "pivot_delta": 0.0},
+      "lc1024f32fs0lognpx3": {"L_c": 1024, "cf": 32, "logn_c": 3.0, "pivot_delta": 0.0},
+      "lc1024f32fs0lognpx1pd2": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0},
+      "lc1024f32fs0lognpx1pd-2": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": -2.0},
+      "lc1024f32fs0lognpx2pd2": {"L_c": 1024, "cf": 32, "logn_c": 2.0, "pivot_delta": 2.0},
+      "lc1024f32fs0lognpx2pd-2": {"L_c": 1024, "cf": 32, "logn_c": 2.0, "pivot_delta": -2.0}
+    }},
+    {"name": "calibration, round 2", "stage": "calibration", "set": "small", "candidates": {
+      "lc1024f32fs0lognpx1pd4": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 4.0},
+      "lc1024f32fs0lognpx0.5pd2": {"L_c": 1024, "cf": 32, "logn_c": 0.5, "pivot_delta": 2.0}
+    }},
+    {"name": "calibration, whole set", "stage": "calibration", "set": "whole", "candidates": {
+      "lc1024f32fs0lognpx1pd2": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0},
+      "lc1024f32fs0lognpx2pd2": {"L_c": 1024, "cf": 32, "logn_c": 2.0, "pivot_delta": 2.0},
+      "lc1024f32fs0lognpx1": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0}
+    }}
+  ]
+}

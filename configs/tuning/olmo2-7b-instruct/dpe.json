@@ -1,0 +1,34 @@
+{
+  "model": "olmo2-7b-instruct",
+  "method": "dpe",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "dpew1024k0s2-8-2-8-32-32-16-4": {"dpe_topk": 0, "dpe_scales": "2,8,2,8,32,32,16,4"},
+      "dpew1024k48s2-8-2-8-32-32-16-4molmo2-7b-instruct": {"dpe_topk": 48, "dpe_scales": "2,8,2,8,32,32,16,4", "dpe_dims": "dpe/olmo2-7b-instruct/qk_2_norm_selected_dim.pt"},
+      "dpew1024k32s2-8-2-8-32-32-16-4molmo2-7b-instruct": {"dpe_topk": 32, "dpe_scales": "2,8,2,8,32,32,16,4", "dpe_dims": "dpe/olmo2-7b-instruct/qk_2_norm_selected_dim.pt"},
+      "dpew1024k48s2-16-8-8-32-8-2-4molmo2-7b-instruct": {"dpe_topk": 48, "dpe_scales": "2,16,8,8,32,8,2,4", "dpe_dims": "dpe/olmo2-7b-instruct/qk_2_norm_selected_dim.pt"},
+      "dpew1024k48s2-32-32-2-2-2-2-1molmo2-7b-instruct": {"dpe_topk": 48, "dpe_scales": "2,32,32,2,2,2,2,1", "dpe_dims": "dpe/olmo2-7b-instruct/qk_2_norm_selected_dim.pt"},
+      "dpew1024k0s2-16-8-8-32-8-2-4": {"dpe_topk": 0, "dpe_scales": "2,16,8,8,32,8,2,4"}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "candidates": {
+      "dpew1024k0s1-8-2-8-32-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "1,8,2,8,32,32,16,4"},
+      "dpew1024k0s4-8-2-8-32-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "4,8,2,8,32,32,16,4"},
+      "dpew1024k0s2-4-2-8-32-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,4,2,8,32,32,16,4"},
+      "dpew1024k0s2-16-2-8-32-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,16,2,8,32,32,16,4"},
+      "dpew1024k0s2-8-1-8-32-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,1,8,32,32,16,4"},
+      "dpew1024k0s2-8-4-8-32-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,4,8,32,32,16,4"},
+      "dpew1024k0s2-8-2-4-32-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,4,32,32,16,4"},
+      "dpew1024k0s2-8-2-16-32-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,16,32,32,16,4"},
+      "dpew1024k0s2-8-2-8-16-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,8,16,32,16,4"},
+      "dpew1024k0s2-8-2-8-64-32-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,8,64,32,16,4"},
+      "dpew1024k0s2-8-2-8-32-16-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,8,32,16,16,4"},
+      "dpew1024k0s2-8-2-8-32-64-16-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,8,32,64,16,4"},
+      "dpew1024k0s2-8-2-8-32-32-8-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,8,32,32,8,4"},
+      "dpew1024k0s2-8-2-8-32-32-32-4": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,8,32,32,32,4"},
+      "dpew1024k0s2-8-2-8-32-32-16-2": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,8,32,32,16,2"},
+      "dpew1024k0s2-8-2-8-32-32-16-8": {"sw": 1024, "dpe_topk": 0, "dpe_scales": "2,8,2,8,32,32,16,8"},
+      "dpew512k0s2-8-2-8-32-32-16-4": {"sw": 512, "dpe_topk": 0, "dpe_scales": "2,8,2,8,32,32,16,4"},
+      "dpew2048k0s2-8-2-8-32-32-16-4": {"sw": 2048, "dpe_topk": 0, "dpe_scales": "2,8,2,8,32,32,16,4"}
+    }}
+  ]
+}

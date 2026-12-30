@@ -1,0 +1,79 @@
+{
+ "question_id": "syn0119",
+ "question_type": "single-session-assistant",
+ "question": "Hey, I'm finally setting up the email sequence for the animal rescue's two-week online donation drive. When we talked it through, you gave me a subject line for each email in the series. Which one did you suggest for the email that goes out on the final day of the drive? I want to use it word for word.",
+ "answer": "Midnight Tonight: Give a Shelter Pet a Second Chance",
+ "rationale": "In the 2023/05/27 session the assistant listed one subject line per email of the June 1-14 drive; the one for Email 6, sent on June 14 (the final day), was 'Midnight Tonight: Give a Shelter Pet a Second Chance'.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/27 (Sat) 13:33",
+   "turns": [
+    {
+     "role": "user",
+     "content": "Can you help me plan an email fundraiser for an animal rescue?"
+    },
+    {
+     "role": "assistant",
+     "content": "Absolutely! An email campaign is one of the most effective ways for a small rescue to raise money, because your supporters already know and love your work. Here's a framework to start from:\n\n**1. Define the basics**\n- **Goal**: a specific dollar amount (and what it pays for).\n- **Timeline**: a defined start and end date creates urgency.\n- **Audience**: your email list, segmented if possible (past donors, adopters, volunteers, newsletter-only subscribers).\n\n**2. Build the story**\n- Pick one or two animals whose stories show what donations do: a rescue, a medical treatment, a successful adoption.\n- Tie your goal to concrete outcomes: \"$150 covers vaccines and a microchip for one puppy.\"\n\n**3. Plan a sequence, not a single email**\nA typical drive uses 5–7 emails:\n- Launch\n- Story / impact\n- Progress update\n- Matching gift or special push (if you have one)\n- Final reminders\n- Thank-you\n\n**4. Make giving easy**\n- One clear call-to-action button per email.\n- A simple, mobile-friendly donation page with suggested amounts.\n\n**5. Show progress**\n- A progress bar or thermometer on your donation page and in emails.\n\n**6. Plan follow-up**\n- Thank donors quickly and tell them what their gift accomplished.\n\nTell me your timeline and goal, and I'll help you map out the sequence."
+    },
+    {
+     "role": "user",
+     "content": "It's a two-week online drive, June 1 to 14."
+    },
+    {
+     "role": "assistant",
+     "content": "Two weeks is a great length: long enough to build momentum, short enough to keep urgency. Here's a suggested sending schedule:\n\n**Week 1**\n- **June 1 (Thu) – Launch email**: announce the drive, the goal, and what the money will do. Include a strong story and a clear donate button.\n- **June 4 (Sun) – Story email**: spotlight one animal's journey from intake to adoption, showing how donations made it possible.\n- **June 7 (Wed) – Progress update / matching gift**: share how close you are to the goal. If you have a match, announce it here.\n\n**Week 2**\n- **June 10 (Sat) – Midpoint push**: a short update with a new photo or video, plus a reminder of the deadline.\n- **June 12 (Mon) – Two days left**: urgency email, short and direct.\n- **June 14 (Wed) – Final day**: very short reminder, sent in the morning, possibly with a second send in the evening to people who haven't opened or donated.\n\n**After the drive**\n- **June 15–16 – Thank-you email**: share the final total and what it will fund.\n\n**Tips**\n- Keep the main message consistent across emails, but vary the stories and visuals.\n- Send to everyone for the launch and the final day; for the middle emails you can exclude people who have already given, then send them a separate thank-you.\n- Use social media alongside the emails, posting the same stories and progress updates.\n- Prepare all emails in advance so you're not writing under pressure.\n\n**Tracking**\n- Watch open rates, click rates and donations after each send.\n- If an email underperforms, tweak the subject line or story for the next one.\n\nWould you like help setting a goal and breaking it down into impact amounts?"
+    },
+    {
+     "role": "user",
+     "content": "Our goal is $8,000. How do I show progress nicely?"
+    },
+    {
+     "role": "assistant",
+     "content": "An $8,000 goal is very achievable with a well-planned sequence. Showing progress keeps donors engaged and encourages people who are on the fence. Here are some ideas:\n\n**1. Progress thermometer or bar**\n- Add a graphic at the top of each email and on the donation page.\n- Update it before every send.\n- Many donation platforms have built-in progress bars that update automatically.\n\n**2. Impact milestones**\nBreak the goal into concrete outcomes:\n- **$2,000**: spay/neuter surgeries for 20 cats\n- **$4,000**: vaccines and microchips for 25 puppies\n- **$6,000**: medical care for animals with special needs\n- **$8,000**: a full month of food and supplies for the shelter\nCelebrate each milestone in emails and on social media.\n\n**3. Visual storytelling**\n- Pair the progress bar with a photo of an animal: \"We're halfway to our goal, and Biscuit says thank you!\"\n- Use short videos or GIFs to keep it lively.\n\n**4. Donor count**\n- Show the number of donors as well as the dollar amount: \"137 supporters have given so far.\"\n- It shows community support and encourages others to join.\n\n**5. Countdown**\n- Pair progress with a deadline countdown: \"Only 3 days left to reach $8,000!\"\n\n**6. Social proof**\n- Share short quotes from donors (with permission): \"I gave because Maple adopted my best friend.\"\n\n**7. Keep it honest**\n- Update numbers accurately.\n- If you exceed the goal, set a stretch goal and explain what it will fund.\n\n**8. Celebrate the finish**\n- Share the final total and thank everyone who contributed.\n\nWould you like help writing the launch email next?"
+    },
+    {
+     "role": "user",
+     "content": "Yes please, a draft of the launch email body."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a draft launch email you can adapt. I've kept placeholders minimal so you can drop in your rescue's details.\n\n---\n\n**Hi [First Name],**\n\nEvery animal who comes through our doors arrives with a story. Some were found wandering on highways. Some were surrendered when their families could no longer care for them. All of them deserve a second chance.\n\n**Today we're launching our two-week Summer Shelter Drive, and we need your help to raise $8,000 by June 14.**\n\nYour gift will go directly to the animals in our care:\n- **$25** provides a week of food for a dog\n- **$50** covers vaccines for a kitten\n- **$100** pays for a spay/neuter surgery\n- **$250** funds emergency medical care\n\nLast month, we took in Juniper, a scared, underweight shepherd mix found tied to a fence. Thanks to supporters like you, she received medical care, gained weight, and learned to trust people again. Last week, she went home with her new family.\n\n**[Donate Now]**\n\nEvery dollar helps us say yes to the next Juniper.\n\nWith gratitude,\n[Your Name]\n[Rescue Name]\n\nP.S. Can't give right now? Forward this email to a friend who loves animals; sharing helps more than you know.\n\n---\n\n**Tips**\n- Use a photo of Juniper (or a real animal from your rescue) near the top.\n- Keep the button bright and repeated near the bottom.\n- Keep paragraphs short for mobile readers.\n\nWould you like me to write the story email for June 4 next?"
+    },
+    {
+     "role": "user",
+     "content": "A local vet offered to match gifts up to $2,000!"
+    },
+    {
+     "role": "assistant",
+     "content": "That's fantastic news! A matching gift is one of the strongest motivators in fundraising: donors love knowing their gift will be doubled. Here's how to use it well:\n\n**1. Announce it as a big moment**\n- Make the match announcement its own email (around June 7, as planned) or a major section in your progress update.\n- Lead with the excitement: \"Your gift will be DOUBLED!\"\n\n**2. Be specific**\n- \"Thanks to [Vet Clinic Name], every gift up to a total of $2,000 will be matched dollar for dollar.\"\n- Mention the deadline for the match. You could limit the match to a specific window (for example, 48 hours) to create extra urgency, or have it run until the match is used up.\n\n**3. Thank the sponsor**\n- Publicly thank the vet clinic in the email and on social media. It's good publicity for them and builds community partnerships.\n- Ask if they'd share the campaign with their clients.\n\n**4. Show the impact**\n- \"A $50 gift becomes $100, enough to vaccinate two kittens.\"\n\n**5. Update progress**\n- Show how much of the match remains: \"Only $600 of the match remaining!\"\n\n**6. Follow up**\n- If the match is used up early, celebrate it in the next email and encourage gifts to continue toward the overall goal.\n\n**7. Visuals**\n- Add a \"2X\" badge or graphic in the email.\n- Use a photo from the clinic, with permission.\n\n**8. Mention it in subject lines**\n- A subject line that highlights the match increases open rates.\n\nWould you like help with subject lines for the full sequence?"
+    },
+    {
+     "role": "user",
+     "content": "Yes, I need subject lines for every email."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's one subject line for each email in your sequence, plus a short preview text to pair with it:\n\n**Email 1 – Launch (June 1)**\n- Subject: **Help Us Raise $8,000 for Animals in Need**\n- Preview: Our two-week Summer Shelter Drive starts today.\n\n**Email 2 – Story (June 4)**\n- Subject: **Juniper's Journey Started With You**\n- Preview: From tied to a fence to curled up on a couch.\n\n**Email 3 – Matching gift (June 7)**\n- Subject: **Your Gift Just Doubled Thanks to a Local Vet**\n- Preview: Every dollar matched up to $2,000.\n\n**Email 4 – Midpoint update (June 10)**\n- Subject: **We're Halfway There, and the Animals Can Tell**\n- Preview: See how far your support has come.\n\n**Email 5 – Two days left (June 12)**\n- Subject: **Only 48 Hours to Go: Help Us Reach $8,000**\n- Preview: The drive ends Wednesday night.\n\n**Email 6 – Final day (June 14)**\n- Subject: **Midnight Tonight: Give a Shelter Pet a Second Chance**\n- Preview: This is it. Every gift counts today.\n\n**Email 7 – Thank-you (June 15–16)**\n- Subject: **You Did It! See What Your Gifts Will Do**\n- Preview: The final total, and a big thank-you from the shelter.\n\n**Tips for subject lines**\n- Keep them under about 50 characters so they don't get cut off on phones.\n- Test emojis sparingly (a paw print can work well for an animal rescue).\n- If your platform supports it, A/B test the launch subject line on a small portion of your list.\n- Personalization (using the donor's first name) can boost opens.\n\nWould you like me to draft the short final-day email to go with its subject line?",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "What time of day should I send them?"
+    },
+    {
+     "role": "assistant",
+     "content": "Timing can make a noticeable difference in open rates. Here are general guidelines for nonprofit fundraising emails:\n\n**Best general windows**\n- **Mid-morning (9–11 a.m.)**: people check email at the start of the workday.\n- **Early afternoon (1–3 p.m.)**: a second engagement peak after lunch.\n- **Evening (7–9 p.m.)**: works well for personal giving, especially for supporters who read email on their phones at home.\n\n**By email type**\n- **Launch email**: mid-morning on a weekday for maximum visibility.\n- **Story email (weekend)**: Sunday mornings or early evenings are often relaxed reading times.\n- **Matching gift**: mid-morning to give people the whole day to act.\n- **Midpoint update (Saturday)**: late morning.\n- **Two days left**: mid-morning.\n- **Final day**: send in the morning (8–10 a.m.), then resend in the evening (6–8 p.m.) to people who haven't opened or donated.\n- **Thank-you**: within 24–48 hours after the drive ends.\n\n**Tips**\n- **Check your own data**: if your past newsletters show a strong open time, use it.\n- **Consider your audience**: retirees might read emails earlier; working parents might engage in the evening.\n- **Time zones**: if your supporters are mostly local, send based on your local time.\n- **Avoid**: very early morning or late-night sends, which get buried.\n\n**Use scheduling tools**\n- Most email platforms let you schedule emails in advance, so you can set the whole sequence up before June 1.\n\n**Monitor and adjust**\n- After the first two emails, compare open and click rates by send time, and adjust later sends if needed.\n\nWould you like a summary calendar showing each email's date, time and subject?"
+    },
+    {
+     "role": "user",
+     "content": "How should I thank donors after it ends?"
+    },
+    {
+     "role": "assistant",
+     "content": "Thanking donors well is one of the best ways to keep them giving in the future. Here's a plan:\n\n**1. Immediate thank-you (automatic)**\n- Set up an automatic receipt and thank-you email right after each donation.\n- Include the donation amount, a short thank-you, and a photo of an animal.\n\n**2. Campaign thank-you email (June 15–16)**\n- Share the final total and number of donors.\n- Explain what the money will fund, using the milestones you set.\n- Include photos or a short video of the animals and staff saying thank you.\n\n**3. Personal touches**\n- **Handwritten notes or cards** for larger donors or first-time donors.\n- **Phone calls** from a board member or volunteer to thank top supporters.\n- **Social media shout-outs** (with permission) for donors and the matching sponsor.\n\n**4. Show impact over time**\n- Follow up in a few weeks with a story: \"Thanks to you, Luna got her surgery.\"\n- Share updates in your newsletter about what the funds accomplished.\n\n**5. Thank the matching sponsor**\n- Send a thank-you letter to the vet clinic, share their support publicly, and consider a certificate or photo with shelter animals.\n\n**6. Invite deeper engagement**\n- Invite donors to volunteer, foster, or attend an open house.\n- Ask them to follow you on social media.\n\n**7. Keep it donor-focused**\n- Use \"you\" language: \"You made this possible.\"\n- Avoid immediately asking for another donation in the thank-you.\n\n**8. Track and segment**\n- Note who gave during the drive, so you can thank them again in your next campaign and tailor future appeals.\n\n**Sample thank-you line**\n\"Because of you, we raised $8,000 in just two weeks. That means vaccines, surgeries and full bellies for the animals in our care this summer. Thank you for being part of their second chance.\"\n\nGood luck with the drive!"
+    }
+   ]
+  }
+ ]
+}

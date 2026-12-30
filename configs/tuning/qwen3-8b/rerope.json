@@ -1,0 +1,29 @@
+{
+  "model": "qwen3-8b",
+  "method": "rerope",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "rerope8192": {"sw": 8192, "rerope_logn": 0},
+      "rerope2048": {"sw": 2048, "rerope_logn": 0},
+      "rerope4096": {"sw": 4096, "rerope_logn": 0},
+      "rerope16384": {"sw": 16384, "rerope_logn": 0},
+      "rerope8192ln32768": {"sw": 8192, "rerope_logn": 32768}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "candidates": {
+      "rerope4096ln32768": {"sw": 4096, "rerope_logn": 32768},
+      "rerope16384ln32768": {"sw": 16384, "rerope_logn": 32768},
+      "rerope8192ln16384": {"sw": 8192, "rerope_logn": 16384},
+      "rerope8192ln65536": {"sw": 8192, "rerope_logn": 65536}
+    }},
+    {"name": "round 3", "stage": "search", "set": "small", "candidates": {
+      "rerope4096ln16384": {"sw": 4096, "rerope_logn": 16384},
+      "rerope16384ln16384": {"sw": 16384, "rerope_logn": 16384},
+      "rerope8192ln8192": {"sw": 8192, "rerope_logn": 8192}
+    }},
+    {"name": "round 4", "stage": "search", "set": "small", "candidates": {
+      "rerope4096ln8192": {"sw": 4096, "rerope_logn": 8192},
+      "rerope16384ln8192": {"sw": 16384, "rerope_logn": 8192},
+      "rerope8192ln4096": {"sw": 8192, "rerope_logn": 4096}
+    }}
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "model": "qwen3-8b",
+  "method": "lofar",
+  "rounds": [
+    {"name": "geometry, round 1", "stage": "geometry", "set": "small", "candidates": {
+      "lc4096f36fs0lognpx1": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f38fs0lognpx1": {"L_c": 4096, "cf": 38, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f38fs0lognpx1": {"L_c": 8192, "cf": 38, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f39fs0lognpx1": {"L_c": 4096, "cf": 39, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f39fs0lognpx1": {"L_c": 8192, "cf": 39, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc12288f39fs0lognpx1": {"L_c": 12288, "cf": 39, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f40fs0lognpx1": {"L_c": 4096, "cf": 40, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f40fs0lognpx1": {"L_c": 8192, "cf": 40, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc12288f40fs0lognpx1": {"L_c": 12288, "cf": 40, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "geometry, whole set 1", "stage": "geometry", "set": "whole", "candidates": {
+      "lc8192f40fs0lognpx1": {"L_c": 8192, "cf": 40, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f36fs0lognpx1": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f38fs0lognpx1": {"L_c": 8192, "cf": 38, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f39fs0lognpx1": {"L_c": 8192, "cf": 39, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "geometry, round 2", "stage": "geometry", "set": "small", "candidates": {
+      "lc2048f36fs0lognpx1": {"L_c": 2048, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc6144f36fs0lognpx1": {"L_c": 6144, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f35fs0lognpx1": {"L_c": 4096, "cf": 35, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f37fs0lognpx1": {"L_c": 4096, "cf": 37, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "geometry, whole set 2", "stage": "geometry", "set": "whole", "candidates": {
+      "lc4096f35fs0lognpx1": {"L_c": 4096, "cf": 35, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "calibration, round 1", "stage": "calibration", "set": "small", "candidates": {
+      "lc4096f36fs0lognpx1pd-4.5": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": -4.5},
+      "lc4096f36fs0lognpx1": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f36fs0lognpx1pd4": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 4.0},
+      "lc4096f36fs0lognpx1pd8": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 8.0},
+      "lc4096f36fs0lognpx2pd-2.25": {"L_c": 4096, "cf": 36, "logn_c": 2.0, "pivot_delta": -2.25},
+      "lc4096f36fs0lognpx2": {"L_c": 4096, "cf": 36, "logn_c": 2.0, "pivot_delta": 0.0},
+      "lc4096f36fs0lognpx3pd-1.5": {"L_c": 4096, "cf": 36, "logn_c": 3.0, "pivot_delta": -1.5},
+      "lc4096f36fs0lognpx3": {"L_c": 4096, "cf": 36, "logn_c": 3.0, "pivot_delta": 0.0},
+      "lc4096f36fs0lognpx3pd1.5": {"L_c": 4096, "cf": 36, "logn_c": 3.0, "pivot_delta": 1.5},
+      "lc4096f36fs0lognpx3pd3": {"L_c": 4096, "cf": 36, "logn_c": 3.0, "pivot_delta": 3.0},
+      "lc4096f36fs0lognpx4": {"L_c": 4096, "cf": 36, "logn_c": 4.0, "pivot_delta": 0.0},
+      "lc4096f36fs0lognpx5pd-0.9": {"L_c": 4096, "cf": 36, "logn_c": 5.0, "pivot_delta": -0.9},
+      "lc4096f36fs0lognpx5": {"L_c": 4096, "cf": 36, "logn_c": 5.0, "pivot_delta": 0.0},
+      "lc4096f36fs0lognpx5pd1": {"L_c": 4096, "cf": 36, "logn_c": 5.0, "pivot_delta": 1.0},
+      "lc4096f36fs0lognpx5pd2": {"L_c": 4096, "cf": 36, "logn_c": 5.0, "pivot_delta": 2.0},
+      "lc4096f36fs0lognpx7": {"L_c": 4096, "cf": 36, "logn_c": 7.0, "pivot_delta": 0.0}
+    }},
+    {"name": "calibration, whole set", "stage": "calibration", "set": "whole", "candidates": {
+      "lc4096f36fs0lognpx5pd2": {"L_c": 4096, "cf": 36, "logn_c": 5.0, "pivot_delta": 2.0},
+      "lc4096f36fs0lognpx5pd1": {"L_c": 4096, "cf": 36, "logn_c": 5.0, "pivot_delta": 1.0},
+      "lc4096f36fs0lognpx2": {"L_c": 4096, "cf": 36, "logn_c": 2.0, "pivot_delta": 0.0},
+      "lc4096f36fs0lognpx3pd3": {"L_c": 4096, "cf": 36, "logn_c": 3.0, "pivot_delta": 3.0}
+    }}
+  ]
+}

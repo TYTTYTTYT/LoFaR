@@ -1,0 +1,36 @@
+{
+  "model": "qwen3-235b-a22b",
+  "method": "lofar",
+  "rounds": [
+    {"name": "geometry, round 1", "stage": "geometry", "set": "small", "note": "reconstructed from the result folders", "candidates": {
+      "lc4096f36fs0lognpx1": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f35fs0lognpx1": {"L_c": 4096, "cf": 35, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f37fs0lognpx1": {"L_c": 4096, "cf": 37, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc2048f36fs0lognpx1": {"L_c": 2048, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc6144f36fs0lognpx1": {"L_c": 6144, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f38fs0lognpx1": {"L_c": 8192, "cf": 38, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "geometry, round 2", "stage": "geometry", "set": "small", "note": "reconstructed from the result folders", "candidates": {
+      "lc4096f34fs0lognpx1": {"L_c": 4096, "cf": 34, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc2048f35fs0lognpx1": {"L_c": 2048, "cf": 35, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "calibration, round 1", "stage": "calibration", "set": "small", "note": "reconstructed from the result folders", "candidates": {
+      "lc4096f35fs0lognpx1": {"L_c": 4096, "cf": 35, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f35fs0lognpx2": {"L_c": 4096, "cf": 35, "logn_c": 2.0, "pivot_delta": 0.0},
+      "lc4096f35fs0lognpx3": {"L_c": 4096, "cf": 35, "logn_c": 3.0, "pivot_delta": 0.0},
+      "lc4096f35fs0lognpx2pd2.25": {"L_c": 4096, "cf": 35, "logn_c": 2.0, "pivot_delta": 2.25},
+      "lc4096f35fs0lognpx2pd-2.25": {"L_c": 4096, "cf": 35, "logn_c": 2.0, "pivot_delta": -2.25}
+    }},
+    {"name": "calibration, round 2", "stage": "calibration", "set": "small", "note": "reconstructed from the result folders", "candidates": {
+      "lc4096f35fs0lognpx4": {"L_c": 4096, "cf": 35, "logn_c": 4.0, "pivot_delta": 0.0},
+      "lc4096f35fs0lognpx3pd1.5": {"L_c": 4096, "cf": 35, "logn_c": 3.0, "pivot_delta": 1.5},
+      "lc4096f35fs0lognpx3pd-1.5": {"L_c": 4096, "cf": 35, "logn_c": 3.0, "pivot_delta": -1.5}
+    }},
+    {"name": "calibration, whole set", "stage": "calibration", "set": "whole", "note": "reconstructed from the result folders", "candidates": {
+      "lc4096f35fs0lognpx1": {"L_c": 4096, "cf": 35, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f35fs0lognpx3": {"L_c": 4096, "cf": 35, "logn_c": 3.0, "pivot_delta": 0.0},
+      "lc4096f35fs0lognpx3pd1.5": {"L_c": 4096, "cf": 35, "logn_c": 3.0, "pivot_delta": 1.5},
+      "lc4096f35fs0lognpx3pd-1.5": {"L_c": 4096, "cf": 35, "logn_c": 3.0, "pivot_delta": -1.5}
+    }}
+  ]
+}

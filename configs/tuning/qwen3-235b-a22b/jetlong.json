@@ -1,0 +1,19 @@
+{
+  "model": "qwen3-235b-a22b",
+  "method": "jetlong",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "note": "reconstructed from the result folders", "candidates": {
+      "jl2048": {"sw": 2048},
+      "jl1024": {"sw": 1024},
+      "jl4096": {"sw": 4096}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "note": "reconstructed from the result folders", "candidates": {
+      "jl512": {"sw": 512}
+    }},
+    {"name": "whole set", "stage": "search", "set": "whole", "note": "reconstructed from the result folders", "candidates": {
+      "jl512": {"sw": 512},
+      "jl1024": {"sw": 1024},
+      "jl2048": {"sw": 2048}
+    }}
+  ]
+}

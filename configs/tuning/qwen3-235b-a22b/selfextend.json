@@ -1,0 +1,13 @@
+{
+  "model": "qwen3-235b-a22b",
+  "method": "selfextend",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "note": "reconstructed from the result folders", "candidates": {
+      "se1024g8": {"sw": 1024, "sg": 8},
+      "se512g8": {"sw": 512, "sg": 8},
+      "se2048g8": {"sw": 2048, "sg": 8},
+      "se1024g4": {"sw": 1024, "sg": 4},
+      "se1024g16": {"sw": 1024, "sg": 16}
+    }}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "question_id": "syn0159",
+ "question_type": "single-session-user",
+ "question": "What waist size did I order for my new dark-wash jeans?",
+ "answer": "31",
+ "rationale": "In the 2023/05/22 session the user says they ordered dark-wash slim jeans in a 31 waist.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/22 (Mon) 16:18",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm starting a new job at an architecture firm in two weeks and the dress code is \"smart casual\", which honestly could mean anything. I've been in grad school for years and live in hoodies. Can you help me put together a small capsule wardrobe that won't break the bank?"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations on the new job! \"Smart casual\" at an architecture firm usually means polished but relaxed: think well-fitting basics, clean lines, and a few pieces with some personality. A capsule wardrobe is the perfect way to handle it.\n\n**Core capsule (around 15 pieces)**\n\n*Tops*\n- 3 plain T-shirts in white, navy and grey (heavier cotton looks more expensive)\n- 2 Oxford or poplin button-downs (white and light blue)\n- 1 fine-knit crew-neck sweater in navy or charcoal\n- 1 polo or knit polo for warmer days\n\n*Bottoms*\n- 2 pairs of chinos (stone/khaki and navy or olive)\n- 1 pair of dark jeans, if the office allows denim\n- 1 pair of tailored wool or wool-blend trousers for client meetings\n\n*Layers*\n- 1 unstructured blazer in navy or grey\n- 1 light jacket (chore coat, field jacket or a simple bomber)\n\n*Shoes*\n- 1 pair of minimal leather sneakers\n- 1 pair of loafers or derbies\n\n**Why this works**\nAlmost everything mixes and matches, so you can create 20+ outfits. Neutral colors keep it professional, and you can add personality through texture, a watch, or one statement piece.\n\n**Budget tips**\n- Spend more on shoes and the blazer; save on T-shirts.\n- Check Uniqlo, J.Crew Factory and COS sales for basics.\n- Thrift stores in good neighborhoods often have barely worn blazers.\n\nDo you know if denim is acceptable at your new office?"
+    },
+    {
+     "role": "user",
+     "content": "I asked during the interview and they said jeans are fine as long as they're dark and not ripped. Most people seemed to wear sneakers too. I'm a bit worried about looking too young though, since I'm 29 but look like a student."
+    },
+    {
+     "role": "assistant",
+     "content": "That's very common, and the good news is that a few small choices make a big difference. Looking \"grown-up\" in smart casual is mostly about fit, fabric and finishing touches.\n\n**How to look more polished**\n\n1. **Fit is everything.** Clothes that are slightly too big are the main thing that makes people look younger. Shirts should end at mid-zip of your trousers if untucked; shoulders should sit right at your shoulder bone.\n\n2. **Choose structured fabrics.** Oxford cloth, merino wool and heavier cotton look more mature than thin jersey or graphic prints.\n\n3. **Collars help.** A button-down or knit polo instantly reads more \"professional\" than a T-shirt.\n\n4. **Neat grooming.** A fresh haircut and tidy facial hair (or clean shave) are surprisingly powerful.\n\n5. **Upgrade your sneakers.** Swap running shoes for clean white or black leather sneakers. Keep them clean!\n\n6. **Add one or two \"adult\" accessories.**\n   - A simple watch with a leather or metal strap\n   - A leather belt that matches your shoes\n   - A nice canvas or leather bag instead of a backpack covered in pins\n\n7. **Avoid logos and slogans.** Big branding tends to read young.\n\n**Outfit formula that always works:**\nDark jeans + Oxford shirt + leather sneakers + optional navy sweater on top. It's simple, comfortable and looks like you know what you're doing.\n\nWould you like help figuring out which items to buy first with a limited budget?"
+    },
+    {
+     "role": "user",
+     "content": "Yes please. I already ordered dark-wash slim jeans in a 31 waist from Uniqlo last night, so that's one thing done. My budget is about $400 for everything else right now.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "Great start! With about $400, the goal is to cover a full week of outfits first and add the nicer pieces as you get paid. Here's a prioritized shopping list:\n\n**Phase 1: Essentials for week one (about $250)**\n| Item | Approx. price | Where |\n|---|---|---|\n| 2 Oxford shirts (white, light blue) | $60-80 | Uniqlo, J.Crew Factory |\n| 1 pair of navy or olive chinos | $40-50 | Uniqlo, Gap |\n| 3 heavyweight T-shirts | $45 | Uniqlo U, Muji |\n| 1 merino crew sweater | $40-50 | Uniqlo |\n| Leather belt | $20-30 | Target, Uniqlo |\n\n**Phase 2: Shoes (about $100-130)**\nMinimal white leather sneakers are the single biggest upgrade. Good options in your budget:\n- Vans Lowland or Adidas Stan Smith (classic and versatile)\n- Koio or Common Projects are great, but over budget for now\n\n**Phase 3: After your first paycheck**\n- An unstructured navy blazer\n- Loafers or derbies\n- A second pair of chinos in stone or khaki\n\n**Money-saving tips**\n- Sign up for store emails before buying; you'll often get 15-20% off.\n- Check whether your local thrift stores have a \"work clothes\" rack.\n- Try things on in-store and order online if your size is out of stock.\n\nWith these, you'll have at least 10 different outfits for your first two weeks. Want me to sketch those out day by day?"
+    },
+    {
+     "role": "user",
+     "content": "That would be awesome. I'll have the jeans, two Oxfords, the navy chinos, T-shirts, the sweater and white sneakers. Can you plan my first week of outfits so I don't have to think too hard in the mornings?"
+    },
+    {
+     "role": "assistant",
+     "content": "Absolutely, here's a no-stress plan for your first week. The idea is to start slightly more polished on day one and relax a bit as you see what colleagues actually wear.\n\n**Monday (first day, make a good impression)**\n- Light blue Oxford, tucked in\n- Navy chinos\n- Leather belt\n- White sneakers\n*Why:* polished but not stiff; the tuck makes it look intentional.\n\n**Tuesday**\n- White T-shirt\n- Navy merino sweater on top\n- Dark jeans\n- White sneakers\n*Why:* relaxed but neat; the sweater collar adds structure.\n\n**Wednesday**\n- White Oxford, untucked or half-tucked\n- Dark jeans\n- White sneakers\n*Why:* classic smart casual, very hard to get wrong.\n\n**Thursday**\n- Grey T-shirt\n- Navy chinos\n- Sweater draped over shoulders or carried for air conditioning\n*Why:* comfortable for a mid-week day of meetings or desk work.\n\n**Friday**\n- Light blue Oxford, sleeves rolled\n- Dark jeans\n- White sneakers\n*Why:* Friday tends to be the most casual day; rolled sleeves keep it relaxed.\n\n**Morning-saving tips**\n- Lay out the next day's outfit the night before.\n- Hang shirts right after washing to avoid ironing; a cheap handheld steamer helps a lot.\n- Keep a lint roller by the door.\n\nBy the end of the week you'll know if people wear blazers to meetings, which will tell you what to buy next."
+    },
+    {
+     "role": "user",
+     "content": "Thanks! One more thing: some site visits are on the schedule, so I'll occasionally be on construction sites. What should I wear on those days without looking totally out of place back in the office?"
+    },
+    {
+     "role": "assistant",
+     "content": "Good question, since site visits are part of architecture life and the clothing needs are very different. You'll want to be safe and practical but still able to walk back into the office looking reasonable.\n\n**Safety first**\nMost sites require personal protective equipment, usually provided or specified by the contractor:\n- **Hard hat** and **high-visibility vest** (often provided at the site)\n- **Safety boots** with protective toes, which you'll likely need to buy yourself\n- Sometimes **safety glasses and gloves**\n\nAsk your manager or the site lead what's required before your first visit.\n\n**Office-to-site outfit ideas**\n1. **Chore coat or field jacket** over a T-shirt or Oxford: durable, has pockets for a notebook and tape measure, and looks good in the office.\n2. **Darker chinos or work pants** in olive, navy or charcoal hide dust and mud better than light colors.\n3. **Safety boots that don't look like clunky work boots:** brands like Timberland PRO, Blundstone (safety line), Red Wing or Caterpillar have styles that pass in a casual office.\n4. **Layers:** sites are often colder or hotter than the office, so a sweater or fleece you can take off is helpful.\n\n**Practical tips**\n- Keep a small bag in the office with your boots, so you can change shoes before and after.\n- Avoid your nicest Oxford shirts on site days, since dust and sweat are hard on light fabrics.\n- A durable tote or backpack with a laptop sleeve works better than a leather bag on site.\n\nThat way, you'll look like you belong in both places."
+    },
+    {
+     "role": "user",
+     "content": "Super helpful, thank you. Do you have any tips for caring for the clothes so they last? I've definitely ruined sweaters in the dryer before."
+    },
+    {
+     "role": "assistant",
+     "content": "Ah, the classic shrunken sweater. Good care makes a huge difference in how long clothes last and how polished they look. Here's a quick guide:\n\n**Jeans**\n- Wash rarely (every 5-10 wears) and inside out in cold water to keep the dark color.\n- Hang to dry or tumble on low; heat fades and shrinks denim.\n\n**Oxford shirts**\n- Wash on a gentle cycle in cool or warm water.\n- Hang immediately on a hanger to reduce wrinkles.\n- Steam or iron while slightly damp for the crispest look.\n\n**Merino sweaters**\n- Hand wash or use the wool cycle with a wool-specific detergent.\n- **Never put them in the dryer.** Lay them flat on a towel to dry.\n- Fold them rather than hanging to avoid stretched shoulders.\n- Use a fabric shaver for pilling.\n\n**T-shirts**\n- Cold wash, low heat or hang dry.\n- Wash darks and lights separately.\n\n**Chinos**\n- Wash cold, inside out; hang dry if possible.\n- A quick steam freshens them up between wears.\n\n**Leather sneakers**\n- Wipe with a damp cloth after a few wears.\n- Use a leather cleaner and protector spray every couple of months.\n- Store with shoe trees or stuffed paper to keep their shape.\n\n**General habits**\n- Air out clothes after wearing them instead of washing every time.\n- Invest in decent hangers; wire hangers distort shoulders.\n- Mesh laundry bags protect delicate items in the machine.\n\nFollow these and your new work wardrobe should look sharp for years. Good luck with the new job!"
+    }
+   ]
+  }
+ ]
+}

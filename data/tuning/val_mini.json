@@ -1,0 +1,1630 @@
+{
+"ruler_per_task": 15,
+"lme_frac": 0.3,
+"seed": 0,
+"lme_data": "tuning/lme_syn_v1.json",
+"ruler": [
+{
+"group": "cwe",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 0,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 1,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 2,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 3,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 4,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 5,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 6,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 7,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 8,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 9,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 10,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 11,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 12,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 13,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "cwe",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "fwe",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_1",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_2",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multikey_3",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multiquery",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_multivalue",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_1",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_2",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "niah_single_3",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_1",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "qa_2",
+"id": 14,
+"stratum": 0,
+"pool": 50
+},
+{
+"group": "vt",
+"id": 14,
+"stratum": 0,
+"pool": 50
+}
+],
+"lme": [
+{
+"group": "knowledge-update",
+"id": "syn0003",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0010",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0013",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0016",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0017",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0025",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0026",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0027",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0030",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0032",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0035",
+"stratum": "",
+"pool": 36
+},
+{
+"group": "knowledge-update",
+"id": "syn0038_abs",
+"stratum": "abs",
+"pool": 3
+},
+{
+"group": "multi-session",
+"id": "syn0044",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0046",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0048",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0049",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0053",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0056",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0058",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0059",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0072",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0074",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0077",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0078",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0079",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0085",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0088",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0091",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0095",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0097",
+"stratum": "",
+"pool": 60
+},
+{
+"group": "multi-session",
+"id": "syn0102_abs",
+"stratum": "abs",
+"pool": 6
+},
+{
+"group": "multi-session",
+"id": "syn0105_abs",
+"stratum": "abs",
+"pool": 6
+},
+{
+"group": "single-session-assistant",
+"id": "syn0109",
+"stratum": "",
+"pool": 28
+},
+{
+"group": "single-session-assistant",
+"id": "syn0116",
+"stratum": "",
+"pool": 28
+},
+{
+"group": "single-session-assistant",
+"id": "syn0117",
+"stratum": "",
+"pool": 28
+},
+{
+"group": "single-session-assistant",
+"id": "syn0119",
+"stratum": "",
+"pool": 28
+},
+{
+"group": "single-session-assistant",
+"id": "syn0121",
+"stratum": "",
+"pool": 28
+},
+{
+"group": "single-session-assistant",
+"id": "syn0123",
+"stratum": "",
+"pool": 28
+},
+{
+"group": "single-session-assistant",
+"id": "syn0125",
+"stratum": "",
+"pool": 28
+},
+{
+"group": "single-session-assistant",
+"id": "syn0126",
+"stratum": "",
+"pool": 28
+},
+{
+"group": "single-session-preference",
+"id": "syn0137",
+"stratum": "",
+"pool": 15
+},
+{
+"group": "single-session-preference",
+"id": "syn0141",
+"stratum": "",
+"pool": 15
+},
+{
+"group": "single-session-preference",
+"id": "syn0142",
+"stratum": "",
+"pool": 15
+},
+{
+"group": "single-session-preference",
+"id": "syn0148",
+"stratum": "",
+"pool": 15
+},
+{
+"group": "single-session-user",
+"id": "syn0149",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0150",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0151",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0157",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0161",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0165",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0166",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0174",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0176",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0177",
+"stratum": "",
+"pool": 32
+},
+{
+"group": "single-session-user",
+"id": "syn0183_abs",
+"stratum": "abs",
+"pool": 3
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0184",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0188",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0189",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0193",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0196",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0198",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0199",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0204",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0205",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0212",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0215",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0218",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0220",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0223",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0229",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0230",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0236",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0239",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0241",
+"stratum": "",
+"pool": 64
+},
+{
+"group": "temporal-reasoning",
+"id": "syn0248_abs",
+"stratum": "abs",
+"pool": 3
+}
+]
+}

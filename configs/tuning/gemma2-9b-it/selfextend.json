@@ -1,0 +1,13 @@
+{
+  "model": "gemma2-9b-it",
+  "method": "selfextend",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "se1024g32": {"sw": 1024, "sg": 32},
+      "se512g32": {"sw": 512, "sg": 32},
+      "se2048g32": {"sw": 2048, "sg": 32},
+      "se1024g16": {"sw": 1024, "sg": 16},
+      "se1024g64": {"sw": 1024, "sg": 64}
+    }}
+  ]
+}

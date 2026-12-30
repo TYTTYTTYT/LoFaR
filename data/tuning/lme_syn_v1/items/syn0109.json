@@ -1,0 +1,47 @@
+{
+ "question_id": "syn0109",
+ "question_type": "single-session-assistant",
+ "question": "I wanted to follow up on the two-player game suggestions you gave me for weeknights with my wife. Which one did you say plays in about fifteen minutes and is the easiest to teach?",
+ "answer": "Patchwork",
+ "rationale": "In the 2023/05/21 session the assistant's first reply lists five two-player games with play times; only Patchwork is given as 15-20 minutes and the simplest to teach.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/21 (Sun) 01:17",
+   "turns": [
+    {
+     "role": "user",
+     "content": "Any good two-player board games for me and my wife on weeknights? We've got maybe 30-45 minutes."
+    },
+    {
+     "role": "assistant",
+     "content": "Here are five that fit a weeknight window well:\n\n1. **Patchwork** (15-20 min): You buy oddly shaped pieces with buttons and time to fill your own board. The rules are the simplest of the bunch, so you can teach it in about five minutes and play twice in one evening.\n2. **Jaipur** (25-30 min): A quick trading game where you collect and sell goods while managing a herd of camels. Light rules, lots of push-your-luck tension.\n3. **7 Wonders Duel** (30-40 min): The meatiest pick. You draft cards from a shared layout to build a civilization, with three different ways to win. Expect the first game to run a little long.\n4. **Lost Cities** (about 30 min for a full three-round match): A card game about funding expeditions. Easy to learn, but deciding when to commit to a color is surprisingly agonizing.\n5. **Codenames Duet** (20-30 min): Cooperative word-guessing. You work together to find your agents in a grid of words before you run out of turns.\n\nWant me to sort them by how competitive they feel?",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "Yeah, she's not super into cutthroat games. Which ones feel the least competitive?"
+    },
+    {
+     "role": "assistant",
+     "content": "Good to know, that changes the ranking a fair bit. From gentlest to most confrontational:\n\n1. **Codenames Duet**: Fully cooperative, so there's no opponent at all. You win or lose together, and the conversation after a bad clue is usually the fun part.\n2. **Lost Cities**: You play mostly on your own side of the table. The only interaction is discarding cards the other person might want, which feels mild.\n3. **Patchwork**: There is a shared market, so occasionally you'll take a piece the other person wanted, but it rarely feels mean. It plays like two people working on puzzles side by side.\n4. **Jaipur**: More direct. Grabbing all the camels or snapping up the leather right before she sells can sting.\n5. **7 Wonders Duel**: The most aggressive, since you can win outright by military pressure or by locking the other player out of science.\n\nOther low-conflict options: **Fog of Love** (romantic-comedy role-play), **The Mind** (cooperative, nearly silent) and **Cascadia** (almost no direct interaction).\n\nI'd start with Codenames Duet or Lost Cities and see how she likes it."
+    },
+    {
+     "role": "user",
+     "content": "Our coffee table is pretty small. Which ones need the least space?"
+    },
+    {
+     "role": "assistant",
+     "content": "From smallest footprint to largest:\n\n1. **Lost Cities**: Just a slim board and two rows of cards per person. You can even skip the board and play on a lap tray.\n2. **Jaipur**: A market row of five cards in the middle plus your hand and two little token piles. Fits on a TV tray.\n3. **Codenames Duet**: A 5x5 grid of word cards plus a small stand for the key card. About the size of a placemat.\n4. **Patchwork**: Two personal boards, a small time track and a ring of patch pieces around them. The ring is what eats space, so you might need the full table.\n5. **7 Wonders Duel**: The largest. Card layouts, a military track, progress tokens, and each player's built cards spread out in front of them.\n\nSpace-saving tricks:\n- Keep a cheap lap desk or a folding tray around as a second surface for discards and tokens.\n- Use a small bowl for coins and tokens so they don't roll everywhere.\n- For card games, a shoebox lid works as a tidy discard tray.\n\nLost Cities and Jaipur are the easiest wins on a small table."
+    },
+    {
+     "role": "user",
+     "content": "Cool. Any tips for actually making game night a habit so we don't forget about it?"
+    },
+    {
+     "role": "assistant",
+     "content": "A few things that tend to work for couples:\n\n1. **Pick a fixed night.** \"Tuesday is game night\" sticks far better than \"whenever we're free.\" Put it on a shared calendar.\n2. **Keep the games out.** If the box sits on a shelf by the couch instead of in a closet, you'll play it more. One game out at a time is enough.\n3. **Set a short default.** Agree that game night can be a single 20-minute game. Low commitment means you won't skip it when you're tired.\n4. **Pair it with something you already do.** After dinner with tea, or right before your usual show, turns it into a routine instead of a decision.\n5. **Rotate who picks.** Alternating weeks keeps it fair and gives her a say, which matters if she's less into competitive games.\n6. **Track results lightly.** A notebook of who won what is a fun running joke, or for co-op games, a log of your best score.\n7. **Add one new game every month or two.** Novelty helps, but too many new games at once turns it into homework.\n\nWant a four-week starter rotation using the games above?"
+    }
+   ]
+  }
+ ]
+}

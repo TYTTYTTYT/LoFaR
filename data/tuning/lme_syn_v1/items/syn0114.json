@@ -1,0 +1,39 @@
+{
+ "question_id": "syn0114",
+ "question_type": "single-session-assistant",
+ "question": "Hey, following up on our chat last week when I was restarting my Animal Crossing island with the rainy fishing-village theme. You gave me a final shortlist of names, and you pointed out one that would be easiest for my nephew to spell. Which one was that?",
+ "answer": "Puddles",
+ "rationale": "In the 2023/05/25 session the assistant's final shortlist (turn 5) flags Puddles as the easiest name for the user's nephew Theo to spell.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/25 (Thu) 11:38",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm restarting my Animal Crossing island from scratch and want the theme to be a rainy little fishing village, lots of docks, lanterns, moody colors. Can you help me come up with a name for it?"
+    },
+    {
+     "role": "assistant",
+     "content": "Love that theme. A rainy fishing village gives you a lot to work with: weathered wood, nets, lanterns, puddles, foggy cliffs. Here are some directions to get you started:\n\n**Moody and coastal**\n- Fogharbor\n- Greywater Landing\n- Stormhaven\n- Saltmist Reach\n\n**Cozy village feel**\n- Lantern Quay\n- Little Wharfton\n- Rainbarrel Bay\n\n**Old-world fishing town**\n- Netmender's Rest\n- Kipperton\n- Oyster Hollow\n\nA couple of tips while you think it over: say the name out loud with \"Welcome to...\" in front of it, because the residents and Isabelle will repeat it constantly. Also picture it on your town flag and in the airport. Want me to lean more whimsical or more gloomy?"
+    },
+    {
+     "role": "user",
+     "content": "Oh wait, island names can only be 10 characters, so half of those won't fit. Also my nephew Theo, he's 6, plays on my island when he visits on weekends, so something he can actually spell would be nice."
+    },
+    {
+     "role": "assistant",
+     "content": "Good catch, the 10-character limit cuts a lot. Here's a fresh batch that all fit:\n\n**Fits the rainy mood**\n- Rainwick (8)\n- Drizzlby (8)\n- Mistcove (8)\n- Greybrook (9)\n\n**Fishing village vibe**\n- Netherby (8)\n- Kelpford (8)\n- Tidewick (8)\n- Hookhaven (9)\n\n**Short and snappy**\n- Wharf (5)\n- Nettle (6)\n- Brine (5)\n\nThe \"-wick\" and \"-by\" endings give that old English harbor town feel, which matches the docks and lanterns, while the short ones look clean on signs and on the town flag. Keep in mind that your island name also shows up on your passport, in letters from villagers, and every time someone visits by Dodo Airlines. Want me to narrow it down to a final few with reasons, so you can pick?"
+    },
+    {
+     "role": "user",
+     "content": "Yes please. Give me a final shortlist of five with a one-line reason for each and I'll pick tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's my final five, all within the 10-character limit:\n\n1. **Mistcove** – Sounds foggy and tucked away, perfect if you build the village around a sheltered beach with lanterns along the dock.\n2. **Tidewick** – Has that old harbor-town ring, and it suits a layout with lots of piers and boardwalk paths.\n3. **Puddles** – The easiest of the bunch for Theo to spell, and it's playful enough that it still feels rainy without being gloomy.\n4. **Kelpford** – Leans into the fishing side; great if you plan a big fish market area or a flea market by the water.\n5. **Drizzlby** – The moodiest of the set, nice if you go heavy on dark wood, grey paths, and rainy-day outfits for your villagers.\n\nIf you're torn, try typing each one into the naming screen and look at how it appears on the passport. Have fun with the rebuild!",
+     "has_answer": true
+    }
+   ]
+  }
+ ]
+}

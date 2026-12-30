@@ -1,0 +1,1502 @@
+{
+"syn0001": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0002": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0003": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0004": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0005": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0006": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0007": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0008": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0009": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0010": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0011": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0012": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0013": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0014": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0015": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0016": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0017": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0018": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0019": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0020": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0021": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0022": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0023": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0024": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0025": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0026": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0027": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0028": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0029": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0030": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0031": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0032": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0033": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0034": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0035": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0036": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0037_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0038_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0039_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0040": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0041": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0042": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0043": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0044": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0045": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0046": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0047": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0048": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0049": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0050": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0051": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0052": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0053": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0054": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0055": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0056": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0057": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0058": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0059": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0060": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0061": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0062": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0063": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0064": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0065": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0066": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0067": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0068": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0069": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0070": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0071": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0072": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0073": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0074": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0075": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0076": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0077": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0078": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0079": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0080": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0081": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0082": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0083": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0084": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0085": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0086": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0087": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0088": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0089": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0090": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0091": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0092": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0093": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0094": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0095": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0096": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0097": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0098": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0099": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0100_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0101_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0102_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0103_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0104_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0105_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0106": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0107": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0108": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0109": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0110": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0111": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0112": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0113": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 4
+},
+"syn0114": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0115": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0116": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0117": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0118": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0119": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0120": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0121": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0122": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0123": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0124": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0125": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0126": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0127": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0128": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0129": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0130": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0131": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0132": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0133": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0134": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0135": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0136": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0137": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0138": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0139": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0140": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0141": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0142": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0143": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 3
+},
+"syn0144": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0145": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0146": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0147": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0148": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0149": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0150": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0151": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0152": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0153": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0154": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0155": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0156": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0157": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0158": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0159": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0160": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0161": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0162": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0163": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0164": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0165": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0166": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0167": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0168": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0169": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0170": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0171": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0172": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0173": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0174": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0175": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0176": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0177": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0178": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0179": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0180": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0181_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0182_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0183_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0184": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0185": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0186": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0187": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0188": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0189": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0190": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0191": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0192": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 3
+},
+"syn0193": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0194": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0195": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0196": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0197": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0198": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0199": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0200": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0201": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0202": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0203": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0204": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0205": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0206": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0207": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0208": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0209": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0210": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0211": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0212": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0213": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0214": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0215": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0216": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0217": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0218": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0219": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0220": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0221": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0222": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0223": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0224": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0225": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0226": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0227": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0228": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0229": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0230": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0231": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0232": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0233": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0234": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0235": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0236": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0237": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0238": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 3
+},
+"syn0239": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0240": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0241": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0242": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0243": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0244": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 3
+},
+"syn0245": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0246": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0247": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0248_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+},
+"syn0249_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 2
+},
+"syn0250_abs": {
+"answerable_without": false,
+"flags": [],
+"match": 1.0,
+"round": 1
+}
+}

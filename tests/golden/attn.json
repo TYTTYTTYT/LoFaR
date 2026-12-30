@@ -1,0 +1,88 @@
+{
+ "env": {
+  "gpu": "NVIDIA H200",
+  "torch": "2.14.0+cu126"
+ },
+ "cases": {
+  "prefill causal GQA 4096": {
+   "sha256": "ab3574e7fded8e676015e31805cc83ba63a9295e56eb54edcdd8aa35f709381d",
+   "o_abs_sum": 415294.75,
+   "lse_sum": 959639.0625
+  },
+  "prefill causal chunk 1024 of 6144 keys": {
+   "sha256": "bf39d9aaac1cd47a2ddebd2e0e785329d0870bfba42fb6b6076e33704790c122",
+   "o_abs_sum": 44434.89453125,
+   "lse_sum": 283030.3125
+  },
+  "prefill non-causal 777 x 3001": {
+   "sha256": "2fcaebddaf07d27173304fb56b53d44f34b3ddcb6fd48dc150eab38c7133941b",
+   "o_abs_sum": 46572.25,
+   "lse_sum": 199140.0625
+  },
+  "prefill window (1024, 0)": {
+   "sha256": "909daefebe147de228543bea58dce67f0ca2e26fab392530600b8a659efecedc",
+   "o_abs_sum": 517988.875,
+   "lse_sum": 876312.875
+  },
+  "prefill causal MHA 2048": {
+   "sha256": "ac3ad834655d2b0567122487efd69e6e2ec84cba2095f1ddce7e3467fabaecf6",
+   "o_abs_sum": 292872.25,
+   "lse_sum": 434463.21875
+  },
+  "prefill causal GQA 40/8 (14B)": {
+   "sha256": "4786956e78027a6e150fbc9b8e76d3f84de3d3c60efd7a6e8f1d101fa4498296",
+   "o_abs_sum": 372054.4375,
+   "lse_sum": 543080.0
+  },
+  "decode B=1 auto splits": {
+   "sha256": "b0963f88b8e2efb25c6632a240e88662ef78c0ba4b29958616a2b30e9c4d4381",
+   "o_abs_sum": 15.127740859985352,
+   "lse_sum": 344.4486389160156
+  },
+  "decode B=8 auto splits": {
+   "sha256": "38f0fd3ffce85488cec16b2be10bf68952d7acc6c9413d360fdedf7c5bce696a",
+   "o_abs_sum": 268.1160888671875,
+   "lse_sum": 2357.73291015625
+  },
+  "decode B=44 splits=1 pack": {
+   "sha256": "55e30e2ab66098203154d0312ae75629e2af8b4b3f025badfd18df6a3ae5b27e",
+   "o_abs_sum": 3805.05126953125,
+   "lse_sum": 10529.5556640625
+  },
+  "decode B=16 MHA splits=1": {
+   "sha256": "ba6027857dcd00f03b42f5ac7f92fdbe1cbc345d1a694649119af32bb2ac1ddf",
+   "o_abs_sum": 2034.9625244140625,
+   "lse_sum": 3511.694580078125
+  },
+  "decode B=1 split-KV 1M keys": {
+   "sha256": "afbf02c80d18114ed8a0b18ee7804e46c5a598d0cdbcaba33f6fb37877a266be",
+   "o_abs_sum": 3.2901835441589355,
+   "lse_sum": 443.6917724609375
+  },
+  "far d64/dv128 plain": {
+   "sha256": "86572d082d05ad1ebfe449de6b1317a506a829df9c2445367a47c67c4ea0d13a",
+   "o_abs_sum": 9136.5341796875,
+   "lse_sum": 170364.640625
+  },
+  "far d64/dv128 sink-scale": {
+   "sha256": "da0d201c85fb5926fa1790b3b3b22d9de1c26b1684362bce978c145c3d0a2f75",
+   "o_abs_sum": 9211.93359375,
+   "lse_sum": 158146.96875
+  },
+  "far d64/dv128 sink-scale decode row": {
+   "sha256": "17d3f98fb9f7d574310c803856e05a87341e03717bf1936fa5ac443091928e30",
+   "o_abs_sum": 6.333389759063721,
+   "lse_sum": 366.70263671875
+  },
+  "v_head_div 4 causal": {
+   "sha256": "e8b8cc6f7e167c7a2d8435caf1ede2256f88480da054741dfd8d55ffe1b13ceb",
+   "o_abs_sum": 294940.875,
+   "lse_sum": 434463.21875
+  },
+  "v_head_div 4 non-causal 500 x 2600": {
+   "sha256": "11f033466152016ffafe5c1bd4c1894fc10f8bc2aa28bb8f16537953fa6d3fe9",
+   "o_abs_sum": 31639.99609375,
+   "lse_sum": 125851.890625
+  }
+ }
+}

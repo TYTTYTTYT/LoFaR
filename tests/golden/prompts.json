@@ -1,0 +1,170 @@
+{
+"qwen3-8b/gsm8k/{}": [
+1319,
+"13e46f77bc6a98f1b0a196bcf1a05578ef538f8ecb35be066259577a7c140fda"
+],
+"qwen3-8b/mmlu/{}": [
+14042,
+"4844bdb87dcad8dc222d9f01e4ab6ced021170b57423daad11195c9a6f881e39"
+],
+"qwen3-8b/math500/{}": [
+500,
+"596405a425f84d74df82567115d67c7451597a4b609736effddb278c0b6c64a3"
+],
+"qwen3-8b/humaneval/{}": [
+164,
+"e5e19315fc5d61b4d1a58c7592ff608743e526f5fa8bacae09f7aed1c4de5670"
+],
+"qwen3-8b/mmlu_pro/{}": [
+1400,
+"de4ed43a2b33c5d391deb14e1c1a1bb43ede87d13105440778e021fd80befa7c"
+],
+"qwen3-8b/ruler/{\"length\": 131072}": [
+650,
+"adf02995de77e66c113d0a761dfb7e782ee26ceaf0a290f2081be8874d858f44"
+],
+"qwen3-8b/lme/{}": [
+500,
+"f74921b0406e021741489c4908e8e5502228579832f2ab13a3f4f62c9c9b6d20"
+],
+"qwen3-8b/lbv1/{}": [
+3750,
+"7e16c1f8d314d45783fbf367ae8fdd3812cc230d0fc31ebe622287c965a3f3d0"
+],
+"qwen3-8b/lbv1/{\"trunc\": 3500}": [
+3750,
+"3565c71d5215d0b6da263c4f50de3db9a4d917fe79a1bba3fc7c1b58f53a748f"
+],
+"qwen3-8b/lbv2/{\"trunc\": 120000}": [
+503,
+"cd38071379bfc1e31827470c791c60f16c8d0ebdb5dbf2b9170e0009d985b20b"
+],
+"qwen3-8b/lbv2/{\"trunc\": 3500}": [
+503,
+"a14cf567b5ee251a15bac93f5a10da7b7043b05b5cb7d1fb05e531a0b088409e"
+],
+"qwen3-8b/ib/{\"per_task\": 100, \"trunc\": 127000}": [
+700,
+"420250234742cb23e143c62b74a1f6a27d9e62dd95968e9f24fb10d80d7dc480"
+],
+"qwen3-8b/niah4/{}": [
+100,
+"8413132608ae38a5c9f6e0cad3e2d40cba40cc523aeef5c307dcd2e6da3532cf"
+],
+"qwen3-8b/niah4/{\"hint\": true}": [
+100,
+"86b8726d1629c2e3a636746eb3d3bb84b996e9271c6d768313b70e0ee48d1548"
+],
+"llama3-8b-instruct/gsm8k/{}": [
+1319,
+"f04de6bf073267713a139141b74d129008f54b15f5e1ea384b1a46ee71b20b76"
+],
+"llama3-8b-instruct/mmlu/{}": [
+14042,
+"665bd3a74e7195f8407787a3c0f6a60fec0a625189cbdcdd4f5248f338278dd6"
+],
+"llama3-8b-instruct/math500/{}": [
+500,
+"e451581935e080a94afb0430afe844bb76be1d894e34a7d01f500f27c527e7b6"
+],
+"llama3-8b-instruct/humaneval/{}": [
+164,
+"d4f72fc0114faa60b0bf3e696f5c6c5a3ae5bfc73d662cb572fc8810fcb3bb52"
+],
+"llama3-8b-instruct/mmlu_pro/{}": [
+1400,
+"fc13e9ccac8177d67e9bab54b20d7d36b7b59dfd1533d64a5f707cd65e7b5684"
+],
+"llama3-8b-instruct/ruler/{\"length\": 131072}": [
+650,
+"14d031fdb81e0b416ea40304b9bdd74b9e86a845b8d778dc76b511fd4eb3a113"
+],
+"llama3-8b-instruct/lme/{}": [
+500,
+"0bfbcc5c04a2dbdd3822179aa87257b4d6d75548dd840bb5c9455054b964e460"
+],
+"llama3-8b-instruct/lbv1/{}": [
+3750,
+"ee3d5e5c04436f5ea88f3435425c1b416a83f7ee5fcdf59640f124ee974b58a0"
+],
+"llama3-8b-instruct/lbv1/{\"trunc\": 3500}": [
+3750,
+"a587f3b14ae47483629513bbd5f25f783149645b50dc02eab8e895b6c0b6bd92"
+],
+"llama3-8b-instruct/lbv2/{\"trunc\": 120000}": [
+503,
+"45afadc21e6cf16ce31825ba9d7a1ca0ccb932b88c276127a6a91149f478d9d9"
+],
+"llama3-8b-instruct/lbv2/{\"trunc\": 3500}": [
+503,
+"4b0fd5440048c30307de71479b5fceb41289974a13e83258fc4e4aeb1b97c494"
+],
+"llama3-8b-instruct/ib/{\"per_task\": 100, \"trunc\": 127000}": [
+700,
+"808a632cf6f3e867584676960260af060753fec695f0f21d7691b1441f9aaa70"
+],
+"llama3-8b-instruct/niah4/{}": [
+140,
+"170ed27657a90df22b30655cc04022733ee0a9164336f43aad7940b8f86daf32"
+],
+"llama3-8b-instruct/niah4/{\"hint\": true}": [
+140,
+"3351329736405b567b1eeb48768e82b318920491b690fc107cf43e77bb78df3b"
+],
+"olmo2-7b-instruct/gsm8k/{}": [
+1319,
+"57727a8331ec65a1918e00bdec34eb0c63f31002cb40d60d915d3912a1fa1c0b"
+],
+"olmo2-7b-instruct/mmlu/{}": [
+14042,
+"04d42c1c656494a768bbc8d89e1f85556606dbe3a252c731ed383cf03eaa94a4"
+],
+"olmo2-7b-instruct/math500/{}": [
+500,
+"c612debdf03a93625b9d8301e51d330b745f2caee7c5a6a6caaf3eb429a3a51b"
+],
+"olmo2-7b-instruct/humaneval/{}": [
+164,
+"07dd43689f68ab30d6ee631ff495978006a3c9b5fcb5323f933e3b4743fc7ef0"
+],
+"olmo2-7b-instruct/mmlu_pro/{}": [
+1400,
+"1c3221820bdc21b120169cd6b912311095eafbbba4929fc6223a1fc14981660b"
+],
+"olmo2-7b-instruct/ruler/{\"length\": 131072}": [
+650,
+"c4034a881670e8568cbea60a549cd5ed400db623301f0c0247aa6e9558f9c6ed"
+],
+"olmo2-7b-instruct/lme/{}": [
+500,
+"e0aa707016cff15831fbe3c9fcb10789e8debe1b7e83c1156c69f2e8f7407b1c"
+],
+"olmo2-7b-instruct/lbv1/{}": [
+3750,
+"289b53ac91d7f9bbcabbba511a31d8e7d1e758e4608125c69c2182e9a4341197"
+],
+"olmo2-7b-instruct/lbv1/{\"trunc\": 3500}": [
+3750,
+"eaeb0d31a1c41e736525b7cf89cd20509a22a5e6f86568b91bbf770bdad72255"
+],
+"olmo2-7b-instruct/lbv2/{\"trunc\": 120000}": [
+503,
+"11adfe9ceb831cb8777ae4dcbddf5e9822f472704c47b820b2fc45bfdaf5a826"
+],
+"olmo2-7b-instruct/lbv2/{\"trunc\": 3500}": [
+503,
+"27c0ee7e6bc9b2beef012f96d41ca6f0d5ada4b43e267346d8d66196e1923f1d"
+],
+"olmo2-7b-instruct/ib/{\"per_task\": 100, \"trunc\": 127000}": [
+700,
+"713606352379984b0b3e70af3774678d93720a1c37dd7bddb6a11c22f1320f83"
+],
+"olmo2-7b-instruct/niah4/{}": [
+140,
+"466f560b8fda58d6925372a2a8f6e07503b6d5e9131e33f740d09a76c71304c4"
+],
+"olmo2-7b-instruct/niah4/{\"hint\": true}": [
+140,
+"0f98b67b3c7165f6ae28df3595ba46a7ec9783d68ae6e8c3063bd033e4dcf3ef"
+]
+}

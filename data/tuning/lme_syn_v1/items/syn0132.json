@@ -1,0 +1,111 @@
+{
+ "question_id": "syn0132",
+ "question_type": "single-session-assistant",
+ "question": "That pool workout you built with me one set at a time the weekend before last was great. What drill came right before the main set?",
+ "answer": "Fist drill",
+ "rationale": "In the 2023/05/21 session the assistant gave the workout set by set; turn 19 gives the pre-set of 4 x 50 fist drill, immediately followed by the main set in turn 21.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/21 (Sun) 13:30",
+   "turns": [
+    {
+     "role": "user",
+     "content": "Build me a pool workout, one set at a time?"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure! Warm-up first: 300 easy freestyle, breathing every third stroke. Tell me when you're done."
+    },
+    {
+     "role": "user",
+     "content": "Done. It's a 25 m pool btw"
+    },
+    {
+     "role": "assistant",
+     "content": "Perfect. Next: 6 x 50 kick with a board, 15 seconds rest between each."
+    },
+    {
+     "role": "user",
+     "content": "Legs are burning lol"
+    },
+    {
+     "role": "assistant",
+     "content": "Totally normal. Shake them out, then swim 4 x 25 catch-up drill at an easy pace."
+    },
+    {
+     "role": "user",
+     "content": "Remind me what catch-up is?"
+    },
+    {
+     "role": "assistant",
+     "content": "One hand waits out front until the other hand arrives and touches it, then it pulls."
+    },
+    {
+     "role": "user",
+     "content": "Ok got it, done"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice. Now 100 easy backstroke to reset your breathing before the next block."
+    },
+    {
+     "role": "user",
+     "content": "Done. Next?"
+    },
+    {
+     "role": "assistant",
+     "content": "8 x 25 sculling on your front, 10 seconds rest. Hands move in small figure eights."
+    },
+    {
+     "role": "user",
+     "content": "That was weird but fun"
+    },
+    {
+     "role": "assistant",
+     "content": "It builds feel for the water. Take a 1-minute rest at the wall and grab a drink."
+    },
+    {
+     "role": "user",
+     "content": "Ok, drank some water"
+    },
+    {
+     "role": "assistant",
+     "content": "Good. Next: 4 x 50 freestyle build, starting easy and getting faster each length."
+    },
+    {
+     "role": "user",
+     "content": "Done, feeling warmed up now"
+    },
+    {
+     "role": "assistant",
+     "content": "Great. Quick check: any shoulder twinges so far? If so, we'll keep the main set lighter."
+    },
+    {
+     "role": "user",
+     "content": "Nope shoulders fine"
+    },
+    {
+     "role": "assistant",
+     "content": "Pre-set: 4 x 50 fist drill, 20 seconds rest. Swim with closed fists to feel your forearms pull.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "Done! Arms feel heavy"
+    },
+    {
+     "role": "assistant",
+     "content": "Main set: 5 x 100 freestyle at a steady, strong pace, 30 seconds rest after each one."
+    },
+    {
+     "role": "user",
+     "content": "Phew, finished the main set"
+    },
+    {
+     "role": "assistant",
+     "content": "Well done! Cool-down: 200 easy, any stroke you like, long and relaxed. Great session!"
+    }
+   ]
+  }
+ ]
+}

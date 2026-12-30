@@ -1,0 +1,25 @@
+{
+  "model": "jet-nemotron-4b",
+  "method": "dca",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "dca24576l1024mc128k": {"dca_local": 1024},
+      "dca24576l2048mc128k": {"dca_local": 2048},
+      "dca24576l4096mc128k": {"dca_local": 4096}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "candidates": {
+      "dca24576l512mc128k": {"dca_local": 512},
+      "dca24576l256mc128k": {"dca_local": 256}
+    }},
+    {"name": "round 3", "stage": "search", "set": "small", "candidates": {
+      "dca24576l128mc128k": {"dca_local": 128}
+    }},
+    {"name": "whole set", "stage": "search", "set": "whole", "candidates": {
+      "dca24576l256mc128k": {"dca_local": 256},
+      "dca24576l1024mc128k": {"dca_local": 1024},
+      "dca24576l128mc128k": {"dca_local": 128},
+      "dca24576l2048mc128k": {"dca_local": 2048},
+      "dca24576l512mc128k": {"dca_local": 512}
+    }}
+  ]
+}

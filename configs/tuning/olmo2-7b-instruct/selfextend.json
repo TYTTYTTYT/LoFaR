@@ -1,0 +1,14 @@
+{
+  "model": "olmo2-7b-instruct",
+  "method": "selfextend",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "se1024g64": {"sw": 1024, "sg": 64},
+      "se256g64": {"sw": 256, "sg": 64},
+      "se512g64": {"sw": 512, "sg": 64},
+      "se2048g64": {"sw": 2048, "sg": 64},
+      "se1024g128": {"sw": 1024, "sg": 128},
+      "se2048g128": {"sw": 2048, "sg": 128}
+    }}
+  ]
+}

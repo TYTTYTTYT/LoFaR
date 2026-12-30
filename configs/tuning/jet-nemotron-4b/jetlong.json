@@ -1,0 +1,25 @@
+{
+  "model": "jet-nemotron-4b",
+  "method": "jetlong",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "jl1024": {"sw": 1024},
+      "jl2048": {"sw": 2048},
+      "jl4096": {"sw": 4096}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "candidates": {
+      "jl512": {"sw": 512},
+      "jl8192": {"sw": 8192}
+    }},
+    {"name": "round 3", "stage": "search", "set": "small", "candidates": {
+      "jl16384": {"sw": 16384}
+    }},
+    {"name": "whole set", "stage": "search", "set": "whole", "candidates": {
+      "jl8192": {"sw": 8192},
+      "jl512": {"sw": 512},
+      "jl1024": {"sw": 1024},
+      "jl2048": {"sw": 2048},
+      "jl4096": {"sw": 4096}
+    }}
+  ]
+}

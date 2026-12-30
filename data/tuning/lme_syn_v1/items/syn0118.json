@@ -1,0 +1,71 @@
+{
+ "question_id": "syn0118",
+ "question_type": "single-session-assistant",
+ "question": "Last week you gave me a bunch of fundraiser ideas for the cat rescue where I volunteer. You ended the list with one you called a stretch goal. What was that idea again? I'd like to look into it.",
+ "answer": "A duck race",
+ "rationale": "In the May 25 session the assistant's first reply lists fundraiser ideas and ends with 'As a stretch goal: a rubber duck race on a local creek'.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/25 (Thu) 09:27",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I volunteer at Whisker Haven, a small cat rescue, and we need to raise money for a new spay and neuter fund this summer. Got any fundraiser ideas a handful of volunteers could pull off?"
+    },
+    {
+     "role": "assistant",
+     "content": "Absolutely. Here are ideas that work well for small teams, roughly from easiest to most ambitious:\n\n1. **Pet photo contest:** people pay a small entry fee to submit a photo of their pet, and others vote with donations. Easy to run online, and people love sharing it.\n2. **Bake sale with cat-themed treats:** paw-print cookies, \"kitty cupcakes.\" Set up outside a local shop or at a farmers' market.\n3. **Sponsor-a-kennel:** supporters pay to sponsor a cat's space for a month, and you send them updates and photos of \"their\" cat.\n4. **Trivia night at a local pub or café:** teams pay to enter, with raffle prizes donated by local businesses.\n5. **Online auction:** collect donated items or services (a dinner, a haircut, artwork) and auction them on social media.\n\nAs a stretch goal: a **rubber duck race** on a local creek, where people buy numbered ducks and the first one past the finish line wins a prize. It takes more planning and usually a permit, but it draws a crowd and can raise a surprising amount.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "The trivia night sounds really fun and our volunteers are mostly pub-quiz people anyway. How do we actually run one though? None of us have ever organized anything like it."
+    },
+    {
+     "role": "assistant",
+     "content": "Trivia nights are easier than they look. Here's a simple plan.\n\n**Venue**\n- Ask a local pub, café or community hall. Many will host for free on a quiet weeknight because you bring customers.\n\n**Format**\n- **Teams of 4-6 people.**\n- **5-6 rounds of 10 questions:** general knowledge, music, movies, local history, animals (a fun nod to the cause).\n- **A picture round** handed out at the start.\n- **Breaks between rounds** for raffles or a short talk about the rescue.\n\n**Roles**\n- **Host/quizmaster:** reads questions and keeps energy up.\n- **Scorekeeper:** marks answer sheets.\n- **Volunteers:** sell raffle tickets and welcome teams.\n\n**Materials**\n- Answer sheets, pens, a microphone if the venue has one.\n- A scoreboard (whiteboard or projector).\n\n**Tips**\n- Keep questions fun, not too hard.\n- Mention the spay and neuter fund during breaks.\n- Have adoptable cat photos on display.\n\nA two-hour event with six rounds is ideal."
+    },
+    {
+     "role": "user",
+     "content": "How much should we charge per team? And how do we get prizes without spending our own money on them? Our budget for this is basically zero."
+    },
+    {
+     "role": "assistant",
+     "content": "**Entry fees**\n- **Per person:** many charity trivia nights charge about $5-15 per person.\n- **Per team:** a flat fee like $40-60 per team.\n- Consider your community: a modest fee encourages more people to come.\n\n**Prizes**\n- **Ask local businesses:** restaurants, cafés, salons, bookstores and pet shops often donate gift cards or items in exchange for a mention.\n- **Pet stores:** ask for gift baskets or vouchers.\n- **Venue:** may donate a free round of drinks or a meal.\n- **Volunteers:** homemade baked goods or crafts.\n\n**How to ask**\n- **Write a short letter or email** explaining the event, the cause and how you'll thank them (social media shoutouts, mention at the event).\n- **Visit in person:** it's harder to say no face to face.\n- **Offer visibility:** list sponsors on posters and social posts.\n\n**Extra fundraising during the night**\n- **Raffle tickets:** sell for small prizes.\n- **Mulligans:** let teams buy a \"cheat\" for a few dollars.\n- **Donation jar.**\n\nThese keep costs low and boost the total raised."
+    },
+    {
+     "role": "user",
+     "content": "Can you write a short social media post announcing the trivia night? It's on Friday June 23 at the Copper Kettle pub, starting at 7."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a post you can use:\n\n**Trivia Night for Whisker Haven!**\n\nThink you know your stuff? Gather your smartest friends and join us for a fun night of trivia, prizes and good causes!\n\n**Friday, June 23**\n**7 pm**\n**The Copper Kettle**\n\nAll proceeds go to our new **spay and neuter fund**, helping more cats find loving homes and keeping our community's cat population healthy.\n\nTeams of up to 6\nRaffle prizes from local businesses\nGreat food and drinks\n\nSpaces are limited, so message us to reserve your team's table!\n\n#WhiskerHaven #TriviaNight #AdoptDontShop #SpayAndNeuter\n\nFeel free to add a photo of one of your adoptable cats; posts with pictures get far more engagement."
+    },
+    {
+     "role": "user",
+     "content": "Love it, I'll post that tonight. What about the photo contest, how would we actually run that online? Most of our supporters are on Facebook."
+    },
+    {
+     "role": "assistant",
+     "content": "**Online pet photo contest**\n\n**1. Platform**\n- **Facebook or Instagram:** easy and free.\n- **Fundraising platforms:** some offer contest tools.\n\n**2. Entry**\n- **Small entry fee** (e.g., $5-10).\n- **Participants submit a photo** via email or a form.\n- **Post each photo** in an album.\n\n**3. Voting**\n- **\"Vote with a donation\":** each dollar equals one vote.\n- **Use a fundraising link** for donations, with the pet's name in the note.\n\n**4. Categories**\n- **Cutest Cat**\n- **Funniest Pet**\n- **Best Costume**\n\n**5. Prizes**\n- **Donated prizes:** pet supplies, gift cards, or a professional pet photo shoot.\n- **Bragging rights:** a \"winner\" badge on social media.\n\n**6. Promotion**\n- **Post updates** on leading entries.\n- **Encourage sharing.**\n\n**7. Timeline**\n- **Entry period:** 1-2 weeks.\n- **Voting period:** 1 week.\n- **Announce winners.**\n\n**Tips**\n- **Clear rules:** no human faces if you want to protect privacy.\n- **Thank participants.**\n\nIt's an easy, fun fundraiser that spreads awareness."
+    },
+    {
+     "role": "user",
+     "content": "How should we thank donors afterwards? We usually just post a thank-you on Facebook and that's about it."
+    },
+    {
+     "role": "assistant",
+     "content": "A little extra effort in thanking donors builds loyalty.\n\n**1. Personal thank-you messages**\n- **Email or message** each donor within a week.\n- **Mention their contribution** and its impact.\n\n**2. Thank-you cards**\n- **Handwritten notes** for larger donors or sponsors.\n- **Include a photo** of a cat helped by the fund.\n\n**3. Impact updates**\n- **Share results:** \"Thanks to you, we raised enough to cover spay and neuter surgeries for every cat in our care this summer.\"\n- **Post stories:** before-and-after photos of cats.\n\n**4. Public recognition**\n- **Social media shoutouts:** thank sponsors and donors.\n- **Website or newsletter:** a list of supporters.\n\n**5. Small gifts**\n- **Stickers, magnets or bookmarks** with your logo.\n\n**6. Invitations**\n- **Invite donors** to an open house or adoption day.\n\n**Tips**\n- **Be timely.**\n- **Be specific.**\n- **Be sincere.**\n\nThanking donors well makes them more likely to give again."
+    },
+    {
+     "role": "user",
+     "content": "Do we need to give donors receipts for tax purposes? We're a registered charity, but nobody on the team really knows the rules."
+    },
+    {
+     "role": "assistant",
+     "content": "Rules vary by country, but here are general guidelines.\n\n**United States**\n- **Donations over $250:** donors need a written acknowledgment for tax deductions.\n- **What to include:** charity name, donation amount, date, and a statement of whether goods or services were provided in return.\n- **Quid pro quo donations:** for donations over $75 where the donor receives something (e.g., trivia entry), you must tell them the deductible amount.\n\n**United Kingdom**\n- **Gift Aid:** donors can let you claim an extra 25 percent from the government if they're UK taxpayers. Collect Gift Aid declarations.\n\n**Canada**\n- **Official donation receipts** must include specific information.\n\n**General tips**\n- **Keep records** of all donations.\n- **Use templates.**\n- **Check with an accountant.**\n\nProviding receipts builds trust and encourages donations."
+    }
+   ]
+  }
+ ]
+}

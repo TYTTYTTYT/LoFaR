@@ -1,0 +1,71 @@
+{
+ "question_id": "syn0111",
+ "question_type": "single-session-assistant",
+ "question": "I'm finalizing the menu for my parents' anniversary dinner. When we talked about main courses, you mentioned one that could be cooked completely the day before. Which dish was that?",
+ "answer": "Braised short ribs with polenta",
+ "rationale": "In the May 21 session, the assistant's list of main courses (turn 7) notes that the braised short ribs with polenta are the only option that can be cooked completely the day before.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/21 (Sun) 17:19",
+   "turns": [
+    {
+     "role": "user",
+     "content": "My parents' 40th anniversary is coming up and I'm hosting a surprise dinner at my house on June 17 for about 18 people. Can you help me plan a timeline?"
+    },
+    {
+     "role": "assistant",
+     "content": "Congratulations to your parents, 40 years is a big one! Here's a working-backward timeline for a June 17 dinner:\n\n**4 weeks out (now)**\n- Lock the guest list and collect contact info for everyone.\n- Pick a co-conspirator who can get your parents to your house without raising suspicion.\n- Decide on the menu style: plated, buffet or family-style.\n\n**3 weeks out**\n- Send invitations with a clear \"it's a surprise\" note.\n- Rent or borrow anything you're short on: chairs, a second table, serving dishes, glassware.\n- Order any special items, like a cake or printed photos.\n\n**2 weeks out**\n- Follow up with anyone who hasn't replied.\n- Plan decorations and buy non-perishables.\n- Start collecting photos, stories or messages from guests.\n\n**1 week out**\n- Finalize the head count and seating.\n- Write a shopping list split into \"buy early\" and \"buy fresh.\"\n- Draft any toast or speech.\n\n**2 days out**\n- Big grocery run, clean the house, set up tables.\n\n**Day before**\n- Prep everything that can be made ahead, set the table, chill drinks.\n\n**Day of**\n- Final cooking, flowers, and a plan for where guests park and hide.\n\nDo you want help with any piece first, like invitations or the menu?"
+    },
+    {
+     "role": "user",
+     "content": "Invitations first. How do I word them so people actually keep it a secret, especially my aunt who can't keep anything quiet?"
+    },
+    {
+     "role": "assistant",
+     "content": "Ha, every family has one! A few tactics help a lot:\n\n**Make the secret impossible to miss**\n- Put it in the subject line or at the top: \"SHHH: Surprise 40th Anniversary Dinner (please keep it quiet!).\"\n- Repeat it near the RSVP line: \"Please don't mention this to Mom or Dad, even in passing.\"\n\n**Sample wording**\n> You're invited to a surprise dinner celebrating my parents' 40 years of marriage!\n> Saturday, June 17, 6:00 pm, at our house.\n> Please arrive by 5:30. They think they're coming over for a quiet dinner, so park on the next street over.\n> RSVP to me directly by June 7, and please keep this between us. No texts, calls or social media mentions to them.\n\n**For the aunt specifically**\n- Invite her later than everyone else, about 10 days out instead of three weeks. Less time to slip.\n- Give her a job, like bringing the flowers or helping with the photo display. People guard a secret better when they're part of it.\n- Call her rather than sending a written invite, so you can stress it personally.\n\n**Other safeguards**\n- Use a group text or email list that doesn't include your parents, and double-check before sending.\n- Ask guests not to post photos until after the party.\n- Have a cover story ready if your parents hear something, like \"We're just having a few people over.\""
+    },
+    {
+     "role": "user",
+     "content": "Love the idea of giving her a job. For decor, I'm thinking a ruby theme since it's 40 years. How can I do it without spending a fortune?"
+    },
+    {
+     "role": "assistant",
+     "content": "Ruby is a gorgeous theme and easy to do on a budget. Ideas by area:\n\n**Table**\n- **Linens:** White tablecloths with deep red runners. Runners are cheap, or cut lengths of red fabric and skip hemming.\n- **Centerpieces:** Grocery-store red roses or carnations in mismatched glass jars and bottles. Carnations last for days and cost far less.\n- **Candles:** Tea lights in red glass votives. Thrift stores often have bags of them.\n- **Napkins:** Red paper napkins look fine, or fold white cloth ones with a single rose stem tucked in.\n\n**Room**\n- A \"40 years\" banner you print at home on cardstock and string with twine.\n- Red and gold balloons in a small cluster, not everywhere. One statement corner beats a scattering.\n- Fairy lights draped over a mantel or doorway for warmth.\n\n**Photo display**\n- Print photos from each decade and clip them to a string with mini clothespins.\n- Frame their wedding photo as the centerpiece of the display.\n\n**Little touches**\n- Red-wrapped chocolates at each place setting.\n- A guest book or card box where people write a memory or a piece of advice.\n\n**Budget tips**\n- Dollar stores and thrift stores for vases and votives.\n- Borrow from friends who've hosted weddings or showers.\n- Buy flowers from a wholesale club two days before and keep them cool."
+    },
+    {
+     "role": "user",
+     "content": "I'm cooking myself but I don't want to be stuck in the kitchen all night. What would you suggest for the main course?"
+    },
+    {
+     "role": "assistant",
+     "content": "Smart thinking. For 18 people, you want a main that holds well and doesn't need you at the stove when guests arrive. Here are some options with what each asks of you:\n\n1. **Herb-crusted pork loin with roasted apples**\n   Two loins feed 18 comfortably. Prep the rub the night before, but it needs about 90 minutes in the oven on the day and has to rest and be sliced right before serving.\n\n2. **Lemon-garlic chicken thighs on sheet pans**\n   Very forgiving and budget-friendly. Marinate the day before, then roast for 40 minutes. You'll need to time it so it comes out close to dinner.\n\n3. **Braised short ribs with polenta**\n   The only one on this list you can cook completely the day before. Braises actually taste better after a night in the fridge, and you can lift off the fat easily once it's cold. On the day you just reheat gently in a low oven and make the polenta, which takes 20 minutes.\n\n4. **Grilled salmon with salsa verde**\n   Elegant, but it really has to be grilled at the last minute, and grilling for 18 means you're outside while everyone's inside.\n\n5. **Mushroom and spinach lasagna**\n   Great as a vegetarian option or second main. Assemble it the morning of and bake about an hour before serving.\n\nWhatever you choose, add a vegetarian dish if anyone needs one, and plan for about 6 to 8 ounces of protein per adult.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "Great. What sides and dessert would go well and keep things easy?"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a menu that stays mostly hands-off:\n\n**Sides**\n- **Green salad with a simple vinaigrette.** Wash and dry greens the day before, keep dressing in a jar, toss right before serving.\n- **Roasted vegetables.** Carrots, green beans or broccolini on sheet pans. Roast while the main rests, or serve at room temperature.\n- **Crusty bread and good butter.** Buy it the morning of, warm it for five minutes.\n- **One make-ahead starch if needed,** like a potato gratin that reheats well, or a grain salad with herbs and lemon.\n\n**Appetizers while guests wait**\n- A cheese and charcuterie board you set out before guests arrive.\n- Something red for the theme: caprese skewers or roasted red pepper dip.\n\n**Dessert**\n- **Order a cake** from a local bakery with a simple \"40\" or \"Happy Anniversary\" on top. One less thing to stress about.\n- **Or make a trifle** in a big glass bowl with layers of cake, berries and cream. It's best made the day before and looks festive with strawberries and raspberries.\n- Add a bowl of fresh strawberries and some chocolates for people who want something small.\n\n**Drinks**\n- A signature cocktail in a pitcher, maybe a sparkling ruby punch with cranberry, lemon and prosecco.\n- Wine, beer and a nonalcoholic option.\n\nWrite out a cooking schedule by the hour for the day of and tape it inside a cabinet. It takes the thinking out of it when guests start arriving."
+    },
+    {
+     "role": "user",
+     "content": "I'm also giving a toast and I'm nervous. How do I structure it so it's sweet but not too long?"
+    },
+    {
+     "role": "assistant",
+     "content": "A good toast is short, specific and ends with a raised glass. Aim for two to three minutes, roughly 300 to 400 words. Here's a structure:\n\n1. **Open with a welcome and thanks (15 seconds).**\n   \"Thank you all for coming, and for keeping this secret.\"\n\n2. **Set the scene (30 seconds).**\n   A sentence about how they met or their wedding day. Something only family would know, like the rainstorm at their reception or the car that broke down on the honeymoon.\n\n3. **One or two specific stories (60 to 90 seconds).**\n   Pick moments that show who they are as a couple. Little things work best: how Dad still brings Mom coffee every morning, or how they argue about directions on every road trip. Specific beats sentimental.\n\n4. **What you've learned from them (30 seconds).**\n   A line about what their marriage taught you or the family.\n\n5. **The toast itself (10 seconds).**\n   \"Please raise your glasses to Mom and Dad, and to 40 more years.\"\n\n**Tips for nerves**\n- Write it out, then reduce it to bullet points on a card.\n- Practice out loud three or four times, including once in front of someone.\n- Look at your parents for the emotional parts and at the room for the funny parts.\n- Have water nearby and pause after laughs.\n- It's okay to tear up. Pause, breathe, and keep going. Everyone will be on your side."
+    },
+    {
+     "role": "user",
+     "content": "Last thing: I want a slideshow of old photos, but most are prints in albums. What's the easiest way to digitize them?"
+    },
+    {
+     "role": "assistant",
+     "content": "You have a few options, depending on how many photos and how much time you have:\n\n**1. Phone scanning apps (fastest for a few dozen)**\n- Google PhotoScan or Apple's built-in document scanner. PhotoScan takes several shots and removes glare, which is great for glossy prints still in albums.\n- Work near a window with indirect light, and lay photos on a dark, flat surface.\n\n**2. A flatbed scanner (best quality)**\n- Scan at 600 dpi for prints you might enlarge, 300 dpi for slideshow-only.\n- Many libraries have scanners you can use for free.\n- Slower, but you get clean, sharp files.\n\n**3. A scanning service (for hundreds of photos)**\n- Local photo shops or mail-in services. Turnaround can take two to three weeks, so order soon if you go this route.\n\n**Organizing for the slideshow**\n- Name files by decade or year as you go, like \"1983_wedding_01.\"\n- Pick 60 to 80 photos for a slideshow of about 8 to 10 minutes, roughly 6 to 8 seconds each.\n- Mix group shots with candid moments and a few funny ones.\n\n**Building the slideshow**\n- Google Photos, Apple Photos or Canva can make a simple slideshow with music.\n- Pick two or three songs that mean something to them, like their wedding song.\n- Test it on the TV you'll use a few days before the party.\n\nAsk relatives to send any photos they have too; they often have ones your parents have never seen."
+    }
+   ]
+  }
+ ]
+}

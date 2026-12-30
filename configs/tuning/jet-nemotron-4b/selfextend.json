@@ -1,0 +1,28 @@
+{
+  "model": "jet-nemotron-4b",
+  "method": "selfextend",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "se1024g8": {"sw": 1024, "sg": 8},
+      "se512g8": {"sw": 512, "sg": 8},
+      "se2048g8": {"sw": 2048, "sg": 8},
+      "se1024g4": {"sw": 1024, "sg": 4},
+      "se1024g16": {"sw": 1024, "sg": 16}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "candidates": {
+      "se1024g2": {"sw": 1024, "sg": 2},
+      "se512g4": {"sw": 512, "sg": 4},
+      "se2048g4": {"sw": 2048, "sg": 4}
+    }},
+    {"name": "round 3", "stage": "search", "set": "small", "candidates": {
+      "se256g4": {"sw": 256, "sg": 4},
+      "se512g2": {"sw": 512, "sg": 2}
+    }},
+    {"name": "whole set", "stage": "search", "set": "whole", "candidates": {
+      "se512g4": {"sw": 512, "sg": 4},
+      "se256g4": {"sw": 256, "sg": 4},
+      "se1024g4": {"sw": 1024, "sg": 4},
+      "se2048g4": {"sw": 2048, "sg": 4}
+    }}
+  ]
+}

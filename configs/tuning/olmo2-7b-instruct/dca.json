@@ -1,0 +1,21 @@
+{
+  "model": "olmo2-7b-instruct",
+  "method": "dca",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "dca3072l512mc128k": {"dca_local": 512, "dca_mscale": 1},
+      "dca3072l256mc128k": {"dca_local": 256, "dca_mscale": 1},
+      "dca3072l1024mc128k": {"dca_local": 1024, "dca_mscale": 1},
+      "dca3072l2048mc128k": {"dca_local": 2048, "dca_mscale": 1},
+      "dca3072l512nm": {"dca_local": 512, "dca_mscale": 0}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "candidates": {
+      "dca3072l2048nm": {"dca_local": 2048, "dca_mscale": 0}
+    }},
+    {"name": "whole set", "stage": "search", "set": "whole", "candidates": {
+      "dca3072l512mc128k": {"dca_local": 512, "dca_mscale": 1},
+      "dca3072l256mc128k": {"dca_local": 256, "dca_mscale": 1},
+      "dca3072l2048mc128k": {"dca_local": 2048, "dca_mscale": 1}
+    }}
+  ]
+}

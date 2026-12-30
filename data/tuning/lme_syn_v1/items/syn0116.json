@@ -1,0 +1,103 @@
+{
+ "question_id": "syn0116",
+ "question_type": "single-session-assistant",
+ "question": "I'm following up on the chat where we were bouncing team-name ideas around for my son's middle-school robotics team. After all the back and forth with you, which name did I tell you the kids finally voted for? I need it for the registration form.",
+ "answer": "Volt Foxes",
+ "rationale": "In the 2023/05/26 brainstorming session the user reports at turn 14 that the kids voted over FaceTime for Volt Foxes, Caleb's idea; no other name is reported as chosen.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/26 (Fri) 18:07",
+   "turns": [
+    {
+     "role": "user",
+     "content": "My son Caleb's FIRST LEGO League team needs a name before registration closes Monday. They're 6th and 7th graders, mostly into animals and terrible puns. Can you throw out a few ideas to get us going?"
+    },
+    {
+     "role": "assistant",
+     "content": "Fun! A few to start: **Gearwolves**, **Circuit Sharks**, **The Bolt Owls**, **Byte-Size Badgers**. Want me to lean harder into puns or keep the animals front and center?"
+    },
+    {
+     "role": "user",
+     "content": "They liked the animal angle a lot, but Caleb says those aren't punny enough. His whole friend group is weirdly obsessed with otters right now, so maybe something along those lines?"
+    },
+    {
+     "role": "assistant",
+     "content": "Otters it is: **Otterly Robotic**, **Otter Limits**, **Wrench Otters**, **Significant Otters**, **Otterbots**. \"Otter Limits\" works nicely if they like a bit of attitude."
+    },
+    {
+     "role": "user",
+     "content": "Ha, he laughed at Otter Limits. But one of the girls on the team says otters are \"so last month.\" Could you try a few with an electricity or circuits theme instead, still with an animal?"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure: **Voltage Vultures**, **Amp Antelopes**, **Shock Squad Sloths**, **Watt Wombats**, **Circuit Cheetahs**. Alliteration tends to be easy to chant at competitions."
+    },
+    {
+     "role": "user",
+     "content": "The kids are huddled around my laptop reading these out loud. They like the alliteration idea. Do you have any with insects? One kid is really into beetles and wants to sneak one in somehow."
+    },
+    {
+     "role": "assistant",
+     "content": "Bug options: **Bolt Beetles**, **Mantis Mechanics**, **Firefly Fabricators**, **The Gearhoppers**, **Robo Roaches** (risky, but memorable). Beetles also make a cool armored logo."
+    },
+    {
+     "role": "user",
+     "content": "Mantis Mechanics got a cheer, and Bolt Beetles too. But another kid wants something mythical, like dragons or a phoenix. Can you give me a couple of those so they have a fair shot?"
+    },
+    {
+     "role": "assistant",
+     "content": "Mythical picks: **Circuit Dragons**, **Phoenix Protocol**, **Gear Griffins**, **Kraken Coders**, **Hydra-ulics**. \"Phoenix Protocol\" sounds serious; \"Hydra-ulics\" is the punniest."
+    },
+    {
+     "role": "user",
+     "content": "They groaned at Hydra-ulics, which I think means they loved it. We now have a long list. How do I narrow it down quickly without anyone ending up in tears before dinner?"
+    },
+    {
+     "role": "assistant",
+     "content": "Try this: each kid picks their top three, you keep the five with most votes, then do a final round where everyone gets one vote. Ties go to a quick rock-paper-scissors."
+    },
+    {
+     "role": "user",
+     "content": "Good plan. A couple of the kids already went home, so they're going to vote over FaceTime instead. Is there anything I should check before they commit to a name for real?"
+    },
+    {
+     "role": "assistant",
+     "content": "Quickly search the name plus \"FLL\" to make sure no nearby team already has it, check it fits the form's character limit, and make sure nobody's last name makes it awkward."
+    },
+    {
+     "role": "user",
+     "content": "Okay, the kids just voted over FaceTime and they went with Volt Foxes, which was actually Caleb's idea from the car ride home. Now they want a short motto that fits it. Any thoughts?",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "Some motto ideas: **\"Outfox. Outbuild. Outlast.\"**, **\"Quick minds, charged up.\"**, **\"Clever by design.\"**, **\"Small spark, big ideas.\"** The first one is easy to shout as a team."
+    },
+    {
+     "role": "user",
+     "content": "\"Outfox. Outbuild. Outlast.\" won instantly, no vote needed. They also want team colors for the shirts and notebook. What colors would look good together and not clash with the logo?"
+    },
+    {
+     "role": "assistant",
+     "content": "Orange and electric blue is a strong pair: high contrast and energetic. Add charcoal or white as a neutral. If orange feels loud, try burnt orange with navy instead."
+    },
+    {
+     "role": "user",
+     "content": "Orange and blue it is. The competition encourages teams to have a quick cheer before their robot runs. Can you give me something short that a bunch of twelve-year-olds won't refuse to say?"
+    },
+    {
+     "role": "assistant",
+     "content": "Try a call-and-response. Captain: \"Who's quick?\" Team: \"We are!\" Captain: \"Who's clever?\" Team: \"We are!\" All: \"Outfox! Outbuild! Outlast!\" Ten seconds, and nobody has to sing."
+    },
+    {
+     "role": "user",
+     "content": "Perfect, they're practicing it in my living room right now and it's very loud. Last thing: what's a cheap way to get matching shirts for nine kids and two coaches by the end of June?"
+    },
+    {
+     "role": "assistant",
+     "content": "Order blank orange tees in bulk and use iron-on vinyl or a local screen printer; for eleven shirts expect about $8–15 each. Online printers like Custom Ink work too; order by early June."
+    }
+   ]
+  }
+ ]
+}

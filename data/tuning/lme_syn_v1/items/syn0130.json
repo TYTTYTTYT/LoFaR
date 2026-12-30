@@ -1,0 +1,143 @@
+{
+ "question_id": "syn0130",
+ "question_type": "single-session-assistant",
+ "question": "Going back to our West Coast Swing chat, you gave me three songs to practice to. Which one did you say was the slow one, good for drilling?",
+ "answer": "\"Stay With Me\" by Sam Smith (the slow one for triple steps)",
+ "rationale": "In the 2023/05/21 session the assistant (turn 5) suggested three practice songs: 'Stay With Me' by Sam Smith as the slow one for drilling triple steps, 'Shape of You' as medium and 'Uptown Funk' as the faster one.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/21 (Sun) 04:56",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I just finished week two of a beginner West Coast Swing series on Wednesday nights. My coworker Ravi talked me into it and I'm hooked, but I keep messing up the anchor step. What am I doing wrong?"
+    },
+    {
+     "role": "assistant",
+     "content": "The anchor step trips up almost everyone. It's the triple step at the end of a pattern (counted 5&6) where you settle back slightly at the end of the slot. The usual mistakes are traveling forward instead of staying put, and rushing the \"and.\" Keep it small and grounded."
+    },
+    {
+     "role": "user",
+     "content": "Okay, that helps. Small and settled. Is there a way to practice it at home without a partner? My apartment living room is pretty tiny, maybe six feet of clear floor."
+    },
+    {
+     "role": "assistant",
+     "content": "Six feet is plenty. Practice the solo footwork in a straight line: walk, walk, triple step, anchor. Start slowly with a metronome around 80 BPM, then speed it up. Film yourself from the side to check you're not bouncing or leaning forward."
+    },
+    {
+     "role": "user",
+     "content": "A metronome feels so boring though. Could I practice with actual songs instead? Something with a really clear beat that isn't too fast for a total beginner like me."
+    },
+    {
+     "role": "assistant",
+     "content": "Definitely. Three good ones to start with: \"Stay With Me\" by Sam Smith is the slow one, perfect for drilling triple steps; \"Shape of You\" by Ed Sheeran is a comfortable medium; and \"Uptown Funk\" is the faster challenge once you feel steady.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "Perfect. Another question: what do people wear on their feet? I've been doing class in my running shoes and they grip the floor so much that my knees feel twisted after every spin."
+    },
+    {
+     "role": "assistant",
+     "content": "Running shoes are the culprit. Rubber soles grab the floor and torque your knees on turns. Look for suede-soled dance sneakers, or stick suede patches onto an old pair of flat shoes. Leather-soled shoes also work fine on most studio floors."
+    },
+    {
+     "role": "user",
+     "content": "Suede patches sound like a good cheap trick, I'll try that before buying anything. Our teacher keeps saying \"stay in the slot.\" I kind of get it, but what exactly is the slot and why does it matter so much?"
+    },
+    {
+     "role": "assistant",
+     "content": "The slot is an imaginary narrow lane, roughly two bodies long, that the follower travels up and down. The leader mostly steps out of the way and back in. It keeps the dance linear, which is why it works so well on crowded social floors."
+    },
+    {
+     "role": "user",
+     "content": "Ah, so that's why it looks so different from the East Coast Swing we did in a one-off lesson last year. I'm a follower, by the way. What should I be focusing on in my first month, besides footwork?"
+    },
+    {
+     "role": "assistant",
+     "content": "For followers, the big one is connection: keep a gentle, consistent frame so you feel the lead through your hand instead of guessing. Second, keep walking until you're led to stop. Third, finish every anchor, because that's where you reconnect."
+    },
+    {
+     "role": "user",
+     "content": "I definitely guess a lot. Sometimes I start the turn before he even leads it, and then we both get tangled up. How do I break that habit when I already know what's coming in the pattern?"
+    },
+    {
+     "role": "assistant",
+     "content": "That's called anticipating, and it's really common in classes where you repeat the same pattern all night. Try closing your eyes for a few reps with a patient partner, or ask leaders to mix up the order. Wait until you feel the lead, then go."
+    },
+    {
+     "role": "user",
+     "content": "Closing my eyes sounds terrifying but I'll try it. The studio also has a social dance on the first Friday of every month. Is it weird to go when I've only had a few classes? I don't want to be the person ruining everyone's dances."
+    },
+    {
+     "role": "assistant",
+     "content": "Not weird at all; socials are where you actually learn to dance. Most regulars remember being new and happily dance basics with beginners. Tell your partner you're new, stick to what you know, smile, and thank them at the end."
+    },
+    {
+     "role": "user",
+     "content": "Okay, so how do I actually ask someone? Do followers ask leaders too, or do we have to wait around the edge of the floor hoping someone picks us?"
+    },
+    {
+     "role": "assistant",
+     "content": "Anyone can ask anyone in West Coast. Walk up, make eye contact and say \"Would you like to dance?\" Offering your hand helps. If someone says no, it's usually because they're tired or resting. It's not personal, so just ask someone else."
+    },
+    {
+     "role": "user",
+     "content": "And if someone asks me and I don't want to dance with them, is it okay to say no? There's one guy in class who yanks my arm on every sugar push and it actually hurts my shoulder."
+    },
+    {
+     "role": "assistant",
+     "content": "Yes, you can always decline politely: \"No thanks, I'm sitting this one out.\" And with the arm-yanker, you're allowed to say \"a bit gentler, please\" mid-dance. Pain is never part of good connection. Mention it to your teacher if it keeps happening."
+    },
+    {
+     "role": "user",
+     "content": "Good to know I can actually say something. Also, what's a sugar push supposed to feel like when it's done right? Clearly what he's doing isn't it, but I don't have much to compare it to."
+    },
+    {
+     "role": "assistant",
+     "content": "A good sugar push feels like a gentle compression. You walk in, both of your arms soften like springs, there's a brief moment of mutual pressure, and then you're sent back out. Think \"meet in the middle,\" never pulled or shoved."
+    },
+    {
+     "role": "user",
+     "content": "Springs, got it. Ravi says I should also take a private lesson or two. They're $85 an hour at our studio, which feels like a lot. Is it worth it this early, or should I wait until after the eight-week series ends?"
+    },
+    {
+     "role": "assistant",
+     "content": "One private now can be great value if you have a specific issue, like your anchor or your frame, because a teacher can fix in ten minutes what a group class might take weeks to sort out. But it's also fine to wait and go in with a list."
+    },
+    {
+     "role": "user",
+     "content": "I think I'll wait and make a list, that way I don't waste it. What kind of things should I write down to bring to a private so I get the most out of it?"
+    },
+    {
+     "role": "assistant",
+     "content": "Note the moments where you felt lost: specific patterns, timing slips, comments partners made. Bring a short video if you can. Ask the teacher to dance with you and tell you what they feel, then ask for two drills to take home."
+    },
+    {
+     "role": "user",
+     "content": "That's a great idea, I'll ask a friend to film me at the next social. Random question, but how long does it usually take to feel comfortable at socials? Like, actually relaxed and having fun instead of thinking about my feet the whole time?"
+    },
+    {
+     "role": "assistant",
+     "content": "Everyone's different, but many people start to relax after three to six months of weekly classes plus regular socials. The shift comes when the basics become automatic. Going out often matters more than how many patterns you know."
+    },
+    {
+     "role": "user",
+     "content": "Three to six months sounds manageable. Last thing for tonight, I promise: any tips for not being so sore the next day? My calves were wrecked after Wednesday and I'm not exactly a gym person."
+    },
+    {
+     "role": "assistant",
+     "content": "Sore calves are normal at first because you spend so much time on the balls of your feet. Warm up with ankle circles and calf raises, sip water during class, and stretch your calves against a wall afterwards. A short walk the next day helps too."
+    },
+    {
+     "role": "user",
+     "content": "Thank you, this was super helpful. I'm going to try the suede patches this week and see if Wednesday feels any smoother."
+    },
+    {
+     "role": "assistant",
+     "content": "You're very welcome! Two weeks in and already working on things at home puts you ahead of most beginners. Have fun on Wednesday, and good luck with that anchor step."
+    }
+   ]
+  }
+ ]
+}

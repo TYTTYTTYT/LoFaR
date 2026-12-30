@@ -1,0 +1,27 @@
+{
+ "model": "llama3-8b-instruct",
+ "validation": {
+  "lofar":        {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0}, "tag": "lc1024f32fs0lognpx1pd2"},
+  "far_full":     {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0, "far_full": true}, "tag": "lc1024f32fflognpx1pd2"},
+  "far_pin_all":  {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0, "far_pin_all": true}, "tag": "lc1024f32fplognpx1pd2"},
+  "none":         {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 0.0, "pivot_delta": 0.0}, "tag": "lc1024f32fs0lognpx0"},
+  "sink_c1":      {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0}, "tag": "lc1024f32fs0lognpx1"},
+  "sink_c2":      {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 2.0, "pivot_delta": 0.0}, "tag": "lc1024f32fs0lognpx2"},
+  "sink_c3":      {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 3.0, "pivot_delta": 0.0}, "tag": "lc1024f32fs0lognpx3"},
+  "zero_far_c1":  {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0, "pivot_ref": "zero"}, "tag": "lc1024f32fs0lognpx1pz"},
+  "zero_far_c2":  {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 2.0, "pivot_delta": 0.0, "pivot_ref": "zero"}, "tag": "lc1024f32fs0lognpx2pz"},
+  "zero_far_c3":  {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 3.0, "pivot_delta": 0.0, "pivot_ref": "zero"}, "tag": "lc1024f32fs0lognpx3pz"},
+  "zero_row_c1":  {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0, "pivot_ref": "zero", "logn_scope": "all"}, "tag": "lc1024f32fs0lognpx1pzla"},
+  "zero_row_c2":  {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 2.0, "pivot_delta": 0.0, "pivot_ref": "zero", "logn_scope": "all"}, "tag": "lc1024f32fs0lognpx2pzla"},
+  "zero_row_c3":  {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 3.0, "pivot_delta": 0.0, "pivot_ref": "zero", "logn_scope": "all"}, "tag": "lc1024f32fs0lognpx3pzla"},
+  "rerope":       {"method": "rerope", "options": {"sw": 2048, "rerope_logn": 0}, "tag": "rerope2048"},
+  "rerope_fdrop": {"method": "rerope", "options": {"sw": 2048, "rerope_logn": 0, "rerope_fdrop": 32}, "tag": "rerope2048fd32"}
+ },
+ "slowpos": {
+  "reference": {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0}, "tag": "lc1024f32fs0lognpx1pd2"},
+  "random":    {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0, "far_rand": 2221}, "tag": "lc1024f32fs0lognpx1pd2fr2221"},
+  "half":      {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0, "far_lag": 512}, "tag": "lc1024f32fs0lognpx1pd2fl512"},
+  "query":     {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0, "far_lag": 0}, "tag": "lc1024f32fs0lognpx1pd2fl0"},
+  "ahead":     {"method": "lofar", "options": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 2.0, "far_lag": -1024}, "tag": "lc1024f32fs0lognpx1pd2fl-1024"}
+ }
+}

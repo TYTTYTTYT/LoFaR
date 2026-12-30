@@ -1,0 +1,10 @@
+{
+  "model": "olmo2-7b-instruct",
+  "method": "jetlong",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "jl2048": {"sw": 2048},
+      "jl1024": {"sw": 1024}
+    }}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "question_id": "syn0107",
+ "question_type": "single-session-assistant",
+ "question": "Last night you helped me rework the chords for the song I'm writing in G. There was one chord you told me to hang on at the very end of the chorus, right before it resolves. What was it again? I didn't write it down.",
+ "answer": "Fadd9",
+ "rationale": "In the 2023/05/29 session the assistant's chorus suggestions (turn 7) said to hang on an Fadd9 at the very end of the chorus before resolving back to G.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/29 (Mon) 22:01",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm writing a song for my best friend's wedding in August, acoustic guitar, key of G. My verse is just G, Em, C, D and it sounds kind of generic. Any easy ways to make it more interesting?"
+    },
+    {
+     "role": "assistant",
+     "content": "G, Em, C, D is a classic for a reason, but a few small tweaks can make it sound much more personal:\n\n1. **Descending bass line**: play **G – G/F# – Em – C**. The bass walks down (G, F#, E, C) and instantly sounds more \"written.\" For G/F#, keep your G shape and fret the low E string at the 2nd fret.\n2. **Swap C for Cadd9**: keep your ring and pinky fingers anchored on the B and high E strings (3rd fret) while moving between G and Cadd9. It rings beautifully and is easier to switch.\n3. **Use D/F# instead of D**: it leads smoothly back to G and keeps the bass moving.\n4. **Try Em7**: just lift one finger from Em to add a softer, open color.\n5. **Change the rhythm of the changes**: hold G for two bars and the others for one, so it doesn't feel like a loop.\n\nA nice verse to try:\n**G – G/F# – Em7 – Cadd9 – G/D – D**\n\nWant me to suggest a strumming pattern for the verse?"
+    },
+    {
+     "role": "user",
+     "content": "Oh, the walking bass is so much better already. Yes, what strumming pattern would work for a slow, sweet tempo, maybe around 70 bpm?"
+    },
+    {
+     "role": "assistant",
+     "content": "At around 70 bpm, you want something gentle that leaves room for the vocal. Here are three options:\n\n**1. Classic ballad pattern**\n- **D – D U – U D U** (D = down, U = up)\n- Accent the first downbeat lightly. It's warm and steady.\n\n**2. Sparse pattern for verses**\n- **D – – – D U – –**\n- Let chords ring. It makes the chorus feel bigger when you add more strums later.\n\n**3. Fingerpicking alternative**\n- **Thumb on bass note, then index–middle–ring on G, B and high E strings**: T – 1 – 2 – 3 – 2 – 1.\n- With the descending bass line, the thumb notes really stand out.\n\n**Tips**\n- Use a lighter pick or your thumb for a softer tone.\n- Practice with a metronome at 70 bpm, then let it breathe naturally once you're comfortable.\n- Mute the strings slightly with your palm on the first verse for an intimate feel.\n\nA good plan: fingerpick or sparse-strum the verses, then switch to the ballad pattern for the chorus."
+    },
+    {
+     "role": "user",
+     "content": "Perfect, fingerpicking for the verses. Problem: my friend Tomas is the one singing it and his voice is lower than mine, so the melody feels too high in G. Do I capo or change keys?"
+    },
+    {
+     "role": "assistant",
+     "content": "A capo only raises the pitch, so it won't help here. You have a few options:\n\n**1. Tune down a whole step (easiest)**\n- Tune every string down two frets: D G C F A D.\n- You keep playing the same **G shapes**, but the song sounds in **F**. All the chords and fingerpicking you've worked out stay the same.\n\n**2. Tune down a half step**\n- E♭ tuning makes the song sound in **F#**. A smaller drop if a whole step is too low.\n\n**3. Transpose to E or D**\n- Play in **E** (E – E/D# – C#m – A) or **D** (D – D/C# – Bm – G). This keeps standard tuning but changes your shapes.\n\n**How to choose**\n- Have Tomas sing the highest note of the chorus at different pitches. Pick the key where it's strong but not strained.\n- For a wedding, slightly lower is usually safer, since nerves make high notes harder.\n\nMy suggestion: try tuning down a whole step first, since you won't have to relearn anything."
+    },
+    {
+     "role": "user",
+     "content": "Tuning down a whole step works great for him. Okay, the chorus: right now it's G, C, G, D, over and over, and it feels flat next to the new verse. Can you give me some chord swaps for the chorus?"
+    },
+    {
+     "role": "assistant",
+     "content": "Absolutely. Here's a reworked chorus that keeps the same shape but adds color and a stronger pull at the end:\n\n1. **Bar 1 – G**: keep it simple so the chorus lands clearly.\n2. **Bar 2 – Cadd9 instead of C**: same anchor fingers as the verse, and it sounds brighter.\n3. **Bar 3 – Em7 as a passing chord**: instead of going straight back to G, slip through Em7 for a softer, emotional lift.\n4. **Bar 4 – C, then C minor (Cm)**: borrowing the minor iv chord for just two beats before the last line gives a bittersweet, \"wedding speech\" feeling.\n5. **Last bar – Fadd9**: at the very end of the chorus, hang on an **Fadd9** for a beat or two (xx3213, so your pinky stays on the 3rd fret of the high E string just like in G and Cadd9), then resolve straight back to **G**. It's borrowed from G minor like the Cm, so the two colors feel related.\n\n**Full chorus**\n**G – Cadd9 – Em7 – C – Cm – G/D – Fadd9 – G**\n\nStrum this with the ballad pattern and let that held chord breathe before the release.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "That borrowed C minor is gorgeous, I got chills. What about the bridge? I want it to feel like a lift, something different from both the verse and the chorus before the final chorus."
+    },
+    {
+     "role": "assistant",
+     "content": "A bridge should feel like a new view of the same story. Here are ideas:\n\n**1. Start on a different chord**\n- Begin on **Em** or **C** instead of G so the ear hears something fresh right away.\n\n**2. Sample bridge**\n**C – D – Em – G/B – Am7 – Asus2 – A – D**\n- **G/B** keeps the bass moving up (C, D, E, then down to B).\n- **Am7** softens it.\n- **Asus2 to A**: a bright lift in the middle of the bridge. A major isn't in the key of G, so it adds a surprising, hopeful color, and it pulls naturally to D.\n\n**3. Rhythm change**\n- Switch to half-time strumming or long, ringing chords to contrast the chorus.\n\n**4. Dynamics**\n- Start quieter, then build so the final chorus feels like an arrival.\n\n**5. Lyric tip**\n- Bridges often work well for a direct address: a line spoken to the couple, or a memory you share with them."
+    },
+    {
+     "role": "user",
+     "content": "Love it. Last thing: how should I end the song? I don't want it to just stop abruptly after the last chorus, but I also don't want some huge dramatic ending."
+    },
+    {
+     "role": "assistant",
+     "content": "A gentle, intentional ending will feel perfect for a wedding. Here are a few options:\n\n**1. Repeat the last line**\n- Sing the final line of the chorus twice, slowing down slightly the second time.\n\n**2. Ritardando (slow down)**\n- Gradually slow the last two bars and let the final chord ring.\n\n**3. End on a softer chord**\n- Finish on **Gmaj7** (G shape with the high E string at the 2nd fret) or **G with open strings ringing**. It feels warm and unresolved in a sweet way.\n\n**4. Fingerpicked tag**\n- Return to the verse fingerpicking pattern for the last two bars, mirroring the opening. It gives the song a full-circle feel.\n\n**5. Final harmonic**\n- Lightly touch the 12th fret harmonics on the G, B and high E strings for a shimmering last note.\n\n**Simple ending suggestion**\n- Last chorus, then **G – G/F# – Em7 – Cadd9 (slow)**, then **G** (let it ring).\n\nThis mirrors the verse and gives it a gentle, heartfelt finish."
+    }
+   ]
+  }
+ ]
+}

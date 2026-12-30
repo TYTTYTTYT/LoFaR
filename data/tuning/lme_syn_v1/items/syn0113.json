@@ -1,0 +1,71 @@
+{
+ "question_id": "syn0113",
+ "question_type": "single-session-assistant",
+ "question": "Following up on our chat last week about training for my hilly 100k. Of the climbing workouts you listed, which one did you say to drop if my knees started aching?",
+ "answer": "Seated big-gear intervals: 4 x 5 minutes at 55-65 rpm",
+ "rationale": "In the 2023/05/24 session the assistant's last reply lists five climbing workouts; only the second, seated big-gear intervals (4 x 5 min at 55-65 rpm), carries the advice to drop it if the knees start to ache.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/24 (Wed) 02:46",
+   "turns": [
+    {
+     "role": "user",
+     "content": "Signed up for a hilly 100k ride"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice, a hilly 100k is a great goal and very doable with some focused prep. A few things will shape how you get ready:\n\n- **When it is.** Six or more weeks gives you room to build; with less than that, the focus shifts to sharpening what you already have.\n- **How much climbing.** Total elevation gain matters more than the distance. A 100k with 800 m of climbing is a long day; one with 2,000 m is a real test.\n- **What you ride now.** If you're already doing 50-60 km comfortably, you're in a good spot.\n\nIn general, preparation comes down to four things:\n\n1. **Endurance:** one long ride a week that grows toward 75-85 km, so the distance itself isn't a shock.\n2. **Climbing strength:** sessions of sustained efforts so the hills feel manageable rather than desperate.\n3. **Pacing:** learning to ride the early climbs easier than you want to.\n4. **Fueling:** practicing eating and drinking on the bike during your long rides.\n\nTell me when the ride is and roughly how much climbing it has, and I can get more specific."
+    },
+    {
+     "role": "user",
+     "content": "It's six weeks from now"
+    },
+    {
+     "role": "assistant",
+     "content": "Six weeks is a good amount of time. Here's a simple shape for it:\n\n**Weeks 1-2: build the base**\n- 3-4 rides a week, mostly at a conversational pace.\n- A long ride of 50-60 km on the weekend.\n\n**Weeks 3-4: add the hard stuff**\n- Keep the long ride and stretch it to 70-80 km.\n- Add one or two harder sessions a week built around sustained efforts.\n\n**Week 5: the biggest week**\n- Your longest ride of the block, 80-90 km, ideally with plenty of climbing.\n- Treat it as a dress rehearsal: same bike setup, same food, same start time if you can.\n\n**Week 6: taper**\n- Cut your total riding by about 40%, but keep a couple of short, brisk efforts so your legs stay sharp.\n- Two days before, an easy spin. The day before, a short ride with three or four 30-second pickups.\n\nThe biggest mistake people make is cramming in extra kilometers in the last ten days. You won't gain fitness that late, but you can easily arrive at the start tired."
+    },
+    {
+     "role": "user",
+     "content": "About 1,500 m of climbing total"
+    },
+    {
+     "role": "assistant",
+     "content": "That's a solid amount: 1,500 m over 100 km means a big chunk of the day goes uphill, probably 2 to 2.5 hours of climbing for most riders. It's worth checking your gearing first, because the right gears make a bigger difference than a few extra weeks of fitness.\n\n**What to look for:**\n- **Front:** a compact crankset (50/34) is the standard for hilly rides. With a 53/39 you'll be working much harder on steep pitches.\n- **Rear:** an 11-32 or 11-34 cassette gives you an easy enough bottom gear for 8-10% grades. Many newer bikes come with this already.\n- **Rule of thumb:** if your easiest gear has a front chainring the same size as or smaller than the biggest rear cog (say 34 x 34), you'll be able to keep turning the pedals on almost anything.\n\nIf you're on a 50/34 with an 11-28, a bigger cassette is usually a cheap swap, but check whether your rear derailleur can handle it. A shop can tell you in a couple of minutes.\n\nOn the day itself, aim to spin at 70-85 rpm on the climbs rather than grinding at 50, which burns your legs out fast."
+    },
+    {
+     "role": "user",
+     "content": "How should I pace the climbs?"
+    },
+    {
+     "role": "assistant",
+     "content": "Pacing is where most hilly rides are won or lost. The key idea: ride every climb at an effort you could hold for much longer than the climb actually lasts.\n\n- **Start slower than feels right.** The first climb always feels easy because you're fresh. Ride it at about 6/10, where you can still speak in short sentences.\n- **Watch your breathing, not other riders.** If you can't get a few words out, ease off. The people who fly past you on the first hill are often the ones you pass later.\n- **Shift early.** Move into an easier gear before the slope bites, not halfway up once your cadence has already dropped.\n- **Stay seated most of the time.** Standing costs more energy. Stand briefly to stretch your back or get over a steep kick, then sit back down.\n- **Don't sprint the top.** Ease over the crest and use the first part of the descent to recover and drink.\n- **With a heart rate monitor,** keep the climbs below your threshold, roughly the heart rate you could hold for an hour flat out.\n\nA good sign you paced it well: the last climb feels about as hard as the first one did."
+    },
+    {
+     "role": "user",
+     "content": "And what should I eat on it?"
+    },
+    {
+     "role": "assistant",
+     "content": "For a ride of five-ish hours, fueling matters a lot. A simple plan:\n\n**Before**\n- A normal carb-rich breakfast 2-3 hours before the start: oats, toast with honey, a banana. Nothing new on the day.\n\n**On the bike**\n- Aim for **about 60 grams of carbs per hour**, starting within the first 30-45 minutes, not when you start to feel hungry.\n- Mix real food and sports products: rice cakes, bananas or fig bars early on, then gels or chews later when chewing gets harder.\n- **Drink** roughly one 500-750 ml bottle per hour, more if it's hot, with an electrolyte mix in at least one bottle.\n- Eat on the flats or gentle descents; it's hard to swallow on a climb.\n\n**Practical tips**\n- Set a 20-minute reminder on your bike computer or watch to eat something.\n- Check where the rest stops are and what they serve, but carry enough to get between them.\n- Practice exactly this on your long rides so your stomach is used to it.\n\nThe classic sign of under-fueling is a sudden heavy-legged slump around the three-hour mark. It's much easier to prevent than to recover from."
+    },
+    {
+     "role": "user",
+     "content": "Roads near me are all flat"
+    },
+    {
+     "role": "assistant",
+     "content": "That's really common, and you can still prepare well. The trick is to break climbing into pieces you can train anywhere, then use the occasional trip to real hills to put them together.\n\n**What climbing asks of you**\n- Holding a steady, fairly hard effort for 10-20 minutes at a time.\n- Pushing more force through each pedal stroke at a low speed.\n- Staying comfortable in the saddle for long stretches.\n\n**How to cover that on flat roads**\n- **Use the wind.** Riding into a headwind is the closest thing to a climb on the flat: steady pressure, low speed, no free-wheeling.\n- **Bridges and overpasses** are handy for short, punchy repeats.\n- **An indoor trainer**, if you have one, lets you hold exact efforts without traffic lights interrupting you.\n\n**Plan a few hill days**\nIf you can get to hillier terrain even two or three times in the next six weeks, make those your long rides. That's where you'll practice pacing and descending and find out how your gearing really feels.\n\nKeep the weekday rides near home for sustained efforts and save the hill trips for weekends."
+    },
+    {
+     "role": "user",
+     "content": "Any specific climbing workouts?"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. Here are five that fit a six-week build. Do one or two a week, never on back-to-back days, and keep the rest of your riding easy.\n\n1. **Hill repeats:** find a climb that takes 4-6 minutes and ride it at about 7/10, steady from bottom to top. Roll back down easy and repeat 4-6 times. This is the closest thing to the event itself, so save it for your hill days.\n\n2. **Seated big-gear intervals:** 4 x 5 minutes at 55-65 rpm in a big gear, with 5 minutes of easy spinning between. Stay seated, keep your upper body quiet and let your legs do the work. This one puts the most strain on your knees, so if they start to ache, drop it and do more of the others instead.\n\n3. **Tempo into the wind:** 2 x 20 minutes at a moderate-hard effort you can talk through in short phrases, 5 minutes easy between. Builds the steady engine that gets you through 1,500 m.\n\n4. **Over-unders:** 3 x 9 minutes alternating 2 minutes at threshold with 1 minute a notch harder. Teaches you to recover while still working, like a steep section in the middle of a climb. Leave it out in the taper week.\n\n5. **Standing surges:** on a longer climb, stand every two minutes and push for 15-20 seconds, then sit back into your rhythm. Good practice for steep kicks and restarting after a switchback.\n\nIn weeks 1-2, stick to #2 and #3; bring in the others from week 3.",
+     "has_answer": true
+    }
+   ]
+  }
+ ]
+}

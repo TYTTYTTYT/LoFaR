@@ -1,0 +1,39 @@
+{
+ "question_id": "syn0122",
+ "question_type": "single-session-assistant",
+ "question": "Following up on our chat about picking a script for our library group's fall staged reading. Of the plays you listed, there was one you said we could put on without paying any royalties at all. Which one was it?",
+ "answer": "Pygmalion",
+ "rationale": "In the 2023/05/28 session the assistant's second reply lists five plays for 6-8 readers; only Pygmalion is described as public domain in the US with no royalties owed.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/28 (Sun) 16:39",
+   "turns": [
+    {
+     "role": "user",
+     "content": "Our library's readers' theater group wants to do a staged reading in October. We have about seven regulars and basically no budget. Where do I even start?"
+    },
+    {
+     "role": "assistant",
+     "content": "A staged reading is a great first production for a small group: no sets, no memorization, and the focus is entirely on the text and the voices. Here's a practical order of operations:\n\n**1. Lock down the basics (this week)**\n- **Date and room.** Ask the library for the space now; October weekends fill up with author events.\n- **Running time.** Aim for 75–100 minutes including a short intermission. Readings feel longer than performances.\n- **Format.** Readers seated or standing at music stands, one narrator reading key stage directions.\n\n**2. Choose the script (by mid-June)**\n- Match the cast size to your seven regulars, allowing for doubling of small roles.\n- Check the **rights situation** before anyone falls in love with a play. Most modern plays require a license even for free, one-off readings.\n- Read two or three finalists aloud as a group; it quickly shows which one your readers enjoy.\n\n**3. Rehearsal plan (September)**\n- Four to six rehearsals of about 90 minutes is typical: a read-through, two working sessions on pacing and character, one on entrances and stage directions, and a run-through in the room.\n\n**4. Publicity (from early September)**\n- Library newsletter, the events calendar, a poster at the circulation desk, local community Facebook groups.\n\n**5. Zero-budget extras**\n- Simple costume signals (a hat, a scarf) help the audience track characters.\n- A post-show talkback costs nothing and audiences love it.\n\nIf you tell me what kind of material your group enjoys (comedy, classics, contemporary drama), I can suggest specific scripts."
+    },
+    {
+     "role": "user",
+     "content": "They like classics and smart comedies. Can you suggest some plays that would work for six to eight readers?"
+    },
+    {
+     "role": "assistant",
+     "content": "Here are five that suit a classics-and-wit group and fit six to eight readers, with notes on rights, since that will shape your budget:\n\n**1. Pygmalion – George Bernard Shaw (1913)**\n- Cast: about 8 speaking roles, easy to trim or double down to 7.\n- Why it works: sharp, talky comedy that plays beautifully as a reading; very little depends on physical staging.\n- Rights: published in 1913, it's in the public domain in the US, so you won't owe any royalties. Use a public-domain edition (Project Gutenberg has one) and you can photocopy scripts freely.\n\n**2. Arcadia – Tom Stoppard (1993)**\n- Cast: 8–10, with some doubling possible.\n- Why: brilliant, funny and moving, though dense; best if your readers enjoy ideas.\n- Rights: licensed through Concord Theatricals; reading fees apply.\n\n**3. Our Town – Thornton Wilder (1938)**\n- Cast: large on paper, but staged readings regularly do it with 7–8 by doubling.\n- Why: the Stage Manager narrator is ideal for a reading format.\n- Rights: still under copyright; licensed through Concord Theatricals.\n\n**4. Dancing at Lughnasa – Brian Friel (1990)**\n- Cast: 8.\n- Why: lyrical memory play with a narrator; gorgeous language.\n- Rights: licensed through Dramatists Play Service.\n\n**5. The Humans – Stephen Karam (2014)**\n- Cast: 6.\n- Why: funny, uneasy, contemporary; a smaller cast if attendance is uncertain.\n- Rights: licensed through Dramatists Play Service.\n\nFor the licensed ones, contact the publisher and describe it as a single free staged reading; fees for readings are often far lower than for full productions, sometimes under $100.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "Good to know. How should we split up the parts fairly if a couple of people both want the lead?"
+    },
+    {
+     "role": "assistant",
+     "content": "This comes up in almost every volunteer group, and the key is a process people see as fair before anyone knows the outcome.\n\n**Options that work well**\n\n1. **Open read-in, then group input.** Have everyone read a short scene in two or three different roles at the first meeting. Then ask each reader privately (a slip of paper or a quick message) for their top two roles. You make the final call, but people feel heard.\n\n2. **Split the lead across performances.** If you can do two readings (say a Friday evening and a Saturday matinee), double-cast the lead and give each contender a performance, with each reading a smaller role on the other day.\n\n3. **Split by act.** In a reading, the audience accepts a different voice for a character from one act to the next if you announce it in the program or have the narrator mention it. This works especially well with talky comedies.\n\n4. **Rotate leadership over the season.** If the group plans to do more than one reading a year, tell people up front that leads rotate. The person who doesn't get it this time gets first pick next time.\n\n**How to handle the conversation**\n\n- Decide your method before the read-in and explain it at the start.\n- Talk to the person who didn't get the role one-on-one, before the cast list goes out.\n- Give them something meaty: a juicy supporting role, the narrator, or the job of opening the evening.\n\n**Keep everyone involved**\n\nSeven readers and eight roles means someone will double; give doubled roles to your strongest readers, since switching voices convincingly takes skill."
+    }
+   ]
+  }
+ ]
+}

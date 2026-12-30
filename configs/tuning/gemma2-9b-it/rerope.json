@@ -1,0 +1,27 @@
+{
+  "model": "gemma2-9b-it",
+  "method": "rerope",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "rerope2048": {"sw": 2048},
+      "rerope1024": {"sw": 1024},
+      "rerope4096": {"sw": 4096},
+      "rerope2048ln8192": {"sw": 2048, "rerope_logn": 8192}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "candidates": {
+      "rerope1024ln8192": {"sw": 1024, "rerope_logn": 8192},
+      "rerope4096ln8192": {"sw": 4096, "rerope_logn": 8192},
+      "rerope2048ln4096": {"sw": 2048, "rerope_logn": 4096},
+      "rerope2048ln16384": {"sw": 2048, "rerope_logn": 16384}
+    }},
+    {"name": "round 3", "stage": "search", "set": "small", "candidates": {
+      "rerope8192ln8192": {"sw": 8192, "rerope_logn": 8192},
+      "rerope4096ln4096": {"sw": 4096, "rerope_logn": 4096},
+      "rerope4096ln16384": {"sw": 4096, "rerope_logn": 16384}
+    }},
+    {"name": "whole set", "stage": "search", "set": "whole", "note": "reconstructed from the result folders", "candidates": {
+      "rerope4096ln8192": {"sw": 4096, "rerope_logn": 8192},
+      "rerope4096ln4096": {"sw": 4096, "rerope_logn": 4096}
+    }}
+  ]
+}

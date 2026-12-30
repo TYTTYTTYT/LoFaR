@@ -1,0 +1,23 @@
+{
+ "question_id": "syn0133",
+ "question_type": "single-session-assistant",
+ "question": "I'm going back over the batch drinks you suggested for my backyard party. For the alcohol-free one, how many cups of brewed tea did your recipe call for?",
+ "answer": "8",
+ "rationale": "In the single session the assistant gave three dispenser recipes; the alcohol-free hibiscus-ginger cooler called for 8 cups of brewed, cooled hibiscus tea.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/29 (Mon) 22:33",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm hosting a backyard party next Saturday for about 20 people, mostly coworkers and a few neighbors with kids. I'd like three big-batch drinks I can make ahead and put in drink dispensers so I'm not stuck playing bartender all night. One of them needs to be alcohol-free for the drivers and the kids. Budget matters, so nothing with fancy bottles."
+    },
+    {
+     "role": "assistant",
+     "content": "Great plan. Dispensers save you from the bar all night, and making things ahead keeps the cost down. Here are three batches that each fill a standard 2-gallon dispenser with some headroom for ice.\n\n**1. Pineapple-Passion Rum Punch (about 24 servings)**\n- 1 bottle (750 ml) white rum. A mid-shelf brand like Cruzan or Bacardi is fine.\n- 4 cups pineapple juice\n- 3 cups passion fruit juice or nectar (Ceres or Goya are cheap and work well)\n- 1 cup fresh lime juice, roughly 10 to 12 limes\n- ¾ cup simple syrup (equal parts sugar and water, dissolved)\n- 1 teaspoon Angostura bitters\n- 3 cups chilled club soda, added just before guests arrive\nGarnish: pineapple wedges and lime wheels floating in the dispenser.\n\n**2. Peach and White Wine Sangria (about 20 servings)**\n- 3 bottles dry white wine. Spanish Verdejo or a cheap Pinot Grigio, nothing oaky.\n- 1 cup brandy (or peach schnapps if you want it sweeter)\n- ½ cup orange liqueur such as triple sec\n- ⅓ cup honey, warmed so it dissolves\n- 4 ripe peaches, sliced, plus 1 orange and 1 lemon, thinly sliced\n- 2 cups chilled sparkling water at serving time\nLet the fruit soak in the wine, brandy and honey for at least 4 hours. Overnight is better, but take the citrus slices out after about 6 hours or the pith makes it bitter.\n\n**3. Hibiscus-Ginger Cooler, alcohol-free (about 22 servings)**\n- 8 cups brewed hibiscus tea, cooled. Steep 1 cup of dried hibiscus flowers (or 10 hibiscus tea bags) in hot water for 10 minutes, then strain.\n- 1 cup ginger syrup: simmer 1 cup sugar, 1 cup water and a 4-inch piece of sliced ginger for 15 minutes, then strain.\n- ¾ cup fresh lime juice\n- 2 cups apple juice to round it out for the kids\n- 4 cups chilled sparkling water, added at serving time\nGarnish: lime wheels and a handful of mint. The deep ruby color looks great in a glass dispenser, and nobody feels like they got the \"kids' drink.\"\n\n**Ice math**\n- Plan on about 1 to 1½ pounds of ice per guest for a warm evening, so buy 25 to 30 pounds total.\n- Don't put loose ice in the dispensers; it melts and waters everything down. Chill each batch overnight, keep ice in a separate cooler with a scoop, and let people ice their own cups.\n- For the punch, freeze a ring of pineapple juice in a Bundt pan the night before. It keeps that dispenser cold without diluting it.\n\n**Make-ahead timeline**\n- *Friday night:* Brew and cool the hibiscus tea, make the ginger and simple syrups, mix the sangria base, freeze the juice ring.\n- *Saturday morning:* Juice the limes (a cheap handheld press saves your wrists) and mix the punch and cooler bases without the bubbly parts.\n- *30 minutes before guests:* Pour each base into its dispenser, top with the chilled soda or sparkling water, add garnishes.\n\n**Dispenser tips**\n- Label each one clearly, with a bright \"Alcohol-Free\" tag on the cooler, so kids and drivers can find it at a glance.\n- Put the dispensers on a sturdy table edge so cups fit under the spigot, with a tray or towel underneath for drips.\n- Keep a backup batch of each base in the fridge. With 20 people, the alcohol-free one usually runs out first.\n\n**Rough budget:** About $25 to $30 for the punch, $35 to $40 for the sangria, and around $15 for the cooler, depending on your local prices.\n\nWant a printable shopping list grouped by store section?",
+     "has_answer": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "question_id": "syn0108",
+ "question_type": "single-session-assistant",
+ "question": "Following up on the conversation we had about my first Colorado fourteener. You laid out a timeline for summit day. What was the hard turnaround time you told me to stick to even if I wasn't at the top yet?",
+ "answer": "10:30 am",
+ "rationale": "In the 2023/05/23 session the assistant's summit-day timeline (turn 3) sets a hard turnaround of 10:30 am, summit or not.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/23 (Tue) 03:26",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm flying in from Houston to hike Quandary Peak in early June. How should I acclimatize, coming from sea level?"
+    },
+    {
+     "role": "assistant",
+     "content": "Great first fourteener choice. Quandary's east ridge is non-technical, but going from sea level to 14,265 feet is a big jump, so acclimatization matters more than fitness here.\n\n**Give yourself time up high**\n- Ideally spend 2 nights at moderate elevation before the hike. Breckenridge (about 9,600 ft) or Frisco (about 9,100 ft) are close to the trailhead and work well.\n- If you can only do one night, still do it. Driving straight from Denver airport to the trailhead the same morning is the classic recipe for altitude sickness.\n\n**The days before**\n- Hydrate steadily, not all at once. Aim for clear urine.\n- Go easy on alcohol the first two nights; it worsens sleep and dehydration at altitude.\n- Do a short, easy hike on day one (1-2 hours) to let your body adjust without wearing yourself out.\n- Eat carbohydrates; your body uses them more efficiently at altitude.\n\n**Know the warning signs**\n- Mild headache, fatigue and poor sleep are common.\n- Worsening headache that doesn't respond to ibuprofen, vomiting, confusion, or stumbling are signals to descend right away. Descending even 1,000-2,000 feet usually helps fast.\n\n**Other tips**\n- Ask your doctor about acetazolamide (Diamox) if you're worried; some people take it preventively.\n- Snow can linger on the upper ridge in early June, so pack microspikes and check recent trip reports.\n- Sunscreen and sunglasses are essential; UV is intense above treeline.\n\nWant help planning the timing of summit day itself?"
+    },
+    {
+     "role": "user",
+     "content": "Yes, I keep hearing about afternoon thunderstorms. What would a timeline for summit day look like?"
+    },
+    {
+     "role": "assistant",
+     "content": "Smart to plan around that. In Colorado summer, storms often build by late morning and hit high peaks in the early afternoon, and being on an exposed ridge in lightning is the biggest real danger on a hike like this. Here's a timeline that gives you a solid margin:\n\n**Summit day timeline**\n- **3:15 am** – Alarm. Quick breakfast you've tested before (oatmeal, a bagel, banana), plus coffee if you normally drink it.\n- **3:45 am** – Leave Breckenridge; it's a short drive, but parking fills early and some lots require reservations, so check ahead.\n- **4:30 am** – Start hiking from the trailhead with a headlamp.\n- **About 6:00 am** – Reach treeline. Good spot for a snack, a layer change and a look at the sky.\n- **9:30 am** – Target summit time. At a first-timer's pace, figure 4-5 hours up.\n- **10:30 am** – Hard turnaround. Whatever spot you've reached, head down at this time, summit or not.\n- **About 1:00 pm** – Back at the car, ideally before storms roll in.\n\n**Storm rules to go with it**\n- Watch the sky the whole way. Towering clouds building before 10 am are a sign to turn back early.\n- If you hear thunder, you're within striking distance. Get off the ridge and below treeline as quickly as is safe.\n- Check the forecast the night before and again in the morning; NOAA's point forecast for the summit is more useful than the town forecast.\n\nMountains aren't going anywhere; turning around is part of the plan, not a failure. Have a great hike!",
+     "has_answer": true
+    }
+   ]
+  }
+ ]
+}

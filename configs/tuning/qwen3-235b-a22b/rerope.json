@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-235b-a22b",
+  "method": "rerope",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "note": "reconstructed from the result folders", "candidates": {
+      "rerope8192ln8192": {"sw": 8192, "rerope_logn": 8192},
+      "rerope4096ln8192": {"sw": 4096, "rerope_logn": 8192},
+      "rerope16384ln8192": {"sw": 16384, "rerope_logn": 8192},
+      "rerope8192ln4096": {"sw": 8192, "rerope_logn": 4096},
+      "rerope8192ln16384": {"sw": 8192, "rerope_logn": 16384},
+      "rerope8192": {"sw": 8192, "rerope_logn": 0}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "note": "reconstructed from the result folders", "candidates": {
+      "rerope8192ln32768": {"sw": 8192, "rerope_logn": 32768},
+      "rerope4096ln16384": {"sw": 4096, "rerope_logn": 16384},
+      "rerope16384ln16384": {"sw": 16384, "rerope_logn": 16384}
+    }},
+    {"name": "whole set", "stage": "search", "set": "whole", "note": "reconstructed from the result folders", "candidates": {
+      "rerope4096ln16384": {"sw": 4096, "rerope_logn": 16384},
+      "rerope8192ln16384": {"sw": 8192, "rerope_logn": 16384},
+      "rerope8192": {"sw": 8192, "rerope_logn": 0}
+    }}
+  ]
+}

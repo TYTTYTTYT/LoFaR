@@ -1,0 +1,63 @@
+{
+ "question_id": "syn0178",
+ "question_type": "single-session-user",
+ "question": "Which yarn am I using for my nephew's sweater?",
+ "answer": "Malabrigo Rios",
+ "rationale": "In the May 24 session about the top-down raglan for nephew Owen, the user says they are using Malabrigo Rios in a deep teal.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/24 (Wed) 04:49",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm knitting my first sweater, a top-down raglan for my nephew Owen who turns six in July. He's growing like a weed. What size should I make so he gets more than one winter out of it?"
+    },
+    {
+     "role": "assistant",
+     "content": "Lovely first project! Top-down raglans are great for kids because you can try them on as you go and lengthen the body and sleeves later if needed.\n\n**Choosing a size for growth**\n- Measure his actual chest (around the fullest part, under the arms) rather than going by age.\n- Kids' sweaters usually have **2-4 inches of positive ease** (finished chest larger than body chest) for a standard fit.\n- For growing room, go up to **4-5 inches of ease**. That typically gives one to two winters of wear.\n\n**Length**\n- Add an extra inch or two to body and sleeve length, or knit the cuffs and hem longer and fold them up at first.\n- Top-down construction makes it easy to add length later: you can pick out the cast-off and knit more.\n\n**Tips**\n- Choose a pattern with a slightly relaxed fit rather than a fitted one."
+    },
+    {
+     "role": "user",
+     "content": "His chest is about 24 inches right now. The pattern has 22, 24, 26 and 28 inch finished chest sizes. Which one would you go for?"
+    },
+    {
+     "role": "assistant",
+     "content": "With a 24-inch chest, here's how the sizes compare:\n\n- **22 in:** negative ease, too tight.\n- **24 in:** zero ease, very fitted. He'd outgrow it quickly.\n- **26 in:** 2 inches of ease, a standard fit for now, but only one season.\n- **28 in:** 4 inches of ease, roomy now and comfortable as he grows.\n\n**My recommendation: 28 inches.** For a growing six-year-old, 4 inches of ease gives you a sweater that looks relaxed this winter and still fits next year.\n\n**Things to check in the 28 size**\n- **Yoke depth:** make sure the armholes won't be too deep for him now. Try it on as you go.\n- **Sleeve length:** knit them a little long and fold the cuffs.\n\nTop-down means you can try it on him once you've separated the sleeves from the body, which is the best way to confirm the size."
+    },
+    {
+     "role": "user",
+     "content": "Okay, 28 it is. I'm using Malabrigo Rios in a deep teal for it. Do I really need to swatch first? I'm impatient, it's 5am, and I just want to cast on.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "I get it, the urge to cast on is strong. But for a sweater, a swatch really does save you time. Here's why, and how to do a quick one.\n\n**Why swatch**\n- Your gauge determines the finished size. Being off by even half a stitch per inch can change the chest by several inches.\n- You'll see how the fabric feels and whether you like it on that needle size.\n\n**A quick swatch**\n1. Cast on about 26-30 stitches with the needle size in the pattern.\n2. Knit in stockinette for about 4-5 inches.\n3. **Wash and dry it** the way you'll wash the sweater. Yarn often grows or shrinks after washing.\n4. Lay it flat, let it dry fully, then measure stitches over 4 inches in the center.\n\n**Shortcut if you're impatient**\nKnit the swatch in the round as a \"sleeve cuff\" if your pattern allows. Or knit a small swatch now and measure it before washing as a rough guide, then check again after washing."
+    },
+    {
+     "role": "user",
+     "content": "My swatch came out at 19 stitches over 4 inches instead of the 18 the pattern wants. Is that close enough, or do I need to change something?"
+    },
+    {
+     "role": "assistant",
+     "content": "Close, but it adds up over a whole sweater, so it's worth adjusting.\n\n**What 19 vs 18 means**\n- Your stitches are slightly smaller than the pattern's.\n- At 19 stitches per 4 inches, the 28-inch size would come out at roughly **26.5 inches**, a little less ease than you planned.\n\n**Options**\n1. **Go up a needle size.** This is usually the easiest fix. Swatch again to check you get 18 stitches.\n2. **Knit a larger size** with your current gauge. Calculate: pattern stitches for the larger size divided by your stitches per inch. (There's no bigger size than 28 here, so option 1 is better.)\n3. **Keep it as is** if 26.5 inches is acceptable. It would still have about 2.5 inches of ease.\n\n**My suggestion:** go up half or one needle size, swatch again, and aim for 18 stitches. It's worth the extra 20 minutes."
+    },
+    {
+     "role": "user",
+     "content": "How do I make the raglan increases look neat? On my little practice piece the increase lines looked kind of holey and messy."
+    },
+    {
+     "role": "assistant",
+     "content": "Raglan increases can be tidied up with a few tricks.\n\n**Common increase types**\n- **Yarn over (YO):** creates a deliberate eyelet. Pretty, but holey if you don't want it.\n- **M1L and M1R (make one left and right):** nearly invisible when worked correctly. A great choice.\n- **Lifted increases:** very discreet.\n\n**For neat lines**\n1. **Use M1L before the marker and M1R after**, so the increases lean toward the raglan line.\n2. **Twist the strand** when you pick it up. If you knit it without twisting, it leaves a hole.\n3. **Keep a column of plain stitches** (one or two) between increases for a clean raglan line.\n\n**Lifted increases**\n- Lift the stitch below the next stitch and knit it. Very tidy and stretchy.\n\n**Blocking**\nWet blocking evens out stitches and makes increases look much tidier."
+    },
+    {
+     "role": "user",
+     "content": "Last one: how should it be washed once it's done? His mom will absolutely throw it in the washing machine with everything else, guaranteed."
+    },
+    {
+     "role": "assistant",
+     "content": "Good to plan for that now. The care instructions depend on the yarn's fiber and treatment, so check the label first.\n\n**If the label says superwash**\n- Superwash wool is treated to resist felting. Many merino yarns are superwash.\n- It can usually go in the machine on a gentle, cool cycle.\n- **Lay flat to dry.** Superwash can stretch, especially when wet, and tumble-drying can cause it to grow or lose shape.\n\n**If it's not superwash**\n- Hand wash only in cool water with wool wash.\n- Agitation and heat will felt it.\n\n**Tips for a machine-washable kid sweater**\n1. **Put it in a mesh laundry bag.**\n2. **Use a gentle or wool cycle**, cool water.\n3. **Dry flat**, reshaping it.\n4. **Skip the dryer.**\n\n**Include a care card**\nWrite a little note: \"Machine wash cold, gentle, lay flat to dry.\" Tie it to the gift."
+    }
+   ]
+  }
+ ]
+}

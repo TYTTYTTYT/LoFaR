@@ -1,0 +1,63 @@
+{
+ "question_id": "syn0163",
+ "question_type": "single-session-user",
+ "question": "What did I score on my statistics practice quiz?",
+ "answer": "71/100",
+ "rationale": "In the 2023/05/29 session (turn 4) the user, a nurse taking an online intro statistics course, says she got 71/100 on the practice quiz for the hypothesis-testing unit.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/29 (Mon) 13:28",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm a nurse taking an online intro stats course because my BSN program requires it, and hypothesis testing is killing me. Can you explain what a null hypothesis actually is, in plain terms?"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. Think of the null hypothesis as the \"nothing interesting is going on\" assumption. It's the default position you hold until the data give you a good reason to drop it.\n\n**A nursing example**\n\nSay your unit starts a new hand-hygiene reminder system and you want to know whether it lowers infection rates.\n\n- **Null hypothesis (H0):** The new system makes no difference. The infection rate after is the same as before.\n- **Alternative hypothesis (H1 or Ha):** The new system does change the infection rate (or, more specifically, lowers it).\n\n**The courtroom analogy**\n\nHypothesis testing works a lot like a trial:\n\n1. The defendant is presumed innocent. That's H0: no effect.\n2. The prosecution presents evidence. That's your sample data.\n3. The jury asks: \"If the defendant really were innocent, how surprising would this evidence be?\"\n4. If the evidence would be very surprising under innocence, the jury convicts, meaning you **reject H0**.\n5. If not, the verdict is \"not guilty,\" which is not the same as \"proven innocent.\" In stats language, you **fail to reject H0**.\n\n**Why we bother with the \"nothing\" hypothesis**\n\nIt gives you something concrete to calculate against. You can't easily compute the probability of \"some effect of unknown size,\" but you can compute how likely your results would be if the true effect were exactly zero.\n\n**Two things students often trip on**\n\n- You never \"accept\" or \"prove\" the null. You only fail to reject it.\n- The null almost always contains an equals sign (no difference, mean = 120, proportion = 0.30), while the alternative contains ≠, <, or >.\n\nIf that framing clicks, the rest of the unit gets much easier."
+    },
+    {
+     "role": "user",
+     "content": "That courtroom thing helps. So what's the difference between a one-tailed and two-tailed test? My textbook keeps switching between them and I can't tell when to use which."
+    },
+    {
+     "role": "assistant",
+     "content": "Good question, because textbooks often switch without saying why. The difference comes down to what your alternative hypothesis claims.\n\n**Two-tailed test**\n\n- Ha: the value is *different* from the null value, in either direction.\n- Example: \"The average systolic BP of patients on this new med is not 130.\" It could be higher or lower; you care about both.\n- Your \"surprise zone\" (the rejection region) is split between both ends of the distribution, 2.5% in each tail if alpha is 0.05.\n\n**One-tailed test**\n\n- Ha: the value is specifically *greater than* or specifically *less than* the null value.\n- Example: \"The new wound dressing reduces average healing time below 14 days.\" You only care if it's lower.\n- The whole 5% rejection region sits in one tail, so it's easier to reach significance in that direction, but you can't detect an effect in the other direction at all.\n\n**How to tell which one a problem wants**\n\nLook at the wording of the research question:\n\n| Words in the problem | Test |\n|---|---|\n| \"different from,\" \"changed,\" \"not equal\" | Two-tailed |\n| \"greater than,\" \"increased,\" \"more than\" | One-tailed (right) |\n| \"less than,\" \"decreased,\" \"reduced,\" \"fewer\" | One-tailed (left) |\n\n**Rules of thumb**\n\n1. Decide the direction *before* you look at the data. Choosing a one-tailed test after seeing which way the results went is considered cheating.\n2. When in doubt, two-tailed is the safer, more conservative default, and it's what most published research uses.\n3. A one-tailed p-value is usually half the two-tailed p-value for the same data, which is why the choice matters so much on quizzes.\n\nOn exams, underline the direction words in the question first. That habit alone prevents a lot of lost points."
+    },
+    {
+     "role": "user",
+     "content": "OK, makes sense. I got 71/100 on the practice quiz for this unit, and most of the points I lost were on interpreting p-values. Could you walk me through what a p-value really means and the usual wrong interpretations?",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "Absolutely. P-values are the most misunderstood idea in intro stats, so you're in good company.\n\n**The correct definition**\n\nA p-value is the probability of getting results at least as extreme as the ones you observed, **assuming the null hypothesis is true**.\n\nIn courtroom terms: \"If the defendant were innocent, how likely is evidence this damning or worse?\"\n\n- Small p-value (e.g., 0.01): Results like yours would be rare if H0 were true, so you have evidence against H0.\n- Large p-value (e.g., 0.40): Results like yours are pretty ordinary under H0, so you don't have evidence against it.\n\n**Common wrong interpretations (quiz traps)**\n\n1. *\"The p-value is the probability that the null hypothesis is true.\"* Wrong. It's calculated assuming H0 is true, so it can't tell you the chance that H0 is true.\n2. *\"p = 0.03 means there's a 97% chance the treatment works.\"* Wrong, same reason.\n3. *\"A large p-value proves there is no effect.\"* Wrong. It means you didn't find enough evidence. The study may simply have been too small.\n4. *\"A tiny p-value means the effect is big or clinically important.\"* Wrong. With a huge sample, a trivial 0.5 mmHg difference in blood pressure can be \"significant.\" Statistical significance is not clinical significance.\n5. *\"p = 0.051 and p = 0.049 are completely different findings.\"* In reality they're nearly identical evidence; the 0.05 line is a convention, not a law of nature.\n\n**A sentence template for answers**\n\n\"If the null hypothesis were true, there would be a [p-value] probability of observing a sample result as extreme as ours or more extreme. Since this is [less/greater] than alpha, we [reject/fail to reject] H0.\"\n\nWrite that template on an index card. Most quiz items on interpretation are just checking whether you can fill it in correctly."
+    },
+    {
+     "role": "user",
+     "content": "Could you give me three practice problems on p-values, with the answers at the very end so I can check myself?"
+    },
+    {
+     "role": "assistant",
+     "content": "Here you go. Try each one before scrolling to the answers.\n\n**Problem 1**\nA hospital claims its average ER wait time is 45 minutes. A patient advocate samples 40 visits and finds a mean of 51 minutes. The two-tailed test gives p = 0.002 with alpha = 0.05.\na) State H0 and Ha.\nb) What is your decision?\nc) Interpret the p-value in one sentence.\n\n**Problem 2**\nA nurse educator tests whether a new simulation module raises the pass rate on a skills check above the old rate of 0.70. In a sample, the pass rate is 0.76, and the one-tailed test gives p = 0.11 with alpha = 0.05.\na) What is the decision?\nb) Does this prove the module doesn't work? Explain.\n\n**Problem 3**\nA study of 20,000 patients finds a new statin lowers LDL by an average of 0.8 mg/dL compared to the standard drug, p < 0.001.\na) Is the result statistically significant?\nb) Is it necessarily clinically meaningful? Why or why not?\n\n---\n\n**Answers**\n\n1. a) H0: mean = 45; Ha: mean ≠ 45. b) 0.002 < 0.05, so reject H0. c) If the true average wait were 45 minutes, there would be only a 0.2% chance of getting a sample mean as far from 45 as 51 minutes or farther.\n\n2. a) 0.11 > 0.05, so fail to reject H0. b) No. It means the sample didn't provide strong enough evidence; the module might help, but the study couldn't show it. A larger sample might.\n\n3. a) Yes, p is far below 0.05. b) Not necessarily. A 0.8 mg/dL drop is tiny; the huge sample makes even a trivial difference detectable. You'd want to weigh cost, side effects and whether that change affects patient outcomes."
+    },
+    {
+     "role": "user",
+     "content": "For problem 2 I said we reject the null, then second-guessed whether 0.05 is always the cutoff. Who picks alpha, and can it be something other than 0.05?"
+    },
+    {
+     "role": "assistant",
+     "content": "Second-guessing was the right instinct. Here's how alpha works.\n\n**What alpha is**\n\nAlpha (the significance level) is the threshold you set *before* collecting data. It's the risk you're willing to take of rejecting a null hypothesis that's actually true, which is called a **Type I error** (a false alarm).\n\n**Who picks it**\n\nThe researcher, based on the stakes of being wrong. 0.05 is just a common convention that dates back to early 20th-century statisticians. On a quiz, the problem will tell you alpha; if it doesn't, 0.05 is the standard assumption.\n\n**Other common choices**\n\n| Alpha | When it's used |\n|---|---|\n| 0.10 | Early exploratory work where missing a real effect is costly |\n| 0.05 | Most general research |\n| 0.01 | When a false positive would be serious, e.g., approving an ineffective drug |\n| 0.001 or smaller | Fields like genetics that run thousands of tests at once |\n\n**The trade-off with Type II errors**\n\n- Lowering alpha (say to 0.01) makes false alarms less likely,\n- but makes it more likely you'll miss a real effect, a **Type II error**.\n\nA clinical way to remember it: a Type I error is telling a patient they have a condition they don't have; a Type II error is telling them they're fine when they're not. Which one is worse depends on the situation, and that's what should guide the choice of alpha.\n\n**Back to problem 2**\n\nThe decision rule is simply: if p ≤ alpha, reject H0. With p = 0.11 and alpha = 0.05, 0.11 is bigger, so you fail to reject. Comparing the two numbers in that order every time will keep you from flipping the decision."
+    },
+    {
+     "role": "user",
+     "content": "This is great. I work twelve-hour night shifts three times a week, so my study time is all over the place. Can you help me make a study plan for the next two weeks before the unit exam?"
+    },
+    {
+     "role": "assistant",
+     "content": "Definitely. With night shifts, the key is short, predictable sessions on your off days and very light review on work days, rather than trying to cram after a shift.\n\n**Guiding principles**\n\n- Never schedule real studying right after a night shift; sleep comes first.\n- Use 30 to 45 minute blocks with a five-minute break.\n- Mix concepts and practice problems in every session; doing problems is what moves quiz scores.\n\n**Week 1: Rebuild the foundations**\n\n- *Off day 1:* Null vs. alternative hypotheses, writing H0/Ha from word problems (10 problems).\n- *Off day 2:* One- vs. two-tailed tests; underline direction words in 10 textbook problems.\n- *Off day 3:* P-value interpretation using the sentence template; redo every p-value question you missed on the practice quiz.\n- *Off day 4:* Alpha, Type I and Type II errors; make a small table with clinical examples.\n- *Work days:* 10 minutes of flashcards on your break or before your shift (definitions, decision rule, common traps).\n\n**Week 2: Practice under exam conditions**\n\n- *Off day 5:* Full set of mixed problems from the course's problem bank, untimed.\n- *Off day 6:* Review mistakes only; for each one, write a one-line note on why you got it wrong.\n- *Off day 7:* Timed practice exam or a retake of the practice quiz.\n- *Day before the exam:* Light review of your mistake notes and the index-card template, then sleep.\n\n**Small tips that help**\n\n- Keep a running \"mistake log\" in your phone so you can review it in odd moments.\n- If the course has a discussion board, post one question per week; explaining your confusion often resolves it.\n\nIf you tell me which days you're off, I can turn this into a day-by-day calendar."
+    }
+   ]
+  }
+ ]
+}

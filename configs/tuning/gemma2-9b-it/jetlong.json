@@ -1,0 +1,11 @@
+{
+  "model": "gemma2-9b-it",
+  "method": "jetlong",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "jl2048": {"sw": 2048},
+      "jl1024": {"sw": 1024},
+      "jl4096": {"sw": 4096}
+    }}
+  ]
+}

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# built kernels
+lofar/kernels/lib/
+lofar/kernels/build/
+
+# third-party sources fetched by scripts/setup_env.sh
+third_party/
+
+# data, results and logs (all produced by the scripts)
+lofar_data/
+outputs/
+logs/
+*.log
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store

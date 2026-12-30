@@ -1,0 +1,39 @@
+{
+ "question_id": "syn0117",
+ "question_type": "single-session-assistant",
+ "question": "Going back to our chat about a birthday pendant for my wife: of the metals you said would be safe with her allergy, which one did you call the cheapest?",
+ "answer": "Argentium silver",
+ "rationale": "In the session of 2023/05/29 the user says his wife reacts to nickel; the assistant's second reply lists safe metals (platinum, 14k or 18k yellow gold, implant-grade titanium, Argentium silver) and calls Argentium silver the most affordable of the safe options.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/29 (Mon) 09:40",
+   "turns": [
+    {
+     "role": "user",
+     "content": "My wife's birthday is in two weeks and I want to get her a pendant. Any ideas under $200?"
+    },
+    {
+     "role": "assistant",
+     "content": "A few pendant ideas that tend to land well in that range:\n\n- **Birthstone pendant:** a small solitaire or halo setting with her birthstone.\n- **Initial or letter charm:** her initial, or both of your initials together.\n- **Engraved bar:** a slim bar with a date, coordinates of a meaningful place or a short word.\n- **Locket:** small and classic, with room for a tiny photo.\n- **Symbol pendant:** a flower, moon, knot or anything tied to a shared memory.\n\nThink about what she wears daily: dainty or bold, gold or silver tones."
+    },
+    {
+     "role": "user",
+     "content": "She gets a rash from cheap earrings, I'm pretty sure it's nickel. Which metals are safe for her?"
+    },
+    {
+     "role": "assistant",
+     "content": "Good to check, since nickel allergy is common. Safer options:\n\n- **Platinum:** very hypoallergenic, but the priciest by far.\n- **Yellow gold, 14k or 18k:** usually fine; avoid white gold, which can contain nickel, unless it's labeled nickel-free.\n- **Implant-grade titanium (ASTM F136):** inert and nickel-free, mid-priced, but fewer pendant styles.\n- **Argentium silver:** a nickel-free sterling alloy that resists tarnish, and the most affordable of these safe options.\n\nOrdinary sterling silver is often fine too, but some alloys contain traces of nickel, so look for \"nickel-free.\"",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "Good to know, thanks. What chain length works best for a small pendant like that?"
+    },
+    {
+     "role": "assistant",
+     "content": "For a small pendant, these are the usual choices:\n\n- **16 inches:** sits at the collarbone. Great with open necklines and very dainty pieces.\n- **18 inches:** the most popular length. Falls just below the collarbone and works with most necklines. A safe bet if you're unsure.\n- **20 inches:** sits a little lower, good over crew necks or if she likes layering.\n\nAn adjustable chain (16 to 18 inches) is a nice option, and make sure the chain is the same safe metal as the pendant."
+    }
+   ]
+  }
+ ]
+}

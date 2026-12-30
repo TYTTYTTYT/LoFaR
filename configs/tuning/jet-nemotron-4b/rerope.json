@@ -1,0 +1,26 @@
+{
+  "model": "jet-nemotron-4b",
+  "method": "rerope",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "rerope8192ln8192": {"sw": 8192, "rerope_logn": 8192},
+      "rerope4096ln8192": {"sw": 4096, "rerope_logn": 8192},
+      "rerope8192ln16384": {"sw": 8192, "rerope_logn": 16384},
+      "rerope16384ln16384": {"sw": 16384, "rerope_logn": 16384},
+      "rerope8192ln4096": {"sw": 8192, "rerope_logn": 4096}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "candidates": {
+      "rerope8192ln2048": {"sw": 8192, "rerope_logn": 2048},
+      "rerope4096ln4096": {"sw": 4096, "rerope_logn": 4096},
+      "rerope16384ln4096": {"sw": 16384, "rerope_logn": 4096}
+    }},
+    {"name": "round 3", "stage": "search", "set": "small", "candidates": {
+      "rerope8192ln1024": {"sw": 8192, "rerope_logn": 1024},
+      "rerope4096ln2048": {"sw": 4096, "rerope_logn": 2048},
+      "rerope16384ln2048": {"sw": 16384, "rerope_logn": 2048}
+    }},
+    {"name": "whole set", "stage": "search", "set": "whole", "candidates": {
+      "rerope8192ln2048": {"sw": 8192, "rerope_logn": 2048}
+    }}
+  ]
+}

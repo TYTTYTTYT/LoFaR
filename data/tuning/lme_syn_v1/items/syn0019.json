@@ -1,0 +1,118 @@
+{
+ "question_id": "syn0019",
+ "question_type": "knowledge-update",
+ "question": "What role am I playing in my community theater's Midsummer production?",
+ "answer": "Puck",
+ "rationale": "On 2023/04/20 the user says they were cast as Lysander in their community theater's A Midsummer Night's Dream (and mentions the Lysander costume fitting); on 2023/07/15 they say they are playing Puck now after the original Puck broke his ankle, so the current role is Puck.",
+ "evidence_sessions": [
+  {
+   "date": "2023/04/20 (Thu) 21:08",
+   "turns": [
+    {
+     "role": "user",
+     "content": "What are some good techniques for memorizing lines fast? We have about six weeks before we're off book."
+    },
+    {
+     "role": "assistant",
+     "content": "Six weeks is a workable runway. These techniques help most people:\n\n1. **Understand before you memorize.** Paraphrase each speech in your own words first. If you know *why* your character says something, the words stick far better.\n2. **Chunk it.** Learn one beat or thought at a time, then link chunks together. Don't try to swallow a full scene in one go.\n3. **First-letter method.** Write down only the first letter of each word (\"T b o n t b\" for \"To be or not to be\"). Reading from the letters forces recall while giving you a nudge.\n4. **Record and loop.** Record the scene with your lines left as silence, then play it back and speak into the gaps. Great for commutes.\n5. **Say it out loud and move.** Speaking while walking or doing simple tasks builds stronger memory than silent reading.\n6. **Spaced repetition.** Review new material a few times a day, then less often as it sticks.\n7. **Sleep on it.** Run lines right before bed; memory consolidates overnight."
+    },
+    {
+     "role": "user",
+     "content": "I got cast as Lysander in our community theater's Midsummer Night's Dream. The verse is what scares me most.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "Verse is actually a memorization *aid* once you learn to use it:\n\n1. **Feel the rhythm.** Most lines are iambic pentameter: ten syllables, da-DUM da-DUM. If a line feels \"off\" when you say it, you've probably dropped or swapped a word. The meter acts as a built-in error check.\n2. **Use the rhymes.** Midsummer has many rhymed couplets, especially among the lovers. The rhyme pulls the next line out of you.\n3. **Learn the thought, not the line.** Shakespeare's sentences often run across several lines. Memorize by complete thought and let the line breaks fall where they do.\n4. **Look up every unfamiliar word.** A good annotated edition (Folger or Arden) helps. You can't remember what you don't understand.\n5. **Speak it slowly first.** Over-articulate at half speed, then build up. Speed comes naturally once the words are secure.\n6. **Watch a production** after you've done your own work, so you're not just copying someone else's choices."
+    },
+    {
+     "role": "user",
+     "content": "I work full days as a dental hygienist. How can I fit line practice into a busy schedule?"
+    },
+    {
+     "role": "assistant",
+     "content": "Busy schedules actually suit memorization, because short, frequent sessions beat long cram sessions.\n\n- **Morning (10 minutes):** Review yesterday's material before work while it's fresh.\n- **Commute:** Play your recorded scenes and speak your lines in the gaps (hands-free, of course).\n- **Lunch break (5-10 minutes):** Use the first-letter sheet or flashcards on your phone for quick recall tests.\n- **Between tasks:** Mentally run a single speech while you set up or clean up. Even one pass helps.\n- **Evening (15-20 minutes):** Learn new material out loud, then do a final run right before sleep.\n- **Weekends:** Do a longer session with a scene partner or family member reading cues.\n\n**Tips:**\n- Keep a small script or app with you at all times.\n- Set specific goals, like \"one new speech per day.\"\n- Track progress so you know what needs extra work.\n\nConsistency matters more than total hours."
+    },
+    {
+     "role": "user",
+     "content": "Is it better to learn my cues along with my lines or just my own lines first?"
+    },
+    {
+     "role": "assistant",
+     "content": "Learn them together. Lines without cues are only half memorized.\n\n**Why cues matter:**\n- In performance, your cue line is what triggers your memory. If you've only practiced your speeches in isolation, you may freeze when the other actor stops talking.\n- Knowing cues helps you listen and react truthfully instead of waiting for your turn.\n\n**How to do it:**\n1. **Learn the last few words of each cue** at minimum, ideally the whole thought.\n2. **Record cues** in your own voice or have someone read them, leaving silence for your line.\n3. **Practice \"cue to line\":** Cover your lines, read the cue, then say your line out loud.\n4. **Also learn what happens after your line,** so you know where the scene is heading.\n\n**Watch out for repeated cues.** If two cues are similar, mark them clearly so you don't jump to the wrong section.\n\nOnce you're confident, run scenes with a partner at a normal pace."
+    },
+    {
+     "role": "user",
+     "content": "What about blocking? Should I memorize lines and movement together?"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes, linking words and movement helps both stick.\n\n**Why it works:**\n- Physical actions create \"anchors.\" When you cross to a certain spot or turn on a certain line, the movement can help trigger the words, and vice versa.\n- It also makes your performance feel natural rather than recited.\n\n**How to integrate them:**\n1. **Write blocking in your script** in pencil, since it often changes. Use simple notation like \"X DSL\" (cross downstage left).\n2. **Rehearse at home with movement.** Mark out a rough stage in your living room with tape or furniture.\n3. **Walk through scenes physically** even when practicing alone.\n4. **Pair key lines with key moves.** Note where you sit, rise, or make an entrance.\n\n**Caution:** Don't make your line memory *depend* entirely on blocking. Practice both seated and moving so you're not lost if the director changes something."
+    },
+    {
+     "role": "user",
+     "content": "My Lysander costume fitting is Saturday, so I'll try running lines while I'm in it. Does that actually help?",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "It does help, more than people expect.\n\n**Why:**\n- **Physical reality:** Costumes change how you move, breathe, and gesture. A heavy cloak, tight doublet, or boots affect posture and timing.\n- **Character connection:** Clothes can shift how you carry yourself, which deepens your sense of the character.\n- **Fewer surprises:** You'll discover problems early, like a sleeve catching on a prop or a collar restricting your breath during long speeches.\n\n**How to make the most of it:**\n1. **Move fully.** Sit, kneel, run, and gesture the way you would on stage.\n2. **Do a longer speech.** Check that breathing feels okay.\n3. **Practice entrances and exits.** Stairs and doorways can be tricky in costume.\n4. **Note any issues** for the costume team so they can adjust before tech week.\n\nJust be respectful of the costumer's time at the fitting itself; save extended line runs for when you take the costume home or wear it at rehearsal."
+    }
+   ]
+  },
+  {
+   "date": "2023/07/15 (Sat) 22:42",
+   "turns": [
+    {
+     "role": "user",
+     "content": "Our show is outdoors in a park amphitheater and the forecast for next weekend is in the 90s. How do actors deal with the heat during a two-hour performance, especially in costume? Some of our costumes are layered velvet, which seemed like a great idea in March."
+    },
+    {
+     "role": "assistant",
+     "content": "Outdoor summer theater in velvet is a rite of passage, but there's a lot you can do to stay safe and keep performing well.\n\n**1. Hydrate starting the day before**\n- Drink steadily the day before and the day of the show, not just right before curtain. Aim for pale-yellow urine as a simple check.\n- Add electrolytes (tablets, powders, or sports drinks) since you'll lose sodium through sweat. Plain water alone can leave you depleted.\n- Keep a water bottle at each entrance offstage and take small sips between scenes.\n\n**2. Cool your core**\n- **Cooling towels** or bandanas soaked in ice water around the neck between scenes make a big difference.\n- **Ice packs** on wrists, the back of the neck, and armpits cool blood quickly.\n- **Shade and fans** in the wings: ask the stage manager for a pop-up canopy and a battery fan backstage.\n- **Cold drinks or ice chips** cool you from the inside.\n\n**3. Adapt costumes where possible**\n- Ask the costume team about **moisture-wicking underlayers** or lightweight base layers underneath the velvet. These pull sweat away and are cooler than cotton.\n- **Remove layers between scenes** if you have time: unbutton or shed jackets, vests or hats.\n- Consider **cooling vests** under costumes for long scenes, if they fit.\n- Ask whether any costume pieces can be swapped for lighter fabrics during the hottest shows.\n\n**4. Watch your energy**\n- Eat a light, balanced meal two to three hours before the show. Heavy or greasy food sits badly in the heat.\n- Avoid alcohol the night before and limit caffeine, which can dehydrate you.\n\n**5. Know the warning signs of heat illness**\n- **Heat exhaustion:** heavy sweating, dizziness, nausea, headache, clammy skin, weakness. Get to shade, cool down, and hydrate. Tell the stage manager.\n- **Heat stroke (emergency):** confusion, hot dry skin or stopped sweating, very high body temperature, fainting. Call 911 immediately.\n- Agree on a signal with castmates and crew so anyone feeling unwell can step out safely.\n\n**6. Plan as a company**\n- Ask the director whether curtain time can shift later on the hottest days.\n- Have a heat plan with the stage manager: water stations, a cool-down area, and an understudy or cover plan if someone needs to leave.\n\nYour health comes first; audiences understand if a jacket comes off mid-show."
+    },
+    {
+     "role": "user",
+     "content": "We don't have mics in that space, and there's a road behind the park with buses going by. How do I project outdoors without shredding my voice over a run of six shows? I'm already a little hoarse after tech week."
+    },
+    {
+     "role": "assistant",
+     "content": "Projecting outdoors is a different skill from projecting in a theater, because there are no walls to bounce sound back to you. The good news is that voice comes from support and resonance, not pushing.\n\n**1. Breathe from the body**\n- Use **diaphragmatic breathing**: let your belly and lower ribs expand as you inhale, rather than lifting your shoulders.\n- Support the sound with steady breath from your core. Think of breath as the fuel and your throat as a relaxed pipe.\n\n**2. Use resonance, not volume**\n- Hum on \"mmm\" and feel vibration in your lips and face. Aim to keep that forward buzz as you speak.\n- Brighter, forward placement carries farther outdoors than a heavy, chesty sound.\n\n**3. Articulate more**\n- Crisp consonants carry better than loudness. Hit the ends of words: t's, d's, k's.\n- Slow down slightly. Outdoor sound smears with distance, and every word needs to land.\n\n**4. Aim your voice**\n- Speak toward the back row and up, not down at the stage floor.\n- Find your light *and* your sound: face out on important lines when you can.\n- Use the amphitheater's shape. If there's a back wall or shell, play off it.\n\n**5. Protect your voice offstage**\n- **Rest your voice** during the day. Avoid shouting, whispering, or long phone calls.\n- **Hydrate** consistently; vocal folds need systemic hydration.\n- **Steam** before shows and after: a bowl of hot water or a personal steamer.\n- Avoid throat clearing; swallow or sip water instead.\n- Sleep is vocal recovery time.\n\n**6. Since you're already hoarse**\n- Mark lightly in rehearsals or warm-ups if possible.\n- Try **straw phonation**: hum or sing through a straw into a cup of water for a few minutes. It's gentle and helps reduce strain.\n- If hoarseness lasts more than about two weeks, or you have pain or lose your voice, see an ENT or voice specialist.\n\n**7. Check in with the director**\n- Ask for feedback from the back rows during a dress run so you know what actually carries.\n\nProjection is mostly about clarity and support. If you're pushing from your throat, you'll feel it fast; if it's supported, you can go six shows comfortably."
+    },
+    {
+     "role": "user",
+     "content": "Can you give me a short vocal warm-up routine I can do backstage before every show? Maybe 10 to 15 minutes, nothing that will look too ridiculous to the audience setting up their picnic blankets."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a 12-minute routine you can do discreetly in the wings or backstage.\n\n**1. Body and breath (3 minutes)**\n- **Shoulder rolls and neck stretches:** gentle circles and side tilts to release tension. Tension in the shoulders and jaw goes straight into the voice.\n- **Rib stretch:** reach one arm overhead and lean to the side; switch.\n- **Breathing:** inhale for 4 counts through the nose, exhale on a hiss (\"sss\") for 8, then 10, then 12 counts. Keep the shoulders relaxed.\n\n**2. Gentle onset (2 minutes)**\n- **Lip trills:** blow through loosely closed lips like a motorboat, sliding up and down your range.\n- **Straw phonation:** hum through a straw, gliding up and down. Quiet and very effective.\n\n**3. Resonance (2 minutes)**\n- **Hum on \"mmm\"** with lips gently closed; feel vibration in your lips and nose.\n- Open to \"mmm-ah,\" \"mmm-ee,\" \"mmm-oh,\" keeping that forward buzz.\n\n**4. Range (2 minutes)**\n- **Sirens on \"ng\"** (as in \"sing\"): slide from low to high and back, lightly.\n- **Five-note scales** on \"zee,\" \"zah,\" \"zoo.\"\n\n**5. Articulation (2 minutes)**\n- **Tongue twisters:** \"Red leather, yellow leather,\" \"Unique New York,\" \"The tip of the tongue, the teeth, the lips.\"\n- **Consonant drills:** \"puh-tuh-kuh,\" \"buh-duh-guh,\" starting slow and getting faster.\n\n**6. Text (1 minute)**\n- Speak a couple of your lines at performance volume, focusing on breath support and clear endings.\n\n**Discreet tips:**\n- Lip trills and straw work are quiet enough for backstage.\n- Hum and sirens can be done softly.\n- If you're worried about being heard, do the louder parts in a car, a restroom, or before you arrive.\n\n**7. Cool-down after the show (3-5 minutes)**\nMost actors skip this, but it matters over a six-show run:\n- **Gentle sighs and slides** on \"hmm\" from the middle of your range downward.\n- **Yawn-sighs:** a real yawn opens the throat and releases tension built up during big speeches.\n- **Straw phonation again** for a minute or two to rebalance the vocal folds.\n- **Quiet time:** avoid shouting over music at a cast party right after the show; that's when tired voices get injured.\n\n**Adjusting on hoarse days**\n- Do more straw and lip-trill work and less articulation drilling.\n- Keep everything at a comfortable, easy volume; the goal is to warm up, not to test your voice.\n- If something hurts, stop and let the stage manager know before the show rather than after.\n\nConsistency is more important than duration. Ten minutes every night will keep your voice resilient over the run."
+    },
+    {
+     "role": "user",
+     "content": "I'm playing Puck now since our original Puck broke his ankle at a softball game, and the part is really physical: lots of running through the aisles, a cartwheel, climbing on the big tree set piece. How do I keep my energy up through the whole show in this heat?",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "A physical role in the heat is a stamina challenge, so treat it like an athletic event.\n\n**1. Fuel before the show**\n- Eat a balanced meal with complex carbs, some protein, and a little fat about **2-3 hours before call**: rice or pasta with chicken, a grain bowl, or a sandwich and fruit.\n- About **30-60 minutes before curtain**, have a small, easily digested snack: banana, granola bar, or toast with honey.\n- Avoid heavy, greasy, or very fiber-rich foods right before performing.\n\n**2. Hydrate and replace electrolytes**\n- Start hydrating the day before.\n- Use electrolyte drinks or tablets before the show and at intermission. Running and climbing in heat means significant sweat loss.\n- Keep water at each entrance and sip, don't gulp.\n\n**3. Fuel during the show**\n- At intermission, have quick carbs: orange slices, a sports drink, dates, or gummies.\n- Keep a small snack and drink in the wings for any long break between scenes.\n\n**4. Warm up your body, not just your voice**\n- Do 10 minutes of **dynamic warm-up**: leg swings, hip circles, lunges, arm circles, light jogging in place.\n- Warm up your **wrists and shoulders** for the cartwheel and climbing.\n- Practice the cartwheel and climb once or twice before the house opens so your body remembers.\n\n**5. Manage your effort**\n- Map out the show: know where your hardest moments are and where you can catch your breath.\n- Use offstage moments to **slow your breathing**: long exhales help bring your heart rate down.\n- Save maximum energy for key moments; not every entrance needs to be at a sprint.\n\n**6. Cool down between scenes**\n- Use cooling towels, ice packs, and shade backstage.\n- Loosen costume pieces when you can.\n\n**7. Recover after each show**\n- Rehydrate, eat a recovery meal with protein and carbs, stretch, and sleep well.\n- Ice any sore spots, especially knees and wrists.\n\n**8. Safety**\n- Check the set piece and aisles for stability and obstacles before each show, especially as dusk falls.\n- Speak up if anything feels unsafe; the stage manager would rather adjust blocking than lose a second actor.\n\nWith good fuel, smart pacing, and cooling between scenes, you can stay energetic and safe through the whole run."
+    },
+    {
+     "role": "user",
+     "content": "Any tips for dealing with bugs? Mosquitoes and moths swarm the stage lights at dusk, and I swear I inhaled a gnat during a speech last night. I also wear a fair bit of makeup, so I don't want anything that will make it slide off."
+    },
+    {
+     "role": "assistant",
+     "content": "Ah, the classic outdoor-theater hazard. Here's how to fight back.\n\n**1. Repellents on you**\n- Use a repellent with **picaridin** (20%) or **DEET** (20-30%). Picaridin is odorless and less greasy, which is nice under makeup and costumes.\n- **Oil of lemon eucalyptus** works too if you prefer plant-based options.\n- Apply to exposed skin before the show, avoiding your face; spray onto your hands and dab carefully around the hairline and neck instead.\n- Check with the costume team before spraying costumes, since some repellents can damage fabrics. DEET in particular can damage synthetic fibers, plastics, and some trims.\n\n**Repellent and makeup**\n- Apply repellent *before* makeup and let it dry for 10-15 minutes. Lotions absorb better than sprays and are less likely to drift onto your face.\n- Use a **setting spray** and **setting powder** over makeup; they help with sweat as well as with any repellent that migrates.\n- Keep repellent off your forehead and around your eyes; sweat will carry it straight into them under the lights.\n- Long sleeves and tights help where the costume allows, since bugs can't bite through most fabric.\n\n**2. Around the stage**\n- Ask the crew about **fans** at the stage edges. Mosquitoes are weak fliers, and a steady breeze keeps them away.\n- **Yellow or warm-toned bug lights** around the house and backstage attract fewer insects than bright white ones.\n- Remove standing water near the venue if possible.\n\n**3. Lighting**\n- Talk to the lighting designer: LEDs attract fewer bugs than traditional lamps, and lighting angles can sometimes be adjusted so the brightest beams aren't right at actor-face height.\n\n**4. Breathing and speaking**\n- If a bug lands in your mouth, stay calm, turn slightly upstage if you can, and swallow or discreetly remove it. It happens to everyone.\n- Breathe through your nose during pauses when possible.\n- Keep water handy offstage to clear your throat after.\n\n**5. After the show**\n- Shower to remove repellent and sweat.\n- Use anti-itch cream or antihistamines for bites.\n\n**6. Stay in the moment**\n- Audiences understand outdoor conditions. A quick, in-character swat can even get a laugh if it fits the moment.\n- Don't let a moth land on your face pull you out of the scene. Keep the thought going and deal with it at the next natural pause.\n\nWith repellent, fans, and smart lighting, you'll be fighting for the audience's attention instead of with the mosquitoes."
+    },
+    {
+     "role": "user",
+     "content": "Last thing: what should I pack in a dressing kit for an outdoor run like this? The dressing area is basically a tent behind the shell, so I want one bag I can just grab every night after work."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a grab-and-go outdoor dressing kit checklist.\n\n**Hydration and fuel**\n- Large insulated water bottle (fill with ice)\n- Electrolyte tablets or powder\n- Quick snacks: granola bars, bananas, dried fruit, gummies\n\n**Cooling**\n- Cooling towel or bandana\n- Instant cold packs or a small cooler with ice packs\n- Battery-powered handheld fan\n- Spray bottle for misting\n\n**Bug protection**\n- Picaridin or DEET repellent\n- Anti-itch cream\n- Bite relief wipes\n\n**Sun and skin**\n- Sunscreen (sweat-resistant) for early call times\n- Lip balm with SPF\n- Blotting papers for sweat and shine\n- Makeup touch-up kit and setting spray\n- Makeup wipes for after the show\n\n**Voice care**\n- Straw for straw phonation\n- Throat lozenges (non-menthol is gentler)\n- Personal steamer if you have one\n\n**Body care**\n- Kinesiology tape or a small first aid kit: bandages, blister pads, pain reliever\n- A small towel\n- Deodorant\n- Hair ties, bobby pins, hairspray\n\n**Costume emergency kit**\n- Safety pins\n- Needle and thread in costume colors\n- Fabric tape and fashion tape\n- Lint roller\n\n**Comfort**\n- Flip-flops or sandals for backstage\n- Change of clothes for after the show\n- Light layer in case it cools down after sunset\n- Small flashlight or headlamp for backstage in the dark\n\n**Practical**\n- Phone charger or battery pack\n- Script with notes\n- Ziplock bags for sweaty or wet items\n\n**How to organize it**\n- Use a **backpack-style bag** so you have your hands free carrying a cooler or water.\n- Group items in **clear zip pouches** by category (cooling, makeup, first aid, costume repair), so you can find things by headlamp in the dark tent.\n- Keep a **printed checklist** taped inside the lid or flap.\n- Store makeup and anything meltable in an insulated pouch, since a hot car can ruin cream products and lipstick quickly.\n\n**Night-of routine**\n1. Refill the ice and water before you leave work.\n2. Grab a fresh towel and a change of clothes.\n3. Check repellent and sunscreen levels.\n4. After the show, hang damp items to dry at home instead of leaving them sealed in the bag.\n\nRestock the bag the morning after each show, so you're never scrambling before call."
+    }
+   ]
+  }
+ ]
+}

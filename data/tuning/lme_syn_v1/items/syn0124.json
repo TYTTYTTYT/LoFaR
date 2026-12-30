@@ -1,0 +1,63 @@
+{
+ "evidence_sessions": [
+  {
+   "date": "2023/05/26 (Fri) 15:26",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I just started beginner salsa classes on Thursdays. How do I actually hear the \"1\" in a salsa song?"
+    },
+    {
+     "role": "assistant",
+     "content": "Finding the 1 is the most common struggle for new salsa dancers, so you're in good company. A few tips:\n\n1. **Listen for the phrase.** Salsa music is counted in groups of 8 (two bars of 4). The 1 is usually where the music feels like it \"starts again,\" often with a stronger accent.\n2. **Follow the bass or the singer.** Vocal lines and big instrumental hits often start on the 1.\n3. **Use the conga pattern.** The slap of the conga often lands on 2 and 6, which helps you count backward to the 1.\n4. **Count out loud.** \"1, 2, 3, (pause), 5, 6, 7, (pause).\" The pauses on 4 and 8 are where you don't step in on1 style.\n5. **Practice with counted tracks.** Search for \"salsa counted music\" or \"salsa with counts.\" Many teachers post tracks with a voice counting the beats.\n\nIt takes most people a few weeks of listening, so don't worry if it doesn't click immediately."
+    },
+    {
+     "role": "user",
+     "content": "Counted tracks sound helpful. Should I practice to slow songs first, or whatever we use in class?"
+    },
+    {
+     "role": "assistant",
+     "content": "Start slower than class music. Most beginner instructors use songs in the moderate range, but at home you'll learn faster with slower tracks because you have time to think about your weight changes and posture.\n\n- **Slow tracks** (often labeled \"slow salsa\" or \"salsa romántica\") give you time to place each step deliberately.\n- **Class-speed tracks** are good once your basic feels automatic.\n- **Mix them:** Warm up slow, then do a couple of songs at class speed.\n\nA good rule: if you find yourself rushing or stomping, the song is too fast for now. Clean steps at a slow tempo transfer to faster songs much better than sloppy steps at speed. You can also use a playback app that slows songs down without changing the pitch."
+    },
+    {
+     "role": "user",
+     "content": "Got it. Could you give me a few drills I can do alone at home? Our apartment is small."
+    },
+    {
+     "role": "assistant",
+     "content": "Here are four solo drills that fit in a small space. Do them in this order, 15–20 minutes total, three or four times a week:\n\n1. **Clave walk (always start with this as your warm-up):** Put on a slow track and simply walk in place, stepping on 1, 2, 3, 5, 6, 7 and pausing on 4 and 8. Focus on shifting your weight fully onto each foot. 3–4 minutes.\n2. **Mirror shines:** Facing a mirror or a dark window, practice your basic and side basic. Watch your shoulders: they should stay level while your hips and knees do the work. 5 minutes.\n3. **Turn prep:** Practice right turns slowly, spotting a fixed point on the wall. Do 5 turns, rest, then 5 more. Socks on a smooth floor make this easier.\n4. **Freeze frames:** Dance your basic and have someone pause the music at random (or use an app). When it stops, freeze and check: is your weight on one foot? Are you balanced? 3–4 minutes.\n\nFinish with a song where you just dance freely and have fun with it.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "These are great. What kind of shoes should I wear? I've been dancing in sneakers."
+    },
+    {
+     "role": "assistant",
+     "content": "Sneakers are fine for your first few classes, but they grip the floor too much for turns, which can strain your knees.\n\nBetter options:\n- **Dance sneakers** (split-sole, with a smooth pivot point): comfortable and great for beginners.\n- **Suede-soled dance shoes:** The standard for salsa. They let you pivot smoothly but still give you control.\n- **Leather-soled shoes:** A budget option; smooth enough for turns on wooden floors.\n\nWhat to look for:\n- A snug fit, since loose shoes make turns wobbly.\n- A low, stable heel to start (about 1 to 2 inches for women's shoes, or flat Cuban heels for men's).\n- Comfort for a two-hour social.\n\nKeep suede soles for indoor dancing only and brush them occasionally with a suede brush."
+    },
+    {
+     "role": "user",
+     "content": "Thanks. My teacher says I'm stiff in my arms. How do I loosen up without flapping around?"
+    },
+    {
+     "role": "assistant",
+     "content": "This is a very common note for beginners, and the fix is about **connection and tone** rather than relaxing completely.\n\n- **Find frame, not stiffness:** Keep your elbows slightly in front of your body and bent, with your hands roughly at your sternum or waist level. Arms should feel \"toned,\" like holding a light box, not locked.\n- **Breathe:** Holding your breath tightens your shoulders and arms.\n- **Drop your shoulders:** Before each song, roll them back and down.\n- **Let the arms respond:** In partnering, the arms transmit movement from the body. Practice moving your torso and letting the arms follow, rather than leading with your arms.\n- **Shines with arm styling:** In your mirror practice, add simple arm movements (gentle arm circles or hand paths) to get comfortable using them.\n\nGive it time; arm tone gets easier as your footwork becomes automatic."
+    },
+    {
+     "role": "user",
+     "content": "Last thing. Is it rude to turn someone down at a social dance? I'm nervous about the first one."
+    },
+    {
+     "role": "assistant",
+     "content": "It's not rude to decline a dance, as long as you do it politely. Social dances have their own etiquette:\n\n- **A simple \"No, thank you\" or \"I'm taking a break\" is fine.** You don't owe an explanation.\n- **Be kind:** Smile and, if you'd like, offer a later dance: \"Maybe the next one?\"\n- **Avoid declining one person and immediately accepting someone else** for the same song, which can feel hurtful.\n- **It's okay to decline** if someone makes you uncomfortable or you're tired.\n\nTips for your first social:\n- Go with classmates.\n- Dance with people at your level and say yes to a few beginners' dances.\n- Ask others to dance yourself; many people love dancing with new dancers.\n- Don't worry about mistakes. Everyone started where you are."
+    }
+   ]
+  }
+ ],
+ "question_id": "syn0124",
+ "question_type": "single-session-assistant",
+ "question": "I wanted to follow up on our chat about practicing salsa between my Thursday classes. You gave me a short list of solo drills; which one did you say I should always start with as the warm-up?",
+ "answer": "Clave walk",
+ "rationale": "In the May 26 session the assistant's list of solo drills (turn 5) says to always start with the Clave walk as the warm-up, before mirror shines, turn prep and freeze frames."
+}

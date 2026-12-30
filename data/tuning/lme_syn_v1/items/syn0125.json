@@ -1,0 +1,47 @@
+{
+ "question_id": "syn0125",
+ "question_type": "single-session-assistant",
+ "question": "I'm finally getting the flyers printed for the monthly play-reading night I'm starting at our community theater. When we were brainstorming last week, I told you which name we'd settled on. What was it again?",
+ "answer": "Ghost Light",
+ "rationale": "In the May 23 session, after the assistant's name brainstorm, the user says in turn 6 that they settled the name and are going with Ghost Light, which a co-organizer pitched.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/23 (Tue) 13:51",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm helping launch a monthly play-reading night at our community theater, staged readings of new scripts by local writers. Can you brainstorm some names?"
+    },
+    {
+     "role": "assistant",
+     "content": "Fun project! Here are some name ideas, grouped by the feel they give off:\n\n**Warm and community-minded**\n- First Read Fridays (works for any weeknight if you swap the day)\n- The Table Read\n- Pages Out Loud\n- Hometown Drafts\n\n**A little witty**\n- Rough Draft Revue\n- Script in Hand\n- Off Book? Not Yet\n- Notes from the Back Row\n\n**Artsy and atmospheric**\n- The Reading Room\n- Ink & Echo\n- New Voices Night\n- Under the Work Lights\n\n**Short and brandable**\n- READS\n- Draft Night\n- The Workshop\n\nA few things to keep in mind as you choose:\n1. **Say it out loud.** People will mostly hear the name from a curtain speech or a friend, so it should be easy to repeat.\n2. **Check the flyer test.** Does it still make sense in big letters with no explanation underneath?\n3. **Leave room for growth.** If you might add workshops or a festival later, avoid names that lock you into one format.\n\nWant me to go in a particular direction, more playful or more polished?"
+    },
+    {
+     "role": "user",
+     "content": "These are fun, thanks. We'll do it in the black box on the second Thursday of each month. Any tips for keeping a reading night from dragging?"
+    },
+    {
+     "role": "assistant",
+     "content": "Absolutely. Staged readings live or die on pacing, so a little structure goes a long way:\n\n1. **Cap the length.** Aim for 60 to 75 minutes of reading. If a full-length script runs longer, read one act and summarize the rest in two minutes.\n2. **Cut most stage directions.** Have one narrator read only the directions that matter for understanding (entrances, key actions, a crucial prop). Reading every \"she crosses to the window\" kills momentum.\n3. **Rehearse once.** Even a single 90-minute run with the actors catches cold readings, mispronounced names and confusing doubling.\n4. **Cast for energy.** Readers who are comfortable sight-reading and listening to each other matter more than perfect type-casting.\n5. **Use music stands and a simple line.** Readers stand or sit in a row facing the audience; step forward slightly for a scene, back when out. It gives a sense of movement without blocking.\n6. **Set a clear running order.** Doors, a two-minute welcome, the reading, a five-minute break, then talkback. Print it on a half sheet so people know what's coming.\n7. **Keep the house warm.** A black box gets dead quiet. Seat the audience close, dim the house partly rather than fully, and have someone ready to laugh at the first joke.\n\nWould it help to have a sample timeline for the evening?"
+    },
+    {
+     "role": "user",
+     "content": "Good stuff. How should we handle feedback for the playwrights afterward without it turning into a pile-on or a rewrite session?"
+    },
+    {
+     "role": "assistant",
+     "content": "Great question, because talkbacks can easily go sideways. A structured format protects the writer and still gives them useful information. Many theaters use a version of Liz Lerman's Critical Response Process, adapted like this:\n\n1. **Statements of meaning (5 min).** The moderator asks, \"What stood out to you? What stayed with you?\" Responses are about the audience's experience, not opinions on what should change.\n2. **Writer's questions (10 min).** The playwright asks the room what they want to know: \"Was the ending clear?\" \"Did you believe the brother's turn?\" This keeps them in control.\n3. **Neutral questions from the audience (5 to 10 min).** People ask questions without opinions hidden inside them. \"Why did you choose to set it in winter?\" rather than \"Wouldn't summer be better?\" The moderator gently rephrases loaded ones.\n4. **Permissioned opinions (optional).** Someone says, \"I have an opinion about the second scene, would you like it?\" The writer can say yes or no.\n\nA few ground rules for the moderator:\n- Announce the format before the reading starts, so nobody is surprised.\n- No rewriting the play for the writer. \"I'd love to hear more about X\" is fine; \"You should cut Y\" isn't.\n- Keep it to 20 to 30 minutes total and end on time.\n- Thank the actors separately so feedback on the script isn't mixed up with feedback on performances."
+    },
+    {
+     "role": "user",
+     "content": "That's perfect. Oh, and we settled the name: we're going with Ghost Light, my co-organizer pitched it. What should go on a sign-up sheet for actors who want to read?",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "A good sign-up sheet saves you a lot of back-and-forth when casting each month. Here's what I'd include:\n\n**Basic contact info**\n- Name and preferred name or pronouns\n- Email and phone, plus how they prefer to be contacted\n- Rough age range they can play (optional, and phrase it as \"playable range\")\n\n**Availability**\n- Which months they can do (a simple checklist of the upcoming dates)\n- Whether they can make the single rehearsal, usually the weekend before\n- Any recurring conflicts\n\n**Experience and comfort**\n- Comfort level with cold reading: confident / okay with prep / prefer lots of prep\n- Whether they're happy to read stage directions as narrator\n- Accents or dialects they're comfortable with, if relevant\n- Any content they'd prefer not to read (violence, strong language, intimacy), so you can cast respectfully\n\n**Extras**\n- Interest in other roles: moderating talkbacks, running the front of house, helping with publicity\n- Whether they write plays themselves and might want to submit one\n- A checkbox for joining the mailing list\n\n**Logistics to state on the sheet itself**\n- That readings are volunteer and unpaid (or what the stipend is, if any)\n- That scripts go out about a week before the reading\n- Who to contact with questions\n\nKeep it to one page, or a short online form, so people actually fill it out."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "source": "emozilla/pg19",
+ "revision": "c021754c8e01c5b1cc83a1f549c1f97fbbb756b8",
+ "max_chars": 1250000,
+ "rule": "the first books of at least 1,100,000 characters, streaming the splits test, validation, train in order; text cut to max_chars",
+ "streams": {
+  "pg19_xlong": [
+   {
+    "title": "Carmen Ariza by Charles Francis Stocking",
+    "split": "test"
+   },
+   {
+    "title": "The Ragged Trousered Philanthropists by Robert Tressell",
+    "split": "test"
+   },
+   {
+    "title": "A System of Practical Medicine By American Authors Vol. II by Various",
+    "split": "test"
+   },
+   {
+    "title": "A History of Architecture in all Countries Volume 1 3rd ed.",
+    "split": "test"
+   },
+   {
+    "title": "Canterbury Tales and Other Poems by Geoffrey Chaucer",
+    "split": "validation"
+   },
+   {
+    "title": "The Bible Both Testaments King James Version",
+    "split": "train"
+   },
+   {
+    "title": "The Complete Works of William Shakespeare",
+    "split": "train"
+   },
+   {
+    "title": "The Works of Charles and Mary Lamb Vol. 3 Books for Children",
+    "split": "train"
+   },
+   {
+    "title": "The Book of Household Management by Mrs. Isabella Beeton",
+    "split": "train"
+   },
+   {
+    "title": "Bleak House by Charles Dickens",
+    "split": "train"
+   },
+   {
+    "title": "The Works of Charles and Mary Lamb Vol. 2: Elia by Charles Lamb",
+    "split": "train"
+   },
+   {
+    "title": "The Works of Samuel Johnson Volume 10 by Samuel Johnson",
+    "split": "train"
+   }
+  ],
+  "pg19_xlong30": [
+   {
+    "title": "Carmen Ariza by Charles Francis Stocking",
+    "split": "test"
+   },
+   {
+    "title": "The Ragged Trousered Philanthropists by Robert Tressell",
+    "split": "test"
+   },
+   {
+    "title": "A System of Practical Medicine By American Authors Vol. II by Various",
+    "split": "test"
+   },
+   {
+    "title": "A History of Architecture in all Countries Volume 1 3rd ed.",
+    "split": "test"
+   },
+   {
+    "title": "Canterbury Tales and Other Poems by Geoffrey Chaucer",
+    "split": "validation"
+   },
+   {
+    "title": "The Bible Both Testaments King James Version",
+    "split": "train"
+   },
+   {
+    "title": "The Complete Works of William Shakespeare",
+    "split": "train"
+   },
+   {
+    "title": "The Works of Charles and Mary Lamb Vol. 3 Books for Children",
+    "split": "train"
+   },
+   {
+    "title": "The Book of Household Management by Mrs. Isabella Beeton",
+    "split": "train"
+   },
+   {
+    "title": "Bleak House by Charles Dickens",
+    "split": "train"
+   },
+   {
+    "title": "The Works of Charles and Mary Lamb Vol. 2: Elia by Charles Lamb",
+    "split": "train"
+   },
+   {
+    "title": "The Works of Samuel Johnson Volume 10 by Samuel Johnson",
+    "split": "train"
+   },
+   {
+    "title": "The Works of Samuel Johnson Volume 11 by Samuel Johnson",
+    "split": "train"
+   },
+   {
+    "title": "Life Of Johnson Volume 4 of 6 by Boswell",
+    "split": "train"
+   },
+   {
+    "title": "Missionary Travels and Researches in South Africa by David Livingstone",
+    "split": "train"
+   },
+   {
+    "title": "Boswell's Life Of Johnson Volume 5 by James Boswell",
+    "split": "train"
+   },
+   {
+    "title": "The Life of Marie Antoinette Queen of France by Charles Duke Yonge",
+    "split": "train"
+   },
+   {
+    "title": "The History of England Volume 1 by David Hume",
+    "split": "train"
+   },
+   {
+    "title": "A General History and Collection of Voyages and Travels Vol. 1",
+    "split": "train"
+   },
+   {
+    "title": "English Literature by William J. Long",
+    "split": "train"
+   },
+   {
+    "title": "Letters and Journals of James Eighth Earl of Elgin",
+    "split": "train"
+   },
+   {
+    "title": "Concise Dictionary of Middle English by A. L. Mayhew",
+    "split": "train"
+   },
+   {
+    "title": "The History of the Rise Progress and Accomplishment",
+    "split": "train"
+   },
+   {
+    "title": "The History of England from the First Invasion by the Romans",
+    "split": "train"
+   },
+   {
+    "title": "The History Of Rome Vol. 3 by Theodor Mommsen",
+    "split": "train"
+   },
+   {
+    "title": "The History Of Rome Vol. 4 by Theodor Mommsen",
+    "split": "train"
+   },
+   {
+    "title": "The History Of Rome Vol. 5 by Theodor Mommsen",
+    "split": "train"
+   },
+   {
+    "title": "Enquire Within Upon Everything by Anonymous",
+    "split": "train"
+   },
+   {
+    "title": "The Former Philippines thru Foreign Eyes by Toms de Comyn",
+    "split": "train"
+   },
+   {
+    "title": "The Anatomy of Melancholy by Democritus Junior",
+    "split": "train"
+   }
+  ],
+  "pg19_heldout16": [
+   {
+    "title": "Old Mortality Complete by Sir Walter Scott",
+    "split": "test"
+   },
+   {
+    "title": "The Golden Bough Third Edition Vol. 7 of 12 by James George Frazer",
+    "split": "validation"
+   },
+   {
+    "title": "The Fair Maid of Perth by Sir Walter Scott",
+    "split": "test"
+   },
+   {
+    "title": "The Crisis Complete by Winston Churchill",
+    "split": "test"
+   },
+   {
+    "title": "Coningsby by Benjamin Disraeli",
+    "split": "test"
+   },
+   {
+    "title": "The Stones of Venice Volume I (of 3) by John Ruskin",
+    "split": "test"
+   },
+   {
+    "title": "The Autobiography of Parley Parker Pratt by Parley Parker Pratt",
+    "split": "validation"
+   },
+   {
+    "title": "Amiel's Journal by Henri Frederic Amiel",
+    "split": "validation"
+   },
+   {
+    "title": "The Diary of John Evelyn Volume II (of 2) by John Evelyn",
+    "split": "test"
+   },
+   {
+    "title": "The Life Of Thomas Paine Vol. II. (of II) by Moncure Daniel Conway",
+    "split": "test"
+   },
+   {
+    "title": "Nature's Serial Story by E. P. Roe",
+    "split": "test"
+   },
+   {
+    "title": "The Civil War Through the Camera by Henry William Elson",
+    "split": "test"
+   },
+   {
+    "title": "The Life of Napoleon Bonaparte Vol. I by William Milligan Sloane",
+    "split": "validation"
+   },
+   {
+    "title": "Jennie Gerhardt by Theodore Dreiser",
+    "split": "test"
+   },
+   {
+    "title": "The Truth About Woman by C. Gasquoine Hartley",
+    "split": "validation"
+   },
+   {
+    "title": "The Lawton Girl by Harold Frederic",
+    "split": "test"
+   }
+  ],
+  "pg19_test89": [
+   {
+    "title": "Reminiscences of Pioneer Days in St. Paul by Frank Moore",
+    "split": "test"
+   },
+   {
+    "title": "Dragon's blood by Henry Milner Rideout",
+    "split": "test"
+   },
+   {
+    "title": "Travels in Morocco Volume 2 by James Richardson",
+    "split": "test"
+   },
+   {
+    "title": "Impressions of Theophrastus Such by George Eliot",
+    "split": "test"
+   },
+   {
+    "title": "Odd Craft Part 4: Bill's Lapse by W.W. Jacobs",
+    "split": "test"
+   },
+   {
+    "title": "The S. W. F. Club by Caroline E. Jacobs",
+    "split": "test"
+   },
+   {
+    "title": "Frank Merriwell Down South by Burt L. Standish",
+    "split": "test"
+   },
+   {
+    "title": "Critical Miscellanies (Vol. 2 of 3) by John Morley",
+    "split": "test"
+   },
+   {
+    "title": "From Sand Hill to Pine by Bret Harte",
+    "split": "test"
+   },
+   {
+    "title": "Child's Health Primer For Primary Classes by Jane Andrews",
+    "split": "test"
+   },
+   {
+    "title": "On the Portraits of English Authors on Gardening by Samuel Felton",
+    "split": "test"
+   },
+   {
+    "title": "Discourse of a Method for the Well Guiding of Reason by Rene Descartes",
+    "split": "test"
+   },
+   {
+    "title": "Laurence Sterne in Germany by Harvey Waterman Thayer",
+    "split": "test"
+   },
+   {
+    "title": "The Forester's Daughter by Hamlin Garland",
+    "split": "test"
+   },
+   {
+    "title": "The Life of Gordon Volume II by Demetrius Charles Boulger",
+    "split": "test"
+   },
+   {
+    "title": "Minnie's Pet Monkey by Madeline Leslie",
+    "split": "test"
+   },
+   {
+    "title": "In Her Own Right by John Reed Scott",
+    "split": "test"
+   },
+   {
+    "title": "Turn About Eleanor by Ethel M. Kelley",
+    "split": "test"
+   },
+   {
+    "title": "Red White Blue Socks Part Second by Sarah L. Barrow",
+    "split": "test"
+   },
+   {
+    "title": "The 'Patriotes' of '37 by Alfred D. Decelles",
+    "split": "test"
+   },
+   {
+    "title": "Carmen Ariza by Charles Francis Stocking",
+    "split": "test"
+   },
+   {
+    "title": "Vestiges of the Mayas by Augustus Le Plongeon",
+    "split": "test"
+   },
+   {
+    "title": "The Church: Her Books and Her Sacraments by E. E. Holmes",
+    "split": "test"
+   },
+   {
+    "title": "The Real Latin Quarter by F. Berkeley Smith",
+    "split": "test"
+   },
+   {
+    "title": "Try Again by Oliver Optic",
+    "split": "test"
+   },
+   {
+    "title": "The Story of Pocahantas by Charles Dudley Warner",
+    "split": "test"
+   },
+   {
+    "title": "Last Days of the Rebellion by Alanson M. Randol",
+    "split": "test"
+   },
+   {
+    "title": "The Patrol of the Sun Dance Trail by Ralph Connor",
+    "split": "test"
+   },
+   {
+    "title": "Caxton's Book: A Collection of Essays Poems Tales and",
+    "split": "test"
+   },
+   {
+    "title": "The Wandering Jew Book 2 by Eugene Sue",
+    "split": "test"
+   },
+   {
+    "title": "Reminiscences of the Great Mutiny 1857-59 by William Forbes-Mitchell",
+    "split": "test"
+   },
+   {
+    "title": "Village Life in America 1852-1872 by Caroline Cowles Richards",
+    "split": "test"
+   },
+   {
+    "title": "In Camp With A Tin Soldier by John Kendrick Bangs",
+    "split": "test"
+   },
+   {
+    "title": "Who? by Elizabeth Kent",
+    "split": "test"
+   },
+   {
+    "title": "Arne; A Sketch of Norwegian Country Life by Bj?tjerne Bj?on",
+    "split": "test"
+   },
+   {
+    "title": "The Ragged Trousered Philanthropists by Robert Tressell",
+    "split": "test"
+   },
+   {
+    "title": "The Inflexible Captive by Hannah More",
+    "split": "test"
+   },
+   {
+    "title": "Fire Cloud by Samuel Fletcher",
+    "split": "test"
+   },
+   {
+    "title": "Medical Life in the Navy by Gordon Stables",
+    "split": "test"
+   },
+   {
+    "title": "Notes and Queries Number 85 June 14 1851 by Various",
+    "split": "test"
+   },
+   {
+    "title": "The Fascinating Boston by Alfonso Josephs Sheafe",
+    "split": "test"
+   },
+   {
+    "title": "The Wonders Of Instinct by J. H. Fabre",
+    "split": "test"
+   },
+   {
+    "title": "Ingersollia by Robert G. Ingersoll",
+    "split": "test"
+   },
+   {
+    "title": "Memoirs of Marie Antoinette Queen Of France Vol. 7",
+    "split": "test"
+   },
+   {
+    "title": "Quacks and Grafters by Unknown",
+    "split": "test"
+   },
+   {
+    "title": "Prairie Farmer Vol. 56: No. 12 March 22 1884 by Various",
+    "split": "test"
+   },
+   {
+    "title": "The Leavenworth Case by Anna Katharine Green",
+    "split": "test"
+   },
+   {
+    "title": "Memoir of Hendrick Zwaardecroon commandeur of Jaffnapatam",
+    "split": "test"
+   },
+   {
+    "title": "Dandy Dick by Arthur Pinero",
+    "split": "test"
+   },
+   {
+    "title": "The Diary of Samuel Pepys June July & August 1661",
+    "split": "test"
+   },
+   {
+    "title": "Toto's Merry Winter by Laura E. Richards",
+    "split": "test"
+   },
+   {
+    "title": "Oom Paul's People by Howard C. Hillegas",
+    "split": "test"
+   },
+   {
+    "title": "None so Deaf as Those Who Won't Hear by Herbert Pelham Curtis",
+    "split": "test"
+   },
+   {
+    "title": "Punch or the London Charivari Vol.107 September 1 1894 by Various",
+    "split": "test"
+   },
+   {
+    "title": "How to Solve Conundrums by Anonymous",
+    "split": "test"
+   },
+   {
+    "title": "An Unsentimental Journey through Cornwall by Dinah Maria Craik",
+    "split": "test"
+   },
+   {
+    "title": "A System of Practical Medicine By American Authors Vol. II by Various",
+    "split": "test"
+   },
+   {
+    "title": "Secret Inheritance Volume 2 of 3 by Benjamin Leopold Farjeon",
+    "split": "test"
+   },
+   {
+    "title": "Scott's Lady of the Lake by Walter Scott",
+    "split": "test"
+   },
+   {
+    "title": "A Treatise on Painting by Leonardo Da Vinci",
+    "split": "test"
+   },
+   {
+    "title": "The Growth of the English Constitution by Edward A. Freeman",
+    "split": "test"
+   },
+   {
+    "title": "Pen Pictures by B. F. Craig",
+    "split": "test"
+   },
+   {
+    "title": "Birds and all Nature Vol. IV No. 3 September 1898 by Various",
+    "split": "test"
+   },
+   {
+    "title": "The Amores or Amours by Ovid",
+    "split": "test"
+   },
+   {
+    "title": "Notes on Railroad Accidents by Charles Francis Adams",
+    "split": "test"
+   },
+   {
+    "title": "The Shire Horse in Peace and War by J. Albert Frost",
+    "split": "test"
+   },
+   {
+    "title": "General Nelson's Scout by Byron A. Dunn",
+    "split": "test"
+   },
+   {
+    "title": "The Sorrows of Belgium by Leonid Andreyev",
+    "split": "test"
+   },
+   {
+    "title": "The Flying Machine Boys in the Wilds by Frank Walton",
+    "split": "test"
+   },
+   {
+    "title": "Dr. Elsie Inglis by Lady Frances Balfour",
+    "split": "test"
+   },
+   {
+    "title": "Dan The Newsboy by Horatio Alger Jr.",
+    "split": "test"
+   },
+   {
+    "title": "Musical Instruments by Carl Engel",
+    "split": "test"
+   },
+   {
+    "title": "The Irish Penny Journal Vol. 1 No. 28 January 9 1841 by Various",
+    "split": "test"
+   },
+   {
+    "title": "A History of Architecture in all Countries Volume 1 3rd ed.",
+    "split": "test"
+   },
+   {
+    "title": "Ruby by Molly E. Jamieson",
+    "split": "test"
+   },
+   {
+    "title": "Life in the Grey Nunnery at Montreal by Sarah J Richardson",
+    "split": "test"
+   },
+   {
+    "title": "The Rover Boys in the Jungle by Arthur M. Winfield",
+    "split": "test"
+   },
+   {
+    "title": "The Details of the Rocket System by William Congreve",
+    "split": "test"
+   },
+   {
+    "title": "The Good Hope by Herman Heijermans Jr.",
+    "split": "test"
+   },
+   {
+    "title": "An Astronomer's Wife by Angelo Hall",
+    "split": "test"
+   },
+   {
+    "title": "Another Brownie Book by Palmer Cox",
+    "split": "test"
+   },
+   {
+    "title": "Gallegher and Other Stories by Richard Harding Davis",
+    "split": "test"
+   },
+   {
+    "title": "Oh Money! Money! by Eleanor Hodgman Porter",
+    "split": "test"
+   },
+   {
+    "title": "India's Love Lyrics by Laurence Hope",
+    "split": "test"
+   },
+   {
+    "title": "Scientific American Supplement No. 360 November 25 1882 by Various",
+    "split": "test"
+   },
+   {
+    "title": "Baby Mine by Margaret Mayo",
+    "split": "test"
+   },
+   {
+    "title": "The Vision of Hell Part 10 by Dante Alighieri",
+    "split": "test"
+   },
+   {
+    "title": "A Doctor of the Old School Part 1 by Ian Maclaren",
+    "split": "test"
+   },
+   {
+    "title": "K by Mary Roberts Rinehart",
+    "split": "test"
+   }
+  ]
+ },
+ "heldout_rule": "pg19_heldout16: the 16 longest validation and test books (Qwen3 tokens of the first max_chars characters) outside every other stream, longest first, each over 150k tokens in the Qwen3, Llama-3 and OLMo-2 tokenizers; used for the analysis experiments and to choose the recent field and the first low-frequency plane, never for the perplexity reported in the main results",
+ "uncut": [
+  "pg19_test89"
+ ],
+ "test89_rule": "pg19_test89: every PG-19 test book outside pg19_heldout16 (89 of 100), in the order of the test split, uncut; concatenated (Gutenberg header skipped) and cut into disjoint 1M-token streams (perplexity.TEST89)"
+}

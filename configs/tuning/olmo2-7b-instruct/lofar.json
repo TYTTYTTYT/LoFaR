@@ -1,0 +1,46 @@
+{
+  "model": "olmo2-7b-instruct",
+  "method": "lofar",
+  "rounds": [
+    {"name": "geometry, round 1", "stage": "geometry", "set": "small", "candidates": {
+      "lc768f32fs0lognpx1": {"L_c": 768, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc512f32fs0lognpx1": {"L_c": 512, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc1024f32fs0lognpx1": {"L_c": 1024, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc768f33fs0lognpx1": {"L_c": 768, "cf": 33, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "geometry, round 2", "stage": "geometry", "set": "small", "candidates": {
+      "lc768f32fs0lognpx2pd-2": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": -2.0},
+      "lc512f32fs0lognpx2pd-2": {"L_c": 512, "cf": 32, "logn_c": 2.0, "pivot_delta": -2.0},
+      "lc1024f32fs0lognpx2pd-2": {"L_c": 1024, "cf": 32, "logn_c": 2.0, "pivot_delta": -2.0},
+      "lc768f33fs0lognpx2pd-2": {"L_c": 768, "cf": 33, "logn_c": 2.0, "pivot_delta": -2.0}
+    }},
+    {"name": "calibration, round 1", "stage": "calibration", "set": "small", "candidates": {
+      "lc768f32fs0lognpx1": {"L_c": 768, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc768f32fs0lognpx3": {"L_c": 768, "cf": 32, "logn_c": 3.0, "pivot_delta": 0.0},
+      "lc768f32fs0lognpx2": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": 0.0},
+      "lc768f32fs0lognpx3pd-0.5": {"L_c": 768, "cf": 32, "logn_c": 3.0, "pivot_delta": -0.5},
+      "lc768f32fs0lognpx5": {"L_c": 768, "cf": 32, "logn_c": 5.0, "pivot_delta": 0.0},
+      "lc768f32fs0lognpx3pd-1": {"L_c": 768, "cf": 32, "logn_c": 3.0, "pivot_delta": -1.0},
+      "lc768f32fs0lognpx2pd-0.75": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": -0.75},
+      "lc768f32fs0lognpx2pd-1.5": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": -1.5},
+      "lc768f32fs0lognpx3pd-1.5": {"L_c": 768, "cf": 32, "logn_c": 3.0, "pivot_delta": -1.5},
+      "lc768f32fs0lognpx3pd-2": {"L_c": 768, "cf": 32, "logn_c": 3.0, "pivot_delta": -2.0},
+      "lc768f32fs0lognpx2pd-2.25": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": -2.25},
+      "lc768f32fs0lognpx2pd-3": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": -3.0},
+      "lc768f32fs0lognpx1pd-3": {"L_c": 768, "cf": 32, "logn_c": 1.0, "pivot_delta": -3.0},
+      "lc768f32fs0lognpx1.5pd-3": {"L_c": 768, "cf": 32, "logn_c": 1.5, "pivot_delta": -3.0},
+      "lc768f32fs0lognpx2.5pd-1.8": {"L_c": 768, "cf": 32, "logn_c": 2.5, "pivot_delta": -1.8},
+      "lc768f32fs0lognpx1pd-4.5": {"L_c": 768, "cf": 32, "logn_c": 1.0, "pivot_delta": -4.5},
+      "lc768f32fs0lognpx2pd-2": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": -2.0},
+      "lc768f32fs0lognpx2pd-2.5": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": -2.5}
+    }},
+    {"name": "calibration, round 2", "stage": "calibration", "set": "small", "candidates": {
+      "lc768f32fs0lognpx0.5": {"L_c": 768, "cf": 32, "logn_c": 0.5, "pivot_delta": 0.0},
+      "lc768f32fs0lognpx5pd-0.6": {"L_c": 768, "cf": 32, "logn_c": 5.0, "pivot_delta": -0.6}
+    }},
+    {"name": "calibration, whole set", "stage": "calibration", "set": "whole", "candidates": {
+      "lc768f32fs0lognpx2pd-2.25": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": -2.25},
+      "lc768f32fs0lognpx2pd-2": {"L_c": 768, "cf": 32, "logn_c": 2.0, "pivot_delta": -2.0}
+    }}
+  ]
+}

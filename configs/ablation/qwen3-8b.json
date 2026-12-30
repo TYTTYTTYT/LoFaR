@@ -1,0 +1,27 @@
+{
+ "model": "qwen3-8b",
+ "validation": {
+  "lofar":        {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 2.0, "pivot_delta": 0.0}, "tag": "lc4096f36fs0lognpx2"},
+  "far_full":     {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 2.0, "pivot_delta": 0.0, "far_full": true}, "tag": "lc4096f36fflognpx2"},
+  "far_pin_all":  {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 2.0, "pivot_delta": 0.0, "far_pin_all": true}, "tag": "lc4096f36fplognpx2"},
+  "none":         {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 0.0, "pivot_delta": 0.0}, "tag": "lc4096f36fs0lognpx0"},
+  "sink_c1":      {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0}, "tag": "lc4096f36fs0lognpx1"},
+  "sink_c2":      {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 2.0, "pivot_delta": 0.0}, "tag": "lc4096f36fs0lognpx2"},
+  "sink_c3":      {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 3.0, "pivot_delta": 0.0}, "tag": "lc4096f36fs0lognpx3"},
+  "zero_far_c1":  {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0, "pivot_ref": "zero"}, "tag": "lc4096f36fs0lognpx1pz"},
+  "zero_far_c2":  {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 2.0, "pivot_delta": 0.0, "pivot_ref": "zero"}, "tag": "lc4096f36fs0lognpx2pz"},
+  "zero_far_c3":  {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 3.0, "pivot_delta": 0.0, "pivot_ref": "zero"}, "tag": "lc4096f36fs0lognpx3pz"},
+  "zero_row_c1":  {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0, "pivot_ref": "zero", "logn_scope": "all"}, "tag": "lc4096f36fs0lognpx1pzla"},
+  "zero_row_c2":  {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 2.0, "pivot_delta": 0.0, "pivot_ref": "zero", "logn_scope": "all"}, "tag": "lc4096f36fs0lognpx2pzla"},
+  "zero_row_c3":  {"method": "lofar", "options": {"L_c": 4096, "cf": 36, "logn_c": 3.0, "pivot_delta": 0.0, "pivot_ref": "zero", "logn_scope": "all"}, "tag": "lc4096f36fs0lognpx3pzla"},
+  "rerope":       {"method": "rerope", "options": {"sw": 8192, "rerope_logn": 8192}, "tag": "rerope8192ln8192"},
+  "rerope_fdrop": {"method": "rerope", "options": {"sw": 8192, "rerope_logn": 8192, "rerope_fdrop": 36}, "tag": "rerope8192ln8192fd36"}
+ },
+ "slowpos": {
+  "reference": {"method": "lofar", "options": {"L_c": 8192, "cf": 38, "logn_c": 3.0, "pivot_delta": 0.0}, "tag": "lc8192f38fs0lognpx3"},
+  "random":    {"method": "lofar", "options": {"L_c": 8192, "cf": 38, "logn_c": 3.0, "pivot_delta": 0.0, "far_rand": 11472}, "tag": "lc8192f38fs0lognpx3fr11472"},
+  "half":      {"method": "lofar", "options": {"L_c": 8192, "cf": 38, "logn_c": 3.0, "pivot_delta": 0.0, "far_lag": 4096}, "tag": "lc8192f38fs0lognpx3fl4096"},
+  "query":     {"method": "lofar", "options": {"L_c": 8192, "cf": 38, "logn_c": 3.0, "pivot_delta": 0.0, "far_lag": 0}, "tag": "lc8192f38fs0lognpx3fl0"},
+  "ahead":     {"method": "lofar", "options": {"L_c": 8192, "cf": 38, "logn_c": 3.0, "pivot_delta": 0.0, "far_lag": -8192}, "tag": "lc8192f38fs0lognpx3fl-8192"}
+ }
+}

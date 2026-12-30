@@ -1,0 +1,39 @@
+{
+ "question_id": "syn0115",
+ "question_type": "single-session-assistant",
+ "question": "I want to follow up on the chat we had about wines for my Thai takeout dinner with my in-laws. You listed a few bottles, and for one of them you said I could usually find a good one for under $15. Which wine was that?",
+ "answer": "Grüner Veltliner",
+ "rationale": "In turn 3 the assistant listed four wines for the Thai takeout; only the Grüner Veltliner was described as usually available for under $15.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/20 (Sat) 15:06",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I've got about half a bottle of Sauvignon Blanc left over from last night, recorked and in the fridge. How long will it actually stay good?"
+    },
+    {
+     "role": "assistant",
+     "content": "An opened white like Sauvignon Blanc keeps well for **3 to 5 days** in the fridge if it's sealed. After that it starts to taste flat and a little sour as it oxidizes.\n\n**How to get the most out of it:**\n- **Keep it cold and upright.** Cold slows oxidation, and upright means less wine is touching air.\n- **Use a proper stopper.** A cheap vacuum pump stopper or a silicone wine cap seals better than the original cork pushed halfway back in.\n- **Shrink the air space.** If you have a clean small bottle or jar, pour the leftover wine into it so there's almost no air at the top. This helps more than anything else.\n- **Check it before serving.** If it smells like bruised apple or vinegar, or the bright citrus notes are gone, it's past its best for drinking. It's still fine for cooking, like deglazing a pan or making a risotto or a white wine sauce.\n\nSauvignon Blanc's fresh, zesty character fades faster than richer whites, so plan to finish it within about three days if you can."
+    },
+    {
+     "role": "user",
+     "content": "Good to know. My in-laws are coming over tomorrow and we're ordering Thai: green curry, pad see ew, and larb. What wine would actually go with that?"
+    },
+    {
+     "role": "assistant",
+     "content": "Thai food is great with wine as long as you avoid big oaky or tannic bottles, which clash with chili heat and make spice burn more. Look for some acidity, a bit of fruit, and ideally a touch of sweetness. Here are four options that work:\n\n1. **Off-dry German Riesling (Kabinett)** – The classic pick for spicy food. A little residual sugar calms the heat of the green curry, and the bright acidity cuts through coconut milk. Expect about $18 to $25 for a good one.\n2. **Gewürztraminer** – Very aromatic, with lychee, rose and ginger notes that echo the lemongrass and herbs in larb. It has a fuller body, so it holds up to rich dishes. Usually $20 to $28.\n3. **Grüner Veltliner** – Austrian white with crisp acidity and a herbal, slightly savory edge that suits the fresh herbs and lime in larb and won't fight the soy-based pad see ew. You can usually find a good one for under $15, often in a one-liter bottle.\n4. **Chilled Gamay (Beaujolais-Villages)** – If anyone prefers red, this is the safe choice: light, low in tannin, juicy, and great with a slight chill. Typically $16 to $22.\n\nIf you only buy one bottle, go with whatever suits your in-laws' taste: sweeter for the Riesling, drier for the others.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "How cold should I serve them, and how many bottles do I need for four people?"
+    },
+    {
+     "role": "assistant",
+     "content": "**Serving temperatures:**\n- **Riesling and Gewürztraminer:** Well chilled, about 45-50°F (7-10°C). Two to three hours in the fridge gets you there.\n- **Grüner Veltliner:** About the same, 45-50°F. Too cold and its peppery, herbal side disappears.\n- **Gamay/Beaujolais:** Lightly chilled, about 55°F (13°C). Take it out of the fridge 20 minutes before dinner, or give a room-temperature bottle 30 minutes in the fridge.\n\n**How much to buy:**\n- A standard bottle pours about **5 glasses**. For four adults having two glasses each over dinner, you need roughly **2 bottles**.\n- With spicy food people tend to drink a bit more, so a third bottle is a good backup. Unopened wine keeps, so nothing goes to waste.\n- A sensible setup: one white and one Gamay, plus an extra bottle of whichever white you think your in-laws will like best.\n\n**Small tips:**\n- Put the whites in an ice bucket with water and ice on the table so they stay cold through the meal.\n- Have a pitcher of water out. Chili heat makes people thirsty, and you don't want wine doing all the work.\n- If someone finds the curry too hot, the off-dry wine or a sip of water with rice helps more than more of a dry wine."
+    }
+   ]
+  }
+ ]
+}

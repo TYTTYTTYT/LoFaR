@@ -1,0 +1,55 @@
+{
+ "question_id": "syn0110",
+ "question_type": "single-session-assistant",
+ "question": "I wanted to follow up on our chat about my evening guitar practice routine. One of the warm-ups you suggested was meant to make my moves between chord shapes faster. What did that one involve?",
+ "answer": "Hover-and-land: lift your fingers just off the strings in Em, then land the C shape on the next click",
+ "rationale": "In the 2023/05/26 session the assistant's fourth reply lists four warm-ups; the one for getting quicker between chord shapes is hover-and-land: hold the fingers just above the strings in an Em shape for one click at 50 bpm, then land the C shape and strum once.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/26 (Fri) 19:29",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm 41 and teaching myself acoustic guitar. I only get about 20 minutes after the kids are in bed. How should I structure that time?"
+    },
+    {
+     "role": "assistant",
+     "content": "Twenty focused minutes a day is plenty to make real progress, as long as the time has a shape to it. Here's a simple structure that works well for adult beginners:\n\n**A 20-minute evening session**\n\n1. **Warm-up (5 min)** – loosen the hands and wake up the fretting fingers before you ask them to do anything hard.\n2. **Technique focus (5 min)** – one specific skill per week: a new chord, a strumming pattern, a barre shape.\n3. **Song work (8 min)** – apply that skill to a real song you like. This is the part that keeps you motivated.\n4. **Free play (2 min)** – noodle, play something you already know, end on a good note.\n\n**A few principles**\n\n- **Same time, same place.** Leave the guitar on a stand, not in its case. Removing friction matters more than willpower.\n- **One goal per session.** \"Play the chorus without stopping\" beats \"get better at guitar.\"\n- **Slow is fast.** Play at a speed where you make almost no mistakes, then nudge the tempo up.\n- **Keep a tiny log.** One line per night: what you worked on, what tempo. After a month you'll see progress you'd otherwise miss.\n\nIf you tell me which songs you're working toward, I can help you pick the weekly technique focus to match them."
+    },
+    {
+     "role": "user",
+     "content": "Thanks, that's helpful. My fingertips are really sore after even ten minutes though, and the G chord leaves dents. Is that normal or am I pressing too hard?"
+    },
+    {
+     "role": "assistant",
+     "content": "Totally normal for the first few weeks, and a little of both is likely going on. Your fingertips need to build calluses, which usually takes 2–4 weeks of near-daily playing. Meanwhile, most beginners squeeze far harder than they need to.\n\n**Check your pressure**\n\n- Fret a note, then slowly release pressure until it buzzes. Add back just enough to make it ring clean. That's all the force you need – usually much less than you think.\n- Press with the very tip, just behind the fret wire, not in the middle of the gap between frets.\n- Keep your thumb relaxed behind the neck rather than clamping.\n\n**Protect your fingers while calluses form**\n\n- Short, frequent sessions are better than long ones. Two 10-minute blocks beat one painful 20.\n- Stop if you feel sharp pain or see blistering; soreness is fine, damage isn't.\n- Don't soak your hands right before playing; soft skin tears more easily.\n\n**Check the guitar**\n\nHigh action (strings far from the fretboard) makes everything harder. If the strings at the 12th fret sit more than about 3 mm above the fret, a basic setup at a guitar shop (often $50–80) can make a dramatic difference. Lighter-gauge strings (e.g. 11s instead of 12s) also help."
+    },
+    {
+     "role": "user",
+     "content": "Okay, I'll check the action. What strumming pattern should I learn first? Everything I try sounds clunky and my hand keeps stopping."
+    },
+    {
+     "role": "assistant",
+     "content": "Clunky strumming almost always comes from the hand stopping and starting. The fix is to keep your strumming arm moving like a pendulum the whole time, down on the beat and up between beats, and simply choose when to make contact.\n\n**Start here: the \"folk\" pattern**\n\nCount: **1 & 2 & 3 & 4 &**\nStrum: **D – D U – U D U**\n\nThat's: down on 1, down on 2, up on the \"&\" of 2, miss on 3, up on the \"&\" of 3, down on 4, up on the \"&\" of 4. It fits a huge number of pop and folk songs.\n\n**How to learn it without it falling apart**\n\n1. **Pendulum first.** Mute the strings with your fretting hand and move your arm down-up continuously in eighth notes for a minute.\n2. **Add the misses.** Keep the arm moving but pass over the strings without touching them on beat 3.\n3. **Slow metronome.** Start around 60 bpm. Only speed up when you can do four bars without the arm stopping.\n4. **Then add a chord.** Hold a G or Em and strum the pattern; switch chords only once it feels automatic.\n\n**Common fixes**\n\n- Hold the pick loosely; let it flex.\n- Strum from the elbow and wrist, not the shoulder.\n- Upstrums only need to catch the top three or four strings."
+    },
+    {
+     "role": "user",
+     "content": "That helps a lot. Going back to the routine, what should I actually do in those first five minutes of warm-up? Right now I just play random chords."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a five-minute warm-up that covers everything a beginner needs. Do them in this order:\n\n**1. Chromatic \"spider\" walk (1.5 min)**\nPlace fingers 1-2-3-4 on frets 1-2-3-4 of the low E string, one note per finger, then move to the A string and repeat, all the way to the high E and back. Use a metronome at 60 bpm, one note per click. This builds finger independence and accuracy.\n\n**2. Hover-and-land (1.5 min)**\nFret an Em, then lift all your fingers a few millimetres off the strings and keep them hovering in the shape for one click at 50 bpm. On the next click, land the C shape and strum once. Go back and forth, keeping the fingers as close to the strings as you can. Less travel is what makes you quicker between chord shapes.\n\n**3. Muted strumming with a metronome (1 min)**\nMute the strings and play steady down-up eighth notes at 70 bpm. It locks in timing and keeps the strumming arm loose.\n\n**4. Stretch and release (1 min)**\nMake a gentle fist, open the hand wide, then spread the fingers on the 5th–8th frets of one string and hold a few seconds. Helps reach and eases tension.\n\nRotate the chord pair every week or two (G–C, D–G, Am–F later) so you keep stretching yourself.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "Great, I'll try that tonight. Is a metronome app on my phone good enough or should I buy a real one?"
+    },
+    {
+     "role": "assistant",
+     "content": "An app is completely fine, and for most people it's actually better, since your phone is always with you.\n\n**Good free or cheap options**\n\n- **Soundbrenner** – clean interface, easy tempo changes, good for setting up practice routines.\n- **Pro Metronome** – lots of subdivision options, visual flash mode.\n- **Google's built-in metronome** – search \"metronome\" in your browser; zero setup.\n- **Tuner apps with metronomes** (e.g. GuitarTuna) – handy two-in-one.\n\n**When a physical one makes sense**\n\n- If the phone tempts you into notifications and scrolling, a $15–25 clip-on or desk metronome removes the distraction.\n- Some people find a physical knob faster for small tempo nudges.\n\n**Tips for using it well**\n\n- Put the phone face down on Do Not Disturb.\n- Use headphones or a speaker if the guitar drowns out the click.\n- Always write down the tempo you reach in your practice log, so you know where to start next time.\n- Occasionally practise with the click only on beats 2 and 4; it trains your internal timing so you don't lean on the metronome forever."
+    }
+   ]
+  }
+ ]
+}

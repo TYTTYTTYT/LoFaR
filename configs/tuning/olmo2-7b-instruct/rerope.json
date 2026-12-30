@@ -1,0 +1,24 @@
+{
+  "model": "olmo2-7b-instruct",
+  "method": "rerope",
+  "rounds": [
+    {"name": "round 1", "stage": "search", "set": "small", "candidates": {
+      "rerope1024": {"sw": 1024, "rerope_logn": 0},
+      "rerope256": {"sw": 256, "rerope_logn": 0},
+      "rerope512": {"sw": 512, "rerope_logn": 0},
+      "rerope2048": {"sw": 2048, "rerope_logn": 0},
+      "rerope1024ln4096": {"sw": 1024, "rerope_logn": 4096}
+    }},
+    {"name": "round 2", "stage": "search", "set": "small", "candidates": {
+      "rerope512ln4096": {"sw": 512, "rerope_logn": 4096},
+      "rerope2048ln4096": {"sw": 2048, "rerope_logn": 4096},
+      "rerope1024ln2048": {"sw": 1024, "rerope_logn": 2048},
+      "rerope1024ln8192": {"sw": 1024, "rerope_logn": 8192}
+    }},
+    {"name": "round 3", "stage": "search", "set": "small", "candidates": {
+      "rerope256ln4096": {"sw": 256, "rerope_logn": 4096},
+      "rerope512ln2048": {"sw": 512, "rerope_logn": 2048},
+      "rerope512ln8192": {"sw": 512, "rerope_logn": 8192}
+    }}
+  ]
+}

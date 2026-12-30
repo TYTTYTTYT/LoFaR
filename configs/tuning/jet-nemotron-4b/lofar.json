@@ -1,0 +1,44 @@
+{
+  "model": "jet-nemotron-4b",
+  "method": "lofar",
+  "rounds": [
+    {"name": "geometry, round 1", "stage": "geometry", "set": "small", "candidates": {
+      "lc2048f32fs0lognpx1": {"L_c": 2048, "cf": 32, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc2048f34fs0lognpx1": {"L_c": 2048, "cf": 34, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f34fs0lognpx1": {"L_c": 4096, "cf": 34, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f36fs0lognpx1": {"L_c": 4096, "cf": 36, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc4096f38fs0lognpx1": {"L_c": 4096, "cf": 38, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f37fs0lognpx1": {"L_c": 8192, "cf": 37, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f40fs0lognpx1": {"L_c": 8192, "cf": 40, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "geometry, round 2", "stage": "geometry", "set": "small", "candidates": {
+      "lc8192f38fs0lognpx1": {"L_c": 8192, "cf": 38, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc16384f40fs0lognpx1": {"L_c": 16384, "cf": 40, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc16384f42fs0lognpx1": {"L_c": 16384, "cf": 42, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "geometry, whole set", "stage": "geometry", "set": "whole", "candidates": {
+      "lc8192f37fs0lognpx1": {"L_c": 8192, "cf": 37, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f38fs0lognpx1": {"L_c": 8192, "cf": 38, "logn_c": 1.0, "pivot_delta": 0.0}
+    }},
+    {"name": "calibration, round 1", "stage": "calibration", "set": "small", "candidates": {
+      "lc8192f37fs0lognpx1": {"L_c": 8192, "cf": 37, "logn_c": 1.0, "pivot_delta": 0.0},
+      "lc8192f37fs0lognpx1pd-2": {"L_c": 8192, "cf": 37, "logn_c": 1.0, "pivot_delta": -2.0},
+      "lc8192f37fs0lognpx1pd2": {"L_c": 8192, "cf": 37, "logn_c": 1.0, "pivot_delta": 2.0},
+      "lc8192f37fs0lognpx2pd-2": {"L_c": 8192, "cf": 37, "logn_c": 2.0, "pivot_delta": -2.0},
+      "lc8192f37fs0lognpx2": {"L_c": 8192, "cf": 37, "logn_c": 2.0, "pivot_delta": 0.0},
+      "lc8192f37fs0lognpx2pd2": {"L_c": 8192, "cf": 37, "logn_c": 2.0, "pivot_delta": 2.0},
+      "lc8192f37fs0lognpx3pd-2": {"L_c": 8192, "cf": 37, "logn_c": 3.0, "pivot_delta": -2.0},
+      "lc8192f37fs0lognpx3": {"L_c": 8192, "cf": 37, "logn_c": 3.0, "pivot_delta": 0.0},
+      "lc8192f37fs0lognpx3pd2": {"L_c": 8192, "cf": 37, "logn_c": 3.0, "pivot_delta": 2.0}
+    }},
+    {"name": "calibration, round 2", "stage": "calibration", "set": "small", "candidates": {
+      "lc8192f37fs0lognpx4": {"L_c": 8192, "cf": 37, "logn_c": 4.0, "pivot_delta": 0.0},
+      "lc8192f37fs0lognpx5": {"L_c": 8192, "cf": 37, "logn_c": 5.0, "pivot_delta": 0.0}
+    }},
+    {"name": "calibration, whole set", "stage": "calibration", "set": "whole", "candidates": {
+      "lc8192f37fs0lognpx3": {"L_c": 8192, "cf": 37, "logn_c": 3.0, "pivot_delta": 0.0},
+      "lc8192f37fs0lognpx4": {"L_c": 8192, "cf": 37, "logn_c": 4.0, "pivot_delta": 0.0},
+      "lc8192f37fs0lognpx5": {"L_c": 8192, "cf": 37, "logn_c": 5.0, "pivot_delta": 0.0}
+    }}
+  ]
+}

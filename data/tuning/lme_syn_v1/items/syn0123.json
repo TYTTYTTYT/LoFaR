@@ -1,0 +1,63 @@
+{
+ "question_id": "syn0123",
+ "question_type": "single-session-assistant",
+ "question": "I'm looking back at the rehearsal plan I pasted in when we were writing the cast email this afternoon. Which day of the week had I set aside for the stage-combat session?",
+ "answer": "Thursday",
+ "rationale": "In the user's first message of the May 30 session, the week's plan lists Thursday as the stage-combat session with the fight director for the Act 2 muffin scuffle.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/30 (Tue) 15:45",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm directing The Importance of Being Earnest for the Riverside Community Players and we open in two and a half weeks. Here's this week's rehearsal plan so you know where we are: Monday is cleanup of the Act 1 blocking, Tuesday is the Act 2 garden scene with Cecily and Gwendolen, Wednesday is the costume parade plus music for the interval, Thursday is the stage-combat session with our fight director for the muffin scuffle we added to Act 2, and Friday is our first full run with props. Can you write me a short, upbeat opening line for the cast email? Nothing cheesy please.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "Here are a few options, all short and warm without being cheesy:\n\n1. \"Two and a half weeks to go, and this show is getting properly funny. Thank you all for the work you're putting in.\"\n2. \"We're in the home stretch, and every rehearsal is sharper than the last. Here's what this week looks like.\"\n3. \"Quick note before a big week: you're making Wilde look easy, which is the hardest trick of all.\"\n4. \"This week is where it all comes together. Bring your energy and your lines.\"\n\nNumber 2 leads nicely into a schedule; number 3 is a nice confidence boost."
+    },
+    {
+     "role": "user",
+     "content": "Those are good, I'll use the second one. Next problem: our Lady Bracknell, Margaret, is a retired schoolteacher who is honestly brilliant in rehearsal, but she gets terrible nerves and keeps telling me she's going to freeze on the \"A handbag?\" line in front of an audience. She's asked me for advice. Can you give me a few practical tips I can pass on to her, short enough to fit in a text message?"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a text-sized version:\n\n\"Margaret, a few things that help with nerves: 1) Breathe out slowly before you enter, longer out than in. 2) Find one friendly face in the wings and lock eyes before you go on. 3) Think about what Lady Bracknell wants in the scene, not about the line. 4) If you blank, stay in character and pause; a Bracknell pause looks deliberate. You're wonderful in this part.\"\n\nShort, practical, and ends with reassurance."
+    },
+    {
+     "role": "user",
+     "content": "That's perfect, thank you. Now a props question. Our props volunteer found a gorgeous antique leather handbag at an estate sale, but it's tiny, and the whole joke in Act 3 depends on a baby having been left in it. One of the actors thinks the small bag is funnier, the stage manager thinks the audience will be confused. I don't want to hurt the volunteer's feelings either. What would you do?"
+    },
+    {
+     "role": "assistant",
+     "content": "I'd go with a bag big enough to plausibly hold a baby. The joke lands when the audience can picture it; if they're puzzling over the size, the laugh gets lost.\n\nA diplomatic solution: thank the volunteer and use their antique bag elsewhere, for example as Gwendolen's or Lady Bracknell's personal bag in Act 1. It gets seen, it's credited in the programme, and the Act 3 bag can be a larger, plainer one that reads clearly from the back row."
+    },
+    {
+     "role": "user",
+     "content": "Love that idea, Gwendolen will be thrilled. I also need a programme blurb, about 80 words. Our audience is mostly locals, lots of families and retirees who come every year, and I want it to sound fun, not stuffy or like a school English assignment. The run is June 15 to 18 at the Riverside Community Hall, 7:30 evening shows with a 2pm Sunday matinee."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's an 80-word blurb:\n\n\"Two young gentlemen, two invented identities, and one very formidable aunt. Oscar Wilde's sparkling comedy of manners follows Jack and Algernon as their tidy little lies spiral into engagements, cucumber sandwiches and a mystery involving a handbag. Expect razor-sharp wit, outrageous hats and the best put-downs in the English language. Join the Riverside Community Players, June 15-18 at the Riverside Community Hall, 7:30 pm, with a 2 pm Sunday matinee. Bring the whole family.\"\n\nWant a version that's shorter for posters?"
+    },
+    {
+     "role": "user",
+     "content": "This is great. Could you also write a short thank-you note to our set crew? They've been building in a freezing community hall every Saturday since March, two of them are teenagers doing it for their school volunteer hours, and they built a garden gate that actually opens and a tea trolley that rolls on and off without squeaking, which for us is a miracle. I'll read it out at the next rehearsal."
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a short note you can read aloud:\n\n\"To our set crew: since March you've given up your Saturdays to a very cold hall, and look what you've built. A garden gate that opens, a tea trolley that glides on without a single squeak, and a world our cast gets to play in. To our two youngest builders, you've worked harder than many adults would. Thank you, all of you. This show stands on your work, quite literally.\"\n\nShort enough to read in under a minute."
+    },
+    {
+     "role": "user",
+     "content": "Perfect, they'll love that. Last thing: after opening night we're having a small cast and crew party at my house, about 30 people. I'm going to be exhausted from the show, so I want the easiest possible plan. Can you give me a quick checklist I can do the weekend before, so on the night I just have to unlock the door and turn the lights on?"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a low-effort checklist:\n\n**Weekend before**\n- Order or plan easy food: a big grazing board, sandwiches or pizza to be delivered at 10:15 pm.\n- Buy drinks, cups, napkins and plates (disposable is fine).\n- Put bin bags in every room.\n- Ask two people to arrive first and help set out food.\n\n**Day of**\n- Chill drinks in the morning.\n- Clear surfaces.\n\n**On the night**\n- Lights on, music on, door unlocked. Done."
+    }
+   ]
+  }
+ ]
+}

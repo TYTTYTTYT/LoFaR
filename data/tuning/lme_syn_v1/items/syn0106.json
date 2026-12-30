@@ -1,0 +1,23 @@
+{
+ "question_id": "syn0106",
+ "question_type": "single-session-assistant",
+ "question": "I'm finally ordering a stove for my solo backpacking trips. Which one from your list last week did you call the best value for the money?",
+ "answer": "Olicamp Ion Micro",
+ "rationale": "In the 2023/05/26 session the assistant listed four stoves and described the Olicamp Ion Micro as the best value at around $40.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/26 (Fri) 12:40",
+   "turns": [
+    {
+     "role": "user",
+     "content": "What are some good lightweight stoves for solo backpacking?"
+    },
+    {
+     "role": "assistant",
+     "content": "Here are four solid options for solo trips:\n\n1. **MSR PocketRocket Deluxe**: about 83 g, push-button igniter, and a regulator that simmers well even when the canister gets cold.\n2. **Olicamp Ion Micro**: compact, three folding pot supports, and the best value of the bunch at around $40.\n3. **BRS-3000T**: only 25 g and very cheap, but tippy with larger pots.\n4. **Jetboil Flash**: integrated pot, fastest boil, heavier overall.\n\nFor boil-only meals, any of them works well.",
+     "has_answer": true
+    }
+   ]
+  }
+ ]
+}

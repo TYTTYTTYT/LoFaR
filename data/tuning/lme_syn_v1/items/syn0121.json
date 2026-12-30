@@ -1,0 +1,71 @@
+{
+ "question_id": "syn0121",
+ "question_type": "single-session-assistant",
+ "question": "I'm putting together the plan for the 5K we're hosting to benefit the animal shelter, and I wanted to revisit something from our earlier conversation. When I asked for event name ideas, you warned that one of them might trip up whoever announces the race if they had to say it quickly. Which name was that?",
+ "answer": "The Shelter Shuffle",
+ "rationale": "In the 2023/05/30 session the user asks for names for the shelter 5K; the assistant's list of names notes that \"The Shelter Shuffle\" is a bit of a tongue-twister for an announcer to say fast.",
+ "evidence_sessions": [
+  {
+   "date": "2023/05/30 (Tue) 15:59",
+   "turns": [
+    {
+     "role": "user",
+     "content": "I'm organizing a 5K fun run in September to raise money for our local animal shelter. Where do I start?"
+    },
+    {
+     "role": "assistant",
+     "content": "Great cause, and September is a good month for a 5K. Here's a sensible order of operations:\n\n1. **Talk to the shelter first.** Confirm they're on board, how they'd like to be credited, and whether they can supply volunteers, adoptable dogs for a meet-and-greet, or promotion through their social channels.\n2. **Pick a date and a backup.** Check the local events calendar so you don't clash with another race, a festival or a big football game.\n3. **Choose a route.** A park loop or a closed road is easiest. Parks often need only a reservation, while roads usually need a city permit and possibly police support.\n4. **Permits and insurance.** Contact your city or parks department early. Many require event liability insurance; some race-timing companies and running clubs can help with that.\n5. **Budget.** List costs (permits, insurance, bibs, timing, shirts, water, portable toilets) and expected income (registrations, sponsors, donations).\n6. **Registration.** Use an online registration platform so people can sign up and donate in one place.\n7. **Sponsors.** Approach local businesses to cover costs, so more of the registration money goes to the shelter.\n8. **Volunteers.** Recruit for registration, water stations, course marshals and cleanup.\n9. **Promotion.** Start about two to three months out with flyers, social media and local news calendars.\n\nStarting now gives you about three and a half months, which is a comfortable runway for a first-time event."
+    },
+    {
+     "role": "user",
+     "content": "What should we charge for registration? It's a pretty small town, so maybe 150 runners at most."
+    },
+    {
+     "role": "assistant",
+     "content": "For a small-town charity 5K, these ranges are common:\n\n- **Early bird adult:** $25 to $30\n- **Regular adult:** $30 to $35\n- **Race week or day-of:** $35 to $40\n- **Kids (under 12 or 14):** $10 to $15, or free with a paying adult\n- **Students or seniors:** a small discount, $5 off\n\n**Why tiered pricing helps**\nEarly bird prices get people to commit early, which helps you plan for shirts and supplies. Raising the price closer to race day nudges procrastinators.\n\n**Add-ons that raise more money**\n- An optional donation box on the registration form (\"Add $10 to sponsor a shelter pet's vaccines\")\n- A \"virtual run\" option for people who can't attend\n- A \"sleep in for the shelter\" ticket for supporters who want to give without running\n- Optional shirts or dog bandanas for an extra fee\n\n**Quick math**\nWith 150 runners averaging $30, you'd raise about $4,500 in registrations. If sponsors cover most of your costs, a large share of that can go directly to the shelter, and donations on top can push the total higher.\n\nKeep it simple: one early bird price, one regular price, a kids' price and a donation add-on."
+    },
+    {
+     "role": "user",
+     "content": "We still need a name for it and the committee is stuck. Can you give me some ideas?"
+    },
+    {
+     "role": "assistant",
+     "content": "Here are some name ideas with a quick note on each:\n\n1. **Fast and the Furriest 5K:** a playful riff on a movie title. Memorable and fun on a T-shirt.\n2. **Paws for a Cause:** warm and familiar, and it tells people right away that the money goes to animals.\n3. **Tails on the Trail 5K:** works especially well if your route goes through a park or on a trail.\n4. **Fetch the Finish:** energetic and short, and it suggests dogs without being too cute.\n5. **Run for the Rescues:** straightforward and clear about the purpose.\n6. **The Shelter Shuffle:** friendly and relaxed, good for a family-oriented fun run where walkers are welcome, though it's a bit of a tongue-twister for an announcer to say fast.\n\n**Tips for choosing**\n- Say it out loud. Easy names spread by word of mouth.\n- Search it to make sure no nearby event uses it.\n- Check how it looks on a shirt and a bib.\n- Consider adding your town's name for local pride and search visibility.\n\nIf you tell me the town name or the route, I can tailor a few more options.",
+     "has_answer": true
+    },
+    {
+     "role": "user",
+     "content": "How do I approach local businesses about sponsoring the race? I've never asked anyone for money."
+    },
+    {
+     "role": "assistant",
+     "content": "Local businesses are usually receptive to charity events, especially those involving animals. Here's how to approach them:\n\n**1. Create sponsorship tiers**\nFor example:\n- **Top sponsor ($1,000):** logo on the front of the shirt and finish line banner, mention in all promotion, booth at the event\n- **Gold ($500):** logo on the back of the shirt, social media thank-you, booth space\n- **Silver ($250):** logo on the back of the shirt, listed on the website\n- **Friend ($100):** name listed on the website and a thank-you post\nIn-kind sponsors (water, snacks, prizes, printing) can fit into tiers based on value.\n\n**2. Target the right businesses**\nPet stores, veterinarians, groomers, dog trainers, running stores, gyms, banks, real estate agents, local restaurants and breweries are all good fits.\n\n**3. Prepare a one-page sponsorship sheet**\nInclude the event details, the cause, expected attendance, the tiers and benefits, and a deadline (shirt printing usually needs logos four to six weeks ahead).\n\n**4. Make it personal**\nVisit in person if possible, or call before emailing. Ask for the owner or manager. Explain the impact: \"Your $250 covers vaccines for 10 shelter animals.\"\n\n**5. Follow up**\nIf they don't respond, follow up politely after a week.\n\n**6. Thank them well**\nPublic thank-yous, social media posts and a certificate after the event help secure sponsors for next year."
+    },
+    {
+     "role": "user",
+     "content": "Can runners bring their dogs along? People keep asking, but would that be a liability problem?"
+    },
+    {
+     "role": "assistant",
+     "content": "Dogs are a big draw for an animal shelter race, and many charity 5Ks allow them. It just takes some ground rules and a check with your insurer.\n\n**First steps**\n- **Check your insurance and permit.** Some policies or parks have rules about dogs at events. Ask specifically.\n- **Add dogs to the waiver.** Owners should accept responsibility for their dog's behavior and health.\n\n**Common rules for dog-friendly races**\n- Leashes required, maximum 6 feet, no retractable leashes\n- One dog per runner\n- Dogs must be current on vaccinations\n- Owners clean up after their dogs (provide bags and bins)\n- Dogs start at the back or in a separate wave to avoid tripping hazards\n- Aggressive or overly anxious dogs should stay home\n\n**Event-day details**\n- Water bowls at the start, finish and any water stations\n- A shaded rest area near the finish\n- Volunteers watching for overheated dogs, especially if it's warm\n\n**Fun extras**\n- A \"dog division\" with a small prize\n- A costume contest or best-dressed pup award\n- The shelter could bring adoptable dogs to walk the course with volunteers\n\nWith clear rules, dogs usually add to the fun rather than causing problems."
+    },
+    {
+     "role": "user",
+     "content": "About how many volunteers will we need on race day for 150 runners? I have about twelve lined up."
+    },
+    {
+     "role": "assistant",
+     "content": "For about 150 runners, plan on roughly **25 to 35 volunteers**, so twelve is a solid start but you'll want to at least double it. A typical breakdown:\n\n- **Packet pickup and registration:** 4 to 6 people for check-in, bibs, shirts and day-of sign-ups\n- **Course marshals:** 6 to 10, placed at turns, intersections and anywhere runners might take a wrong turn\n- **Water station:** 3 to 4 (one station is usually enough for a 5K, plus water at the finish)\n- **Start and finish line:** 3 to 4 for the start, timing support, handing out water and medals\n- **Dog area:** 2 to 3 if you allow dogs\n- **Setup and teardown:** 4 to 6, many of whom can also do other roles\n- **First aid:** 1 to 2 trained people, or arrange for local EMS or a first aid volunteer group\n- **Floaters:** 2 to 3 people to fill gaps\n\n**Tips**\n- Recruit about 20 percent more than you need, since some people cancel.\n- Ask the shelter, running clubs, high school service clubs and churches.\n- Use a sign-up tool with shift times.\n- Hold a short briefing on race morning and give each volunteer a role sheet.\n- Feed them and give them a shirt. Happy volunteers come back next year."
+    },
+    {
+     "role": "user",
+     "content": "What's a good way to thank everyone after the race is over, runners, sponsors and volunteers?"
+    },
+    {
+     "role": "assistant",
+     "content": "A good thank-you makes people want to come back next year. Here are ideas for each group:\n\n**Runners**\n- Post results and photos within a day or two.\n- Send an email thanking them and sharing how much was raised and what it will fund (\"Your registrations will cover 200 vaccinations\").\n- Include a save-the-date for next year.\n\n**Volunteers**\n- Thank them in person at the end of the event.\n- Send a personal email or card.\n- Recognize them publicly on social media.\n- Consider a small thank-you gathering or pizza afterward.\n\n**Sponsors**\n- Send a thank-you letter with the final fundraising total, photos showing their logo, and event stats.\n- Tag them in social media posts.\n- Give them a framed photo or certificate.\n- Ask for feedback and invite them back next year.\n\n**The shelter**\n- Present the donation publicly, perhaps with a giant check photo.\n- Share stories of animals the funds helped.\n\n**Everyone**\n- Share a recap post or short video.\n- A follow-up a few months later (\"Here's what your money did\") builds lasting goodwill."
+    }
+   ]
+  }
+ ]
+}
