@@ -7,7 +7,8 @@ Code, data and reproduction scripts for the paper
 **"LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently"**
 ([arXiv:2612.50938](https://arxiv.org/abs/2612.50938)).
 
-LoFaR is a training-free way to run a RoPE language model far beyond the context length it was trained on. Tokens within a recent
+LoFaR is a training-free way to run a RoPE language model far beyond the context length it was trained on, and it follows from
+an analysis of what RoPE's frequency bands are used for at each distance ([what we found](#what-we-found)). Tokens within a recent
 field keep exact RoPE; every token farther away keeps only its low-frequency planes, encoded at one fixed distance, and the
 attention it receives is calibrated against the level of the attention sink. Far keys are therefore stored in a fraction of the
 memory and scored with a narrower kernel. This repository contains
@@ -22,6 +23,27 @@ memory and scored with a narrower kernel. This repository contains
   ([data/README.md](data/README.md));
 - **scripts that rerun every experiment of the paper**, including the hyperparameter search of LoFaR and of the baselines, and
   write its tables and figures.
+
+## What we found
+
+RoPE rotates bands of query and key embeddings at frequencies spanning several orders of magnitude. The paper asks whether all of
+them are always necessary: for each band and each context distance, it measures whether a model uses the band to keep track of
+position, to carry content, or does not use it at all. Three interventions do the measuring - *removal* takes out the whole
+contribution of a group of bands, a *random phase* takes out its position and content but keeps its magnitude, and *position-only
+attention* takes out its content but keeps its position. On the six models of the paper they give four findings.
+
+1. **Near tokens use the high- and mid-frequency bands as a positional bias**, mostly in streaming heads, while the low-frequency
+   bands carry content.
+2. **For far tokens, the high- and mid-frequency bands act like noise and can be dropped.**
+3. **Recalibrating attention against the logit of the attention sinks improves performance on long-context tasks beyond the
+   training window.**
+4. **Static attention heads have a closed-form distance profile.** The function that earlier work obtains by training a
+   replacement for these heads has an analytic solution, which we re-purpose as an analysis method, because it separates the
+   position information from the content.
+
+LoFaR puts the findings together: it drops the high- and mid-frequency bands of far tokens, holds all far tokens at the same
+position, and calibrates far tokens against the attention sinks. `scripts/reproduce_analysis.sh` reruns the interventions, the
+head analyses and the static-head fit the findings rest on.
 
 ## Results
 
@@ -53,6 +75,7 @@ behind ReRoPE, for Jet-Nemotron-4B. The per-benchmark numbers are in the paper; 
 
 ## Contents
 
+- [What we found](#what-we-found)
 - [Results](#results)
 - [Project structure](#project-structure)
 - [Requirements](#requirements)
