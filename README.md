@@ -1,11 +1,11 @@
 # LoFaR
 
-<!-- arXiv badge and paper link: to be added when the paper is on arXiv -->
-[![arXiv](https://img.shields.io/badge/arXiv-to%20appear-b31b1b.svg)](#)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.50938-b31b1b.svg)](https://arxiv.org/abs/2612.50938)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 Code, data and reproduction scripts for the paper
-**"LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently"** (link to be added).
+**"LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently"**
+([arXiv:2612.50938](https://arxiv.org/abs/2612.50938)).
 
 LoFaR is a training-free way to run a RoPE language model far beyond the context length it was trained on. Tokens within a recent
 field keep exact RoPE; every token farther away keeps only its low-frequency planes, encoded at one fixed distance, and the
@@ -33,18 +33,19 @@ key-value cache does not fit on our GPUs. Passkey retrieval, which the paper rep
 paper and in the `passkey` figure of `scripts/make_tables_figures.sh`.
 
 Average rank over the seven long-context benchmarks of the paper (LongMemEval, RULER, LongBench v1 and v2, InfiniteBench and
-HELMET at 128k, and PG-19 perplexity between 512k and 1M); lower is better.
+HELMET at 128k, and PG-19 perplexity between 512k and 1M); lower is better. 👑 marks the best average rank for a model,
+as the crowns of the paper do.
 
 | Method | OLMo-2-7B (4k) | Llama-3-8B (8k) | Gemma-2-9B (8k) | Jet-Nemotron-4B (32k) | Qwen3-8B (32k) | Qwen3-235B-A22B (32k) |
 |---|---|---|---|---|---|---|
 | YaRN | 6.29 | 7.14 | 5.00 | 4.43 | 5.29 | 4.71 |
 | NTK-Dynamic | 6.00 | 6.71 | 5.57 | 5.29 | 6.00 | 6.71 |
-| Self-Extend | 5.43 | 3.86 | 5.00 | 6.43 | 4.14 | **3.14** |
+| Self-Extend | 5.43 | 3.86 | 5.00 | 6.43 | 4.14 | **3.14** 👑 |
 | DPE | 6.00 | 3.57 | 7.57 | 3.86 | 4.71 | 4.43 |
 | Jet-Long | 4.71 | 4.00 | 3.71 | 6.14 | 3.57 | 3.86 |
-| ReRoPE | 1.86 | 4.86 | 3.14 | **2.29** | 3.57 | 4.71 |
+| ReRoPE | 1.86 | 4.86 | 3.14 | **2.29** 👑 | 3.57 | 4.71 |
 | DCA | 3.71 | 3.57 | 3.71 | 4.29 | 5.71 | 4.71 |
-| **LoFaR** | **1.14** | **1.71** | **2.14** | 2.57 | **2.43** | **3.14** |
+| **LoFaR (ours)** | **1.14** 👑 | **1.71** 👑 | **2.14** 👑 | 2.57 | **2.43** 👑 | **3.14** 👑 |
 
 LoFaR has the best average rank for five of the six models, on Qwen3-235B-A22B together with Self-Extend, and the second best,
 behind ReRoPE, for Jet-Nemotron-4B. The per-benchmark numbers are in the paper; `scripts/reproduce_main.sh` reruns them and
@@ -221,4 +222,16 @@ Copyright 2026 The LoFaR Authors. The code and the validation set are released u
 ported from other projects and the sources fetched at setup keep their own licenses, listed in [THIRD_PARTY.md](THIRD_PARTY.md).
 The models and benchmark datasets are downloaded from their publishers under their own terms.
 
-A citation entry will be added together with the paper link.
+If you use this code, please cite the paper:
+
+```bibtex
+@misc{tai2026lofar,
+  title         = {{LoFaR}: Understanding {RoPE} and Extending Models Far Beyond Their Training Length Efficiently},
+  author        = {Yintao Tai and Weixian Waylon Li and Antonio Vergari and Frank Keller},
+  year          = {2026},
+  eprint        = {2612.50938},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.50938}
+}
+```
